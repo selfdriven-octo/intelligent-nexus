@@ -1,0 +1,580 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "outcomes",
+    "title": "Evaluation & records",
+    "question": "What was decided, and what happened",
+    "summary": "The part most often missing. Registries record plans; evaluation groups rate results; replication projects test findings. Records of decisions themselves are rare: the UK publishes its ministerial directions, trackers log policies as they are adopted, and standards such as DMN, PROV-O and decision records describe how a decision could be kept."
+  },
+  "count": 17,
+  "sources": [
+    {
+      "id": "aea-rct-registry",
+      "name": "AEA RCT Registry",
+      "custodian": "American Economic Association",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.socialscienceregistry.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The registry of randomised controlled trials in economics and the social sciences: 13,214 studies with locations in 174 countries, each registered with its design, outcomes and analysis plan.",
+      "group": "networks",
+      "holds": [
+        "registrations"
+      ],
+      "companions": [],
+      "updates": "Daily; studies registered up to 1 December 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "Randomised trials in the social sciences worldwide",
+      "formats": "Web; data link",
+      "licence": "Copyright MIT; no data licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "Run with J-PAL at MIT (general knowledge). A Data link is in the navigation; the page gives no detail."
+    },
+    {
+      "id": "ridie",
+      "name": "RIDIE",
+      "custodian": "International Initiative for Impact Evaluation (3ie)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://ridie.3ieimpact.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A prospective registry of impact evaluations of development programmes in low- and middle-income countries, randomised or not, kept to improve transparency.",
+      "group": "networks",
+      "holds": [
+        "registrations"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Low- and middle-income countries",
+      "formats": "Web",
+      "licence": "Not stated",
+      "terms": "free",
+      "status": null,
+      "note": "Registering needs an account. The page gives no counts or dates, so it is not clear how active the registry is."
+    },
+    {
+      "id": "osf-registries",
+      "name": "OSF Registries",
+      "custodian": "Center for Open Science",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://osf.io/registries",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "JSON:API"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Preregistrations and registered reports on the Open Science Framework, from 14 templates, plus community registries hosted on OSF. Each registration is time-stamped and cannot be changed.",
+      "group": "infra",
+      "holds": [
+        "registrations"
+      ],
+      "companions": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Research plans across disciplines",
+      "formats": "Web; JSON (API)",
+      "licence": "Each registration carries its contributors' licence",
+      "terms": "free",
+      "status": null,
+      "note": "The registrations help page was read. The OSF API documentation page loaded empty, so the API is from general knowledge."
+    },
+    {
+      "id": "uk-evaluation-registry",
+      "name": "Evaluation Registry",
+      "custodian": "Evaluation Task Force (Cabinet Office and HM Treasury)",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://evaluation-registry.cabinetoffice.gov.uk/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "A single home for evaluations across the UK government, launched in March 2025 by the joint Cabinet Office and Treasury unit that puts evaluation at the heart of spending decisions.",
+      "group": "gov",
+      "holds": [
+        "evaluations",
+        "registrations"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "UK government departments",
+      "formats": "Web",
+      "licence": "Not stated",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The address read asks for a Civil Service email to sign in; no public view was found."
+    },
+    {
+      "id": "evaluation-gov",
+      "name": "Evaluation.gov",
+      "custodian": "Evaluation Officer Council, US federal government",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.evaluation.gov/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The home of federal programme evaluation: a toolkit, an evidence project portal for outside partners, and the agencies' evaluation plans and learning agendas under the Evidence Act.",
+      "group": "gov",
+      "holds": [
+        "evaluations",
+        "guidance"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "US federal agencies",
+      "formats": "Web",
+      "licence": "US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page read does not mention learning agendas or evaluation plans; they are from general knowledge."
+    },
+    {
+      "id": "iati",
+      "name": "IATI data",
+      "custodian": "International Aid Transparency Initiative",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://datastore.iatistandard.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "IATI Standard"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "What aid and development organisations publish about their activities under the IATI Standard: budgets, transactions and the results each activity reports.",
+      "group": "intl",
+      "holds": [
+        "commitments",
+        "evaluations"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Continuous, as publishers update",
+      "cadence": "monthly-or-faster",
+      "covers": "Development and humanitarian activities worldwide",
+      "formats": "XML; JSON and CSV through the Datastore (general knowledge)",
+      "licence": "Set by each publisher",
+      "terms": "free",
+      "status": null,
+      "note": "The Datastore search page is script-only. The API gateway needs a subscription key; full access is approved by the IATI Secretariat."
+    },
+    {
+      "id": "ieg-project-ratings",
+      "name": "World Bank project ratings",
+      "custodian": "Independent Evaluation Group, World Bank Group",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://ieg.worldbankgroup.org/data",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Independent ratings of how World Bank projects turned out, from IEG's validations of each project's completion report, with a visualisation and a dataset to download.",
+      "group": "intl",
+      "holds": [
+        "evaluations"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "covers": "World Bank lending projects",
+      "formats": "Download; data visualisation",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "IEG also assesses IFC and MIGA operations."
+    },
+    {
+      "id": "ministerial-directions",
+      "name": "Ministerial directions",
+      "custodian": "HM Government",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.gov.uk/government/collections/ministerial-directions",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every published case since 2015 in which a UK minister directed a department to go ahead against its accounting officer's advice on value for money or propriety: 58 directions, the latest on 28 October 2026.",
+      "group": "gov",
+      "holds": [
+        "decisions"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "As directions are issued",
+      "cadence": "irregular",
+      "covers": "UK government departments, 2015 onward",
+      "formats": "Correspondence (HTML and PDF)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Directions have been published since 2011 unless confidential; none were published from 2011 to 2014."
+    },
+    {
+      "id": "oxcgrt",
+      "name": "Oxford COVID-19 Government Response Tracker",
+      "custodian": "Blavatnik School of Government, University of Oxford",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://github.com/OxCGRT/covid-policy-dataset",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Daily records of 24 government policy responses to COVID-19 (closures, economic support, health system, vaccination) and four indices, for 185 countries and 210 subnational jurisdictions over 2020, 2021 and 2022.",
+      "group": "research",
+      "holds": [
+        "decisions"
+      ],
+      "companions": [
+        "healthcare",
+        "government"
+      ],
+      "updates": "Final version published June 2023",
+      "cadence": "irregular",
+      "covers": "185 countries and 210 subnational jurisdictions, 2020 to 2022",
+      "formats": "CSV (27 files); Markdown codebook",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": "ended",
+      "note": "An archive: the tracker is complete and no longer updated. It remains the largest open record of comparable government decisions in one crisis."
+    },
+    {
+      "id": "climate-policy-database",
+      "name": "Climate Policy Database",
+      "custodian": "NewClimate Institute and partners",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://climatepolicydatabase.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "6,727 climate policies in 198 countries, recorded as they are adopted, with sector, instrument and status.",
+      "group": "civil",
+      "holds": [
+        "commitments",
+        "decisions"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture",
+        "government"
+      ],
+      "updates": "Last updated 21 April 2026",
+      "cadence": "irregular",
+      "covers": "198 countries",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Partners named are Wageningen University, PBL Netherlands Environmental Assessment Agency and CD-LINKS."
+    },
+    {
+      "id": "stip-compass",
+      "name": "STIP Compass",
+      "custodian": "European Commission and OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://stip.oecd.org/stip/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "National science, technology and innovation policy initiatives, reported by governments to the EC-OECD survey, with their instruments, budgets and status.",
+      "group": "intl",
+      "holds": [
+        "commitments",
+        "decisions"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "By survey round",
+      "cadence": "irregular",
+      "covers": "OECD members, the EU and partner countries",
+      "formats": "Web; download",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "Script-only. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "indigo",
+      "name": "INDIGO",
+      "custodian": "Government Outcomes Lab, Blavatnik School of Government, University of Oxford",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://golab.bsg.ox.ac.uk/knowledge-bank/indigo/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "INDIGO Data Standard",
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Open data on outcomes-based contracts: an impact bond dataset, a directory of outcomes funds and a pipeline of planned projects, with the INDIGO data standard that describes them.",
+      "group": "research",
+      "holds": [
+        "commitments",
+        "evaluations"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Data standard documentation updated 28 October 2026",
+      "cadence": "irregular",
+      "covers": "Outcomes-based projects worldwide",
+      "formats": "Download; code on GitHub",
+      "licence": "Openly available to access, use and share, as the page states; a Creative Commons page is linked",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "institute-for-replication",
+      "name": "Institute for Replication",
+      "custodian": "Institute for Replication (I4R)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://i4replication.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Reproductions and replications of published empirical research, mostly in economics and the social sciences, from replication games run worldwide: more than 232 discussion papers so far.",
+      "group": "research",
+      "holds": [
+        "replications"
+      ],
+      "companions": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Published social science",
+      "formats": "Web; PDF",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fred-replication",
+      "name": "FORRT Replication Database (FReD)",
+      "custodian": "FORRT",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://forrt.org/replication-hub/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Replication findings matched to the original studies they test, browsable in the FReD Explorer and usable from an R package.",
+      "group": "civil",
+      "holds": [
+        "replications"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Replications across the behavioural and social sciences",
+      "formats": "Web explorer; R package",
+      "licence": "No licence for the data on the page read; the website is CC BY-NC-SA 4.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "omg-dmn",
+      "name": "Decision Model and Notation (DMN)",
+      "custodian": "Object Management Group",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.omg.org/spec/DMN/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [
+        "XSD",
+        "XMI"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A standard language for specifying decisions and business rules precisely, in decision tables and diagrams that a machine can execute. Version 1.6, with 1.7 in beta, both September 2026.",
+      "group": "infra",
+      "holds": [
+        "specification"
+      ],
+      "companions": [
+        "standards",
+        "octonomous"
+      ],
+      "updates": "Version 1.6 adopted September 2026",
+      "cadence": "irregular",
+      "covers": "Decision logic in any domain",
+      "formats": "PDF specification; XSD schemas; XMI models",
+      "licence": "OMG terms; the documents are public links",
+      "terms": "free",
+      "status": null,
+      "note": "Change bars between versions are for OMG members only."
+    },
+    {
+      "id": "adr",
+      "name": "Architectural Decision Records",
+      "custodian": "ADR community (github.com/adr)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://adr.github.io/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "Markdown",
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A practice and set of templates for recording one decision at a time with its context, the options weighed and the consequences, so that a project keeps a log of why it is the way it is.",
+      "group": "infra",
+      "holds": [
+        "specification"
+      ],
+      "companions": [
+        "engineering",
+        "octonomous"
+      ],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "Decisions in software and systems projects",
+      "formats": "Web; Markdown templates",
+      "licence": "Some rights reserved; licence not named on the page",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "w3c-prov-o",
+      "name": "PROV-O: the PROV Ontology",
+      "custodian": "World Wide Web Consortium (W3C)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.w3.org/TR/prov-o/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "OWL",
+        "RDF"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The W3C vocabulary for provenance: which entities, activities and agents produced a thing, so that a decision's inputs and the people and systems behind it can be recorded and checked.",
+      "group": "infra",
+      "holds": [
+        "specification"
+      ],
+      "companions": [
+        "standards",
+        "octonomous"
+      ],
+      "updates": "W3C Recommendation of 30 April 2013",
+      "cadence": "irregular",
+      "covers": "Provenance of any data or decision",
+      "formats": "OWL 2 ontology; Turtle examples",
+      "licence": "W3C document licence (all rights reserved, with W3C document use rules)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

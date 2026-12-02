@@ -1,0 +1,389 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "infra",
+    "name": "Open infrastructure and standards",
+    "includes": "Shared research infrastructure and the standards for recording decisions: OpenAlex, Crossref, Wikidata, OSF, Decidim, OMG and W3C."
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "openalex",
+      "name": "OpenAlex",
+      "custodian": "OurResearch",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://openalex.org/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "An open index of about half a billion scholarly works with their authors, institutions, sources and topics, linked by citation.",
+      "group": "infra",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [],
+      "updates": "Not stated on the pages read",
+      "cadence": "unstated",
+      "covers": "Scholarly works worldwide",
+      "formats": "JSON (API); bulk download",
+      "licence": "Not on the pages read",
+      "terms": "free",
+      "status": null,
+      "note": "The help pages describe getting a key and the pricing of access. The data is CC0 and the bulk snapshot free (general knowledge; check the help pages)."
+    },
+    {
+      "id": "crossref-rest-api",
+      "name": "Crossref REST API",
+      "custodian": "Crossref",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "DOI"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Metadata that publishers deposit for their works: bibliographic data, funding, licences, ORCID and ROR identifiers, abstracts and post-publication updates such as corrections and retractions.",
+      "group": "infra",
+      "holds": [
+        "metadata",
+        "retractions"
+      ],
+      "companions": [],
+      "updates": "Continuous, as members deposit",
+      "cadence": "monthly-or-faster",
+      "covers": "Works with Crossref DOIs from member publishers worldwide",
+      "formats": "JSON; other formats by content negotiation",
+      "licence": "Crossref states almost none of the metadata is subject to copyright and it may be used for any purpose; some abstracts are publishers' copyright",
+      "terms": "open",
+      "status": null,
+      "note": "No sign-up is needed. A Plus service with a key is offered beside the public API."
+    },
+    {
+      "id": "retraction-watch",
+      "name": "Retraction Watch database",
+      "custodian": "Crossref (from the Center for Scientific Integrity)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+      "access": [
+        "Download",
+        "API",
+        "Repository"
+      ],
+      "standards": [
+        "REST",
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Retractions collected from publishers' sites, many of them never reported to Crossref, with expressions of concern, corrections and reinstatements. Crossref acquired it in September 2023.",
+      "group": "infra",
+      "holds": [
+        "retractions"
+      ],
+      "companions": [],
+      "updates": "Every working day",
+      "cadence": "monthly-or-faster",
+      "covers": "Retracted scholarly works across publishers",
+      "formats": "CSV (Git repository); JSON through the REST API",
+      "licence": "CC BY 4.0, as stated on the page",
+      "terms": "open",
+      "status": null,
+      "note": "The licence read is the page's own notice; check the repository before reuse."
+    },
+    {
+      "id": "core-api",
+      "name": "CORE",
+      "custodian": "CORE, The Open University",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://core.ac.uk/services/api",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Open access research gathered from more than 15,000 repositories and journals in over 150 countries: more than 452 million searchable papers and 57 million full texts.",
+      "group": "infra",
+      "holds": [
+        "metadata",
+        "studies"
+      ],
+      "companions": [],
+      "updates": "Continuously growing",
+      "cadence": "monthly-or-faster",
+      "covers": "Open access research worldwide",
+      "formats": "JSON (API); R client and SDKs",
+      "licence": "CORE terms and conditions; commercial use allowed under them",
+      "terms": "free",
+      "status": null,
+      "note": "Free access needs no registration; a free key gives a faster rate, and faster tiers are usually paid. The page offers no bulk dump."
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "custodian": "Wikimedia Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SPARQL",
+        "RDF",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A shared knowledge graph of more than 100 million items and 650,000 lexemes, editable by anyone and queryable by SPARQL.",
+      "group": "infra",
+      "holds": [
+        "facts"
+      ],
+      "companions": [],
+      "updates": "Continuous edits; regular full dumps",
+      "cadence": "monthly-or-faster",
+      "covers": "General knowledge in many languages",
+      "formats": "JSON, RDF/XML, Turtle, N-Triples, JSON-LD",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "No key, but send a descriptive User-Agent and back off on HTTP 429. The Wikibase REST API is still under development."
+    },
+    {
+      "id": "orkg",
+      "name": "Open Research Knowledge Graph",
+      "custodian": "TIB, Leibniz Information Centre for Science and Technology",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://orkg.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "SPARQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Research papers described as structured data, so that the findings of many papers can be lined up and compared side by side.",
+      "group": "infra",
+      "holds": [
+        "facts",
+        "studies"
+      ],
+      "companions": [],
+      "updates": "Continuous, by contributors",
+      "cadence": "monthly-or-faster",
+      "covers": "Research contributions across fields",
+      "formats": "Web; API",
+      "licence": "Licence page linked; wording not on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Run with Leibniz University Hannover, L3S and InfAI. Version 0.193.0 on the day. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "decidim",
+      "name": "Decidim",
+      "custodian": "Associació de Software Lliure Decidim",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://decidim.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "GraphQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Free and open source software for participatory democracy, used by more than 500 organisations. Each installation publishes its proposals, votes, meetings and results.",
+      "group": "infra",
+      "holds": [
+        "consultations",
+        "code"
+      ],
+      "companions": [],
+      "updates": "Per installation",
+      "cadence": "irregular",
+      "covers": "Participation processes on Decidim installations",
+      "formats": "Open data exports and a GraphQL API on each installation (general knowledge)",
+      "licence": "Site content CC BY-SA; the software licence was not named on the page",
+      "terms": "free",
+      "status": null,
+      "note": "Barcelona public bodies are named as supporters. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "osf-registries",
+      "name": "OSF Registries",
+      "custodian": "Center for Open Science",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://osf.io/registries",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "JSON:API"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Preregistrations and registered reports on the Open Science Framework, from 14 templates, plus community registries hosted on OSF. Each registration is time-stamped and cannot be changed.",
+      "group": "infra",
+      "holds": [
+        "registrations"
+      ],
+      "companions": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Research plans across disciplines",
+      "formats": "Web; JSON (API)",
+      "licence": "Each registration carries its contributors' licence",
+      "terms": "free",
+      "status": null,
+      "note": "The registrations help page was read. The OSF API documentation page loaded empty, so the API is from general knowledge."
+    },
+    {
+      "id": "omg-dmn",
+      "name": "Decision Model and Notation (DMN)",
+      "custodian": "Object Management Group",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.omg.org/spec/DMN/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [
+        "XSD",
+        "XMI"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A standard language for specifying decisions and business rules precisely, in decision tables and diagrams that a machine can execute. Version 1.6, with 1.7 in beta, both September 2026.",
+      "group": "infra",
+      "holds": [
+        "specification"
+      ],
+      "companions": [
+        "standards",
+        "octonomous"
+      ],
+      "updates": "Version 1.6 adopted September 2026",
+      "cadence": "irregular",
+      "covers": "Decision logic in any domain",
+      "formats": "PDF specification; XSD schemas; XMI models",
+      "licence": "OMG terms; the documents are public links",
+      "terms": "free",
+      "status": null,
+      "note": "Change bars between versions are for OMG members only."
+    },
+    {
+      "id": "adr",
+      "name": "Architectural Decision Records",
+      "custodian": "ADR community (github.com/adr)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://adr.github.io/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "Markdown",
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A practice and set of templates for recording one decision at a time with its context, the options weighed and the consequences, so that a project keeps a log of why it is the way it is.",
+      "group": "infra",
+      "holds": [
+        "specification"
+      ],
+      "companions": [
+        "engineering",
+        "octonomous"
+      ],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "Decisions in software and systems projects",
+      "formats": "Web; Markdown templates",
+      "licence": "Some rights reserved; licence not named on the page",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "w3c-prov-o",
+      "name": "PROV-O: the PROV Ontology",
+      "custodian": "World Wide Web Consortium (W3C)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.w3.org/TR/prov-o/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "OWL",
+        "RDF"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The W3C vocabulary for provenance: which entities, activities and agents produced a thing, so that a decision's inputs and the people and systems behind it can be recorded and checked.",
+      "group": "infra",
+      "holds": [
+        "specification"
+      ],
+      "companions": [
+        "standards",
+        "octonomous"
+      ],
+      "updates": "W3C Recommendation of 30 April 2013",
+      "cadence": "irregular",
+      "covers": "Provenance of any data or decision",
+      "formats": "OWL 2 ontology; Turtle examples",
+      "licence": "W3C document licence (all rights reserved, with W3C document use rules)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "forecasts",
+    "title": "Forecasts & scenarios",
+    "question": "What is likely to happen",
+    "summary": "Official forecasters such as the CBO and the OBR publish projections and check some of them against what happened. Central banks survey professional forecasters. Crowd platforms and prediction markets publish probabilities and prices. Scenario databases give the long run. Nobody keeps the forecasts in one place: the aggregator that tried has gone."
+  },
+  "count": 17,
+  "sources": [
+    {
+      "id": "metaculus",
+      "name": "Metaculus",
+      "custodian": "Metaculus",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.metaculus.com/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Forecasting questions on science, technology, AI, health and geopolitics, each with a Community Prediction (a recency-weighted median of forecasts), resolution and a public track record of scores.",
+      "group": "industry",
+      "holds": [
+        "predictions",
+        "scores"
+      ],
+      "companions": [
+        "octonomous"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Open questions worldwide",
+      "formats": "Web; JSON (API)",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The API page refused the reader; the FAQ opened and says the API is still being worked on. The Metaculus Prediction aggregate has been deprecated since November 2024. Bots are left out of aggregates by default."
+    },
+    {
+      "id": "good-judgment-open",
+      "name": "Good Judgment Open",
+      "custodian": "Good Judgment Inc",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.gjopen.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Public forecasting challenges on political, economic and technology questions, some sponsored by UBS Asset Management, The Economist and Harvard Kennedy School, with the crowd's forecast on each.",
+      "group": "industry",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Open questions worldwide",
+      "formats": "Web",
+      "licence": "Terms of service (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "Forecasting needs a free account. No download or API was found. The firm's own Superforecaster forecasts are a paid service (general knowledge)."
+    },
+    {
+      "id": "manifold-api",
+      "name": "Manifold API",
+      "custodian": "Manifold Markets",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.manifold.markets/api",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "WebSocket"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Markets, bets, comments and prices from Manifold's play-money prediction markets, by REST and a websocket feed, with bulk downloads of historical data described separately.",
+      "group": "industry",
+      "holds": [
+        "markets",
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "User-created markets on any subject",
+      "formats": "JSON",
+      "licence": "Terms of service; training commercial AI models on the data needs a data licence",
+      "terms": "free",
+      "status": null,
+      "note": "Reads need no key; 500 requests a minute per IP. The API is alpha and moved to api.manifold.markets. The code is open source."
+    },
+    {
+      "id": "polymarket-api",
+      "name": "Polymarket APIs",
+      "custodian": "Polymarket",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.polymarket.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Prices and markets from Polymarket's real-money prediction markets, readable without credentials through the public Gamma API.",
+      "group": "industry",
+      "holds": [
+        "markets"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "Markets on politics, economics, sport and events",
+      "formats": "JSON",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "A separate Polymarket US has its own documentation. Who may trade depends on where they are; reading prices does not."
+    },
+    {
+      "id": "kalshi-api",
+      "name": "Kalshi API",
+      "custodian": "Kalshi",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.kalshi.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "WebSocket",
+        "FIX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Real-time market data and trading for Kalshi's event contracts and perpetual futures, by REST, WebSocket and FIX, with a demo environment.",
+      "group": "industry",
+      "holds": [
+        "markets"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "Event contracts listed in the United States",
+      "formats": "JSON; FIX",
+      "licence": "Kalshi Developer Agreement, accepted by using the API",
+      "terms": "free",
+      "status": null,
+      "note": "Rate limits use token budgets and tiers. Whether public market data needs a key was not stated."
+    },
+    {
+      "id": "metaforecast",
+      "name": "Metaforecast",
+      "custodian": "Quantified Uncertainty Research Institute (QURI)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://metaforecast.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "GraphQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A search engine and GraphQL API that gathered forecasts from many prediction platforms into one place.",
+      "group": "civil",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "None",
+      "cadence": "irregular",
+      "covers": "Forecasts from several platforms",
+      "formats": "Web; GraphQL",
+      "licence": "Not read",
+      "terms": "free",
+      "status": "ended",
+      "note": "The address now redirects to QURI's home page. QURI moved into maintenance mode on 20 June 2026 and named only Guesstimate and SquiggleHub as software it will keep up."
+    },
+    {
+      "id": "forecastbench",
+      "name": "ForecastBench",
+      "custodian": "Forecasting Research Institute",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.forecastbench.org/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A dynamic benchmark that scores the forecasts of language models and of superforecasters on questions that resolve after the forecast is made, with a tournament leaderboard and datasets.",
+      "group": "research",
+      "holds": [
+        "scores",
+        "predictions"
+      ],
+      "companions": [
+        "octonomous"
+      ],
+      "updates": "Continuous, as questions resolve",
+      "cadence": "monthly-or-faster",
+      "covers": "Forecasting accuracy of models and people",
+      "formats": "Datasets on GitHub and Hugging Face",
+      "licence": "CC BY-SA 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Also in octonomous.nexus. The page does not say which of GitHub or Hugging Face holds the data."
+    },
+    {
+      "id": "philly-fed-spf",
+      "name": "Survey of Professional Forecasters",
+      "custodian": "Federal Reserve Bank of Philadelphia",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/survey-of-professional-forecasters",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The oldest quarterly survey of macroeconomic forecasts in the United States, run since 1968: mean, median, dispersion and anonymised individual forecasts, probabilities and inflation expectations.",
+      "group": "gov",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Quarterly; latest Q4 2026 (November 2026)",
+      "cadence": "quarterly",
+      "covers": "United States economy, 1968 onward",
+      "formats": "Excel; PDF documentation",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Respondents are identified only by number, so one forecaster's record can be followed over time."
+    },
+    {
+      "id": "ecb-spf",
+      "name": "ECB Survey of Professional Forecasters",
+      "custodian": "European Central Bank",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.ecb.europa.eu/stats/ecb_surveys/survey_of_professional_forecasters/html/index.en.html",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Expected euro area inflation, growth and unemployment from the current year to the longer term, as point forecasts and probability distributions, since 1999. Aggregates and microdata are both published.",
+      "group": "gov",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Quarterly; Q4 2026 published 30 October 2026, next due 5 February 2027",
+      "cadence": "quarterly",
+      "covers": "Euro area, 1999 onward",
+      "formats": "Web dashboards; downloads",
+      "licence": "ECB disclaimer and copyright page (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "un-wpp",
+      "name": "World Population Prospects",
+      "custodian": "UN Department of Economic and Social Affairs, Population Division",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://population.un.org/wpp/",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The UN's official population estimates and projections by country, age and sex, with several projection variants and a data portal API.",
+      "group": "intl",
+      "holds": [
+        "projections"
+      ],
+      "companions": [
+        "government",
+        "housing",
+        "healthcare"
+      ],
+      "updates": "Revised every two years or so",
+      "cadence": "irregular",
+      "covers": "Every country and area, to 2100",
+      "formats": "CSV, Excel; API",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The page answered with its title only and the downloads page refused the reader, so this record is from general knowledge."
+    },
+    {
+      "id": "ssp-scenarios",
+      "name": "SSP Scenario Explorer",
+      "custodian": "International Institute for Applied Systems Analysis (IIASA)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://data.ece.iiasa.ac.at/ssp/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The Shared Socioeconomic Pathways: projections of population, education, urbanisation and GDP under five storylines, and the emissions and energy scenarios built on them.",
+      "group": "research",
+      "holds": [
+        "scenarios"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture"
+      ],
+      "updates": "Occasional releases",
+      "cadence": "irregular",
+      "covers": "Countries and world regions to 2100",
+      "formats": "Web; downloads",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The explorer has moved to ssp.apps.ece.iiasa.ac.at. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "ar6-scenarios",
+      "name": "AR6 Scenario Explorer and Database",
+      "custodian": "IIASA, for IPCC Working Group III",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://data.ece.iiasa.ac.at/ar6/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The emissions and energy scenarios assessed in the IPCC's Sixth Assessment Report, with the models, assumptions and climate outcomes behind each pathway.",
+      "group": "research",
+      "holds": [
+        "scenarios"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture",
+        "financial"
+      ],
+      "updates": "Released with AR6",
+      "cadence": "irregular",
+      "covers": "World and regions, to 2100",
+      "formats": "Web; downloads",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "Script-only. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "ngfs-scenarios",
+      "name": "NGFS Scenarios",
+      "custodian": "Network for Greening the Financial System",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.ngfs.net/ngfs-scenarios-portal/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Climate scenarios built for central banks and supervisors: long-term pathways (orderly, disorderly, hot house world, too little too late), version 5 of November 2024, and short-term scenarios first published in May 2025.",
+      "group": "intl",
+      "holds": [
+        "scenarios"
+      ],
+      "companions": [
+        "financial",
+        "banking"
+      ],
+      "updates": "Annual-to-irregular vintages",
+      "cadence": "irregular",
+      "covers": "World, regions and countries",
+      "formats": "Web explorers hosted by IIASA and Climate Analytics",
+      "licence": "Described as a public good; no licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "The page still says a major update of the Climate Impact Explorer is in preparation for 2025."
+    },
+    {
+      "id": "cbo-data",
+      "name": "CBO budget and economic data",
+      "custodian": "Congressional Budget Office",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.cbo.gov/data/budget-economic-data",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Ten-year and long-term budget, economic and demographic projections with their historical data, by vintage, and a GitHub repository of the same data as CSV with a catalogue and schemas.",
+      "group": "gov",
+      "holds": [
+        "projections"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "With each major report; latest projections February 2026",
+      "cadence": "irregular",
+      "covers": "US federal budget and economy",
+      "formats": "XLSX, ZIP; CSV and JSON catalogue on GitHub",
+      "licence": "A US government work",
+      "terms": "open",
+      "status": null,
+      "note": "Past projections are combined for checking against outcomes in a second repository, US-CBO/eval-projections."
+    },
+    {
+      "id": "obr-forecasts",
+      "name": "OBR forecasts",
+      "custodian": "Office for Budget Responsibility",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://obr.uk/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The UK's official economic and fiscal forecasts, published twice a year, with a forecast evaluation report, fiscal risks and welfare trends reports.",
+      "group": "gov",
+      "holds": [
+        "projections",
+        "scores"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Twice a year; latest 28 October 2026, next spring 2027",
+      "cadence": "twice-yearly",
+      "covers": "United Kingdom",
+      "formats": "PDF; downloads",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The forecast evaluation report checks past forecasts against outturns."
+    },
+    {
+      "id": "ecmwf-open-data",
+      "name": "ECMWF open data",
+      "custodian": "European Centre for Medium-Range Weather Forecasts",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.ecmwf.int/en/forecasts/datasets/open-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "GRIB2"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A free real-time subset of ECMWF's physics-based (IFS) and machine-learned (AIFS) weather forecasts: 15 days ahead, four runs a day, at 0.25 degrees and, from 20 October 2026, 0.1 degrees for IFS.",
+      "group": "intl",
+      "holds": [
+        "projections"
+      ],
+      "companions": [
+        "agriculture",
+        "engineering"
+      ],
+      "updates": "Four runs a day",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "GRIB2",
+      "licence": "CC BY 4.0 and the ECMWF terms of use",
+      "terms": "open",
+      "status": null,
+      "note": "Mirrored on AWS, Azure and Google Cloud. Only the latest 12 runs are kept; the full archive needs a service agreement."
+    },
+    {
+      "id": "social-science-prediction",
+      "name": "Social Science Prediction Platform",
+      "custodian": "Social Science Prediction Platform",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://socialscienceprediction.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Expert forecasts of what a social programme will do, collected before the study's results are known: 88,131 predictions on 178 studies in 54 countries.",
+      "group": "research",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "As studies open for prediction",
+      "cadence": "irregular",
+      "covers": "Field studies and evaluations",
+      "formats": "Web",
+      "licence": "Terms of use (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "Forecasting needs an account; whether the forecasts can be downloaded was not stated. The page shows a 2022 copyright, so figures may be dated. Run from UC Berkeley (general knowledge)."
+    }
+  ]
+}

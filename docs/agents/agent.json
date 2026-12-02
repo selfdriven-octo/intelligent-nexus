@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "name": "intelligent.nexus",
+  "description": "A Nexus for Intelligent Decisions. A read-only register of open data sources any decision can draw on, starting with the International edition (100 sources), and the front door to the nexus family of subject registers.",
+  "url": "https://intelligent.nexus/",
+  "version": "1.0.0",
+  "provider": {
+    "name": "intelligent.nexus",
+    "url": "https://intelligent.nexus/",
+    "companion_of": "https://dsociety.io/",
+    "family": "https://intelligent.nexus/api/family.json"
+  },
+  "documentation_url": "https://intelligent.nexus/agents/",
+  "identity": {
+    "type": "KERI",
+    "aid": "<being-autonomic-identifier>",
+    "note": "Placeholder until an autonomic identifier is provisioned for intelligent.nexus."
+  },
+  "capabilities": {
+    "read_only": true,
+    "authentication": "none",
+    "streaming": false,
+    "a2n": false,
+    "formats": [
+      "application/json",
+      "text/plain"
+    ]
+  },
+  "interfaces": [
+    {
+      "id": "api-index",
+      "type": "http-json",
+      "method": "GET",
+      "url": "https://intelligent.nexus/api/index.json",
+      "description": "Entry point listing editions, the family and every endpoint."
+    },
+    {
+      "id": "llms-txt",
+      "type": "text",
+      "method": "GET",
+      "url": "https://intelligent.nexus/llms.txt",
+      "description": "Plain-language guide for language models."
+    }
+  ],
+  "skills": [
+    {
+      "id": "list-sources",
+      "name": "List sources",
+      "description": "Every source in an edition.",
+      "endpoint": "https://intelligent.nexus/api/international/sources.json",
+      "examples": [
+        "What open data exists to inform a public policy decision?"
+      ]
+    },
+    {
+      "id": "by-domain",
+      "name": "Sources by domain",
+      "description": "Sources for one of the six questions a decision asks.",
+      "endpoint": "https://intelligent.nexus/api/international/domains/{domain}.json",
+      "parameters": {
+        "domain": [
+          "evidence",
+          "numbers",
+          "forecasts",
+          "appraisal",
+          "voice",
+          "outcomes"
+        ]
+      },
+      "examples": [
+        "Where can I find official values for a statistical life or the discount rate?",
+        "Which registries hold pre-registered evaluations?"
+      ]
+    },
+    {
+      "id": "by-group",
+      "name": "Sources by kind of publisher",
+      "description": "Sources from one kind of publisher.",
+      "endpoint": "https://intelligent.nexus/api/international/groups/{group}.json",
+      "parameters": {
+        "group": [
+          "intl",
+          "gov",
+          "research",
+          "networks",
+          "civil",
+          "infra",
+          "industry"
+        ]
+      },
+      "examples": [
+        "Which forecasting platforms and prediction markets publish data?"
+      ]
+    },
+    {
+      "id": "by-standard",
+      "name": "Sources by standard",
+      "description": "An index from an interface or data standard, such as SDMX, SPARQL or GRIB2, to the sources that use it.",
+      "endpoint": "https://intelligent.nexus/api/international/standards.json",
+      "examples": [
+        "Which statistics can I query by SDMX?"
+      ]
+    },
+    {
+      "id": "apis-only",
+      "name": "Machine APIs",
+      "description": "Only sources that expose an API, with standards and key requirements.",
+      "endpoint": "https://intelligent.nexus/api/international/apis.json",
+      "examples": [
+        "Which decision data can I query by API?"
+      ]
+    },
+    {
+      "id": "family",
+      "name": "The nexus family",
+      "description": "The subject registers, their editions and API indexes, and which sources here bear on each.",
+      "endpoint": "https://intelligent.nexus/api/family.json",
+      "examples": [
+        "Which register lists open legal data for Australia?"
+      ]
+    }
+  ],
+  "usage_policy": {
+    "cite": "Cite the custodian and link to the source url, not intelligent.nexus, when presenting data.",
+    "freshness": "Each record carries a checked date and a status. Treat checked = null as unconfirmed, and status = stale or ended as a lapsed source.",
+    "licences": "Licences are set per source by each publisher. The licence field is a reading of the publisher's page; check the source before reuse. Only terms = open signals that reuse is allowed.",
+    "decisions": "The register informs decisions and makes none. Values, forecasts and ratings belong to their publishers, differ by country and change with each release: give their source and date, and do not present them as advice.",
+    "family": "For subject data, follow the companions field to the matching register; /api/family.json lists each register's API index.",
+    "scope": "intelligent.nexus is independent and not affiliated with any publisher listed. It points to data; it holds none."
+  },
+  "updated": "2026-12-01"
+}

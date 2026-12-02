@@ -1,0 +1,659 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "research",
+    "name": "Universities and research institutes",
+    "includes": "Universities, research institutes and survey programmes, from IIASA and NORC to V-Dem and the Blavatnik School."
+  },
+  "count": 20,
+  "sources": [
+    {
+      "id": "jpal-evaluations",
+      "name": "J-PAL evaluations database",
+      "custodian": "Abdul Latif Jameel Poverty Action Lab (J-PAL), MIT",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.povertyactionlab.org/evaluations",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Summaries of more than 1,200 randomised evaluations run by J-PAL affiliates in 99 countries, filterable by sector, country, outcome, status and whether data is available.",
+      "group": "research",
+      "holds": [
+        "studies",
+        "evaluations"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Randomised evaluations of anti-poverty programmes",
+      "formats": "Web",
+      "licence": "No licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not say where the data behind a study is held."
+    },
+    {
+      "id": "semantic-scholar-api",
+      "name": "Semantic Scholar Academic Graph",
+      "custodian": "Allen Institute for AI (Ai2)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.semanticscholar.org/product/api",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "214 million papers, 2.49 billion citations and 79 million authors, with a recommendations service and paper embeddings, as an API and as bulk datasets.",
+      "group": "research",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [],
+      "updates": "Continually updated",
+      "cadence": "monthly-or-faster",
+      "covers": "Scholarly papers across all fields",
+      "formats": "JSON",
+      "licence": "API Licence Agreement (terms not on the page read)",
+      "terms": "free",
+      "status": null,
+      "note": "Most endpoints need no key, but unauthenticated users share a rate limit; some endpoints and the datasets need a key."
+    },
+    {
+      "id": "v-dem",
+      "name": "V-Dem dataset",
+      "custodian": "V-Dem Institute, University of Gothenburg",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://v-dem.net/data/the-v-dem-dataset/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Version 16 (March 2026): 531 indicators and 251 indices of democracy, coded by country experts, plus 62 indicators from other sources.",
+      "group": "research",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "Annual, each March",
+      "cadence": "annual",
+      "covers": "Countries of the world over time",
+      "formats": "CSV, Stata, R, SPSS",
+      "licence": "CC BY-SA 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Index scores are not comparable across versions; past ratings can be revised. An R package, vdemdata, is available."
+    },
+    {
+      "id": "penn-world-table",
+      "name": "Penn World Table 11.0",
+      "custodian": "Groningen Growth and Development Centre, University of Groningen",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.rug.nl/ggdc/productivity/pwt/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "DOI"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Relative levels of income, output, inputs and productivity for 185 countries from 1950 to 2023.",
+      "group": "research",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Released 7 October 2025",
+      "cadence": "irregular",
+      "covers": "185 countries, 1950 to 2023",
+      "formats": "Excel, Stata; online tool",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Hosted on DataverseNL. Real GDP variables are in millions of US dollars, not per head."
+    },
+    {
+      "id": "world-happiness-report",
+      "name": "World Happiness Report data",
+      "custodian": "Wellbeing Research Centre, University of Oxford",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://worldhappiness.report/data-sharing/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The data behind each year's rankings: three-year averages of life evaluations with confidence intervals and six explanatory factors, for every edition from 2012 to 2026.",
+      "group": "research",
+      "holds": [
+        "indicators",
+        "surveys"
+      ],
+      "companions": [],
+      "updates": "Annual; latest edition 2026",
+      "cadence": "annual",
+      "covers": "Countries in the Gallup World Poll, 2012 to 2026",
+      "formats": "XLSX, XLS; PDF appendices",
+      "licence": "No licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "The Gallup World Poll microdata underneath is available only by request or subscription."
+    },
+    {
+      "id": "forecastbench",
+      "name": "ForecastBench",
+      "custodian": "Forecasting Research Institute",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.forecastbench.org/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A dynamic benchmark that scores the forecasts of language models and of superforecasters on questions that resolve after the forecast is made, with a tournament leaderboard and datasets.",
+      "group": "research",
+      "holds": [
+        "scores",
+        "predictions"
+      ],
+      "companions": [
+        "octonomous"
+      ],
+      "updates": "Continuous, as questions resolve",
+      "cadence": "monthly-or-faster",
+      "covers": "Forecasting accuracy of models and people",
+      "formats": "Datasets on GitHub and Hugging Face",
+      "licence": "CC BY-SA 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Also in octonomous.nexus. The page does not say which of GitHub or Hugging Face holds the data."
+    },
+    {
+      "id": "ssp-scenarios",
+      "name": "SSP Scenario Explorer",
+      "custodian": "International Institute for Applied Systems Analysis (IIASA)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://data.ece.iiasa.ac.at/ssp/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The Shared Socioeconomic Pathways: projections of population, education, urbanisation and GDP under five storylines, and the emissions and energy scenarios built on them.",
+      "group": "research",
+      "holds": [
+        "scenarios"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture"
+      ],
+      "updates": "Occasional releases",
+      "cadence": "irregular",
+      "covers": "Countries and world regions to 2100",
+      "formats": "Web; downloads",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The explorer has moved to ssp.apps.ece.iiasa.ac.at. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "ar6-scenarios",
+      "name": "AR6 Scenario Explorer and Database",
+      "custodian": "IIASA, for IPCC Working Group III",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://data.ece.iiasa.ac.at/ar6/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The emissions and energy scenarios assessed in the IPCC's Sixth Assessment Report, with the models, assumptions and climate outcomes behind each pathway.",
+      "group": "research",
+      "holds": [
+        "scenarios"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture",
+        "financial"
+      ],
+      "updates": "Released with AR6",
+      "cadence": "irregular",
+      "covers": "World and regions, to 2100",
+      "formats": "Web; downloads",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "Script-only. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "social-science-prediction",
+      "name": "Social Science Prediction Platform",
+      "custodian": "Social Science Prediction Platform",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://socialscienceprediction.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Expert forecasts of what a social programme will do, collected before the study's results are known: 88,131 predictions on 178 studies in 54 countries.",
+      "group": "research",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "As studies open for prediction",
+      "cadence": "irregular",
+      "covers": "Field studies and evaluations",
+      "formats": "Web",
+      "licence": "Terms of use (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "Forecasting needs an account; whether the forecasts can be downloaded was not stated. The page shows a 2022 copyright, so figures may be dated. Run from UC Berkeley (general knowledge)."
+    },
+    {
+      "id": "tufts-cea-registry",
+      "name": "Tufts CEA Registry",
+      "custodian": "Center for the Evaluation of Value and Risk in Health, Tufts Medical Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://cevr.tuftsmedicalcenter.org/databases/cea-registry",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "More than 10,000 cost-utility analyses published since 1976, with their methods, cost-effectiveness ratios and utility weights.",
+      "group": "research",
+      "holds": [
+        "cost-effectiveness",
+        "values"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Quarterly; a year's articles are complete by the next autumn",
+      "cadence": "quarterly",
+      "covers": "Health interventions worldwide",
+      "formats": "Web",
+      "licence": "Premium access through ISPOR membership or by arrangement",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Custom analysis is a paid service. Whether a basic tier is free was not stated."
+    },
+    {
+      "id": "rff-scc-explorer",
+      "name": "Social Cost of Carbon Explorer",
+      "custodian": "Resources for the Future",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.rff.org/publications/data-tools/scc-explorer/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Updated estimates of the damage from one more tonne of carbon dioxide, methane or nitrous oxide, from the open-source GIVE model, at 2% and 3% discount rates, with the temperature, sea level and damage paths behind them.",
+      "group": "research",
+      "holds": [
+        "values",
+        "code"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture",
+        "financial"
+      ],
+      "updates": "Published September 2022; updated 14 May 2026",
+      "cadence": "irregular",
+      "covers": "Global",
+      "formats": "Web tool",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The US federal estimates were withdrawn in January 2025 (Executive Order 14154); this tool is one of the independent estimates that remain."
+    },
+    {
+      "id": "participedia",
+      "name": "Participedia",
+      "custodian": "Participedia Project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://participedia.net/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A crowdsourced database of cases of public participation, the methods used (citizens' juries, participatory budgeting and others) and the organisations behind them.",
+      "group": "research",
+      "holds": [
+        "deliberation"
+      ],
+      "companions": [],
+      "updates": "Continuous, by contributors",
+      "cadence": "monthly-or-faster",
+      "covers": "Democratic innovations worldwide",
+      "formats": "Web; CSV",
+      "licence": "CC BY-NC-SA 3.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "world-values-survey",
+      "name": "World Values Survey",
+      "custodian": "World Values Survey Association",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.worldvaluessurvey.org/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Repeated national surveys of values and beliefs since 1981, now in its eighth wave, with online analysis and downloadable data for each wave.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "By wave, about every five years",
+      "cadence": "irregular",
+      "covers": "About a hundred countries over all waves",
+      "formats": "SPSS, Stata, R, SAS (general knowledge)",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little. Downloads need a free registration and are for non-commercial use (general knowledge)."
+    },
+    {
+      "id": "ess-data-portal",
+      "name": "European Social Survey Data Portal",
+      "custodian": "European Social Survey ERIC",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.europeansocialsurvey.org/data-portal",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Attitudes, beliefs and behaviour across Europe every two years since 2002: rounds 1 to 11 and the CRONOS online panel, to search, visualise, build a custom file or download.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "Every two years; ESS11 edition 4.2 on 2 July 2026",
+      "cadence": "irregular",
+      "covers": "Participating European countries",
+      "formats": "Download; custom data files",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Notices in 2026 flag interviewer-entry errors in one ESS11 variable and incorrect weights for Iceland."
+    },
+    {
+      "id": "afrobarometer",
+      "name": "Afrobarometer data",
+      "custodian": "Afrobarometer",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.afrobarometer.org/data/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Public attitude surveys across Africa on democracy, governance and society: country datasets by round, a merged multi-country file with codebook, geocoded data and online analysis.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "By round",
+      "cadence": "irregular",
+      "covers": "African countries",
+      "formats": "Data sets with codebooks; online analysis",
+      "licence": "Data usage and access policy (linked, not quoted); described as free to use",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "general-social-survey",
+      "name": "General Social Survey",
+      "custodian": "NORC at the University of Chicago",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://gss.norc.org/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Attitudes, behaviours and attributes of the American public, measured since 1972. The latest release is the 2024 cross-section.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "Every two years or so; latest 2024",
+      "cadence": "irregular",
+      "covers": "United States, 1972 onward",
+      "formats": "SAS, Stata, SPSS; Data Explorer extracts",
+      "licence": "Terms and conditions (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "australian-data-archive",
+      "name": "Australian Data Archive",
+      "custodian": "Australian Data Archive, Australian National University",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://ada.edu.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Over 1,700 social science datasets from 1838 to the present, including election and politics studies, social attitudes surveys and public opinion polls, catalogued in a Dataverse.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "As deposits arrive",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Dataverse",
+      "licence": "Access conditions set per dataset (general knowledge)",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not state registration or access conditions."
+    },
+    {
+      "id": "oxcgrt",
+      "name": "Oxford COVID-19 Government Response Tracker",
+      "custodian": "Blavatnik School of Government, University of Oxford",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://github.com/OxCGRT/covid-policy-dataset",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Daily records of 24 government policy responses to COVID-19 (closures, economic support, health system, vaccination) and four indices, for 185 countries and 210 subnational jurisdictions over 2020, 2021 and 2022.",
+      "group": "research",
+      "holds": [
+        "decisions"
+      ],
+      "companions": [
+        "healthcare",
+        "government"
+      ],
+      "updates": "Final version published June 2023",
+      "cadence": "irregular",
+      "covers": "185 countries and 210 subnational jurisdictions, 2020 to 2022",
+      "formats": "CSV (27 files); Markdown codebook",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": "ended",
+      "note": "An archive: the tracker is complete and no longer updated. It remains the largest open record of comparable government decisions in one crisis."
+    },
+    {
+      "id": "indigo",
+      "name": "INDIGO",
+      "custodian": "Government Outcomes Lab, Blavatnik School of Government, University of Oxford",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://golab.bsg.ox.ac.uk/knowledge-bank/indigo/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "INDIGO Data Standard",
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Open data on outcomes-based contracts: an impact bond dataset, a directory of outcomes funds and a pipeline of planned projects, with the INDIGO data standard that describes them.",
+      "group": "research",
+      "holds": [
+        "commitments",
+        "evaluations"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Data standard documentation updated 28 October 2026",
+      "cadence": "irregular",
+      "covers": "Outcomes-based projects worldwide",
+      "formats": "Download; code on GitHub",
+      "licence": "Openly available to access, use and share, as the page states; a Creative Commons page is linked",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "institute-for-replication",
+      "name": "Institute for Replication",
+      "custodian": "Institute for Replication (I4R)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://i4replication.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Reproductions and replications of published empirical research, mostly in economics and the social sciences, from replication games run worldwide: more than 232 discussion papers so far.",
+      "group": "research",
+      "holds": [
+        "replications"
+      ],
+      "companions": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Published social science",
+      "formats": "Web; PDF",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

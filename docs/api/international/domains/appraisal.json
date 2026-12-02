@@ -1,0 +1,499 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "appraisal",
+    "title": "Appraisal & values",
+    "question": "What each option is worth",
+    "summary": "How options are compared. Treasuries publish appraisal guidance and the values that go into it: a statistical life, travel time, wellbeing, carbon and the discount rate. Research groups and charities publish benefit-cost and cost-effectiveness results. The values differ by country, change with each revision, and the most detailed sets are sold."
+  },
+  "count": 15,
+  "sources": [
+    {
+      "id": "green-book",
+      "name": "The Green Book",
+      "custodian": "HM Treasury",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The UK government's guidance on appraising options before spending or regulating, rewritten as a much shorter 2026 edition after the Green Book Review 2025, with a collection of supplementary guidance.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "Revised February 2026; discounting changed 28 October 2026",
+      "cadence": "irregular",
+      "covers": "UK central government",
+      "formats": "HTML; PDF (86 pages)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Business case guidance has moved to a separate GOV.UK site."
+    },
+    {
+      "id": "green-book-wellbeing",
+      "name": "Wellbeing guidance for appraisal",
+      "custodian": "HM Treasury",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.gov.uk/government/publications/green-book-supplementary-guidance-wellbeing",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Supplementary Green Book guidance on where wellbeing belongs in appraisal and how to put a money value on changes in life satisfaction, with a background paper on monetising effect sizes.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Published July 2021; last updated November 2022",
+      "cadence": "irregular",
+      "covers": "UK central government appraisal",
+      "formats": "HTML; PDF",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "tag-data-book",
+      "name": "TAG data book",
+      "custodian": "Department for Transport",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.gov.uk/government/publications/tag-data-book",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every appraisal and modelling value used in the UK's transport analysis guidance, in one workbook: values of time, of accidents and casualties, of carbon and air quality, and the forecasts behind them.",
+      "group": "gov",
+      "holds": [
+        "values"
+      ],
+      "companions": [
+        "engineering"
+      ],
+      "updates": "Version 2.03; page updated 5 November 2026",
+      "cadence": "twice-yearly",
+      "covers": "Transport appraisal in the United Kingdom",
+      "formats": "XLSM (5.75 MB)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page does not list what the workbook holds; the kinds of value are from general knowledge."
+    },
+    {
+      "id": "omb-circulars",
+      "name": "OMB Circulars A-4 and A-94",
+      "custodian": "Office of Management and Budget",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.whitehouse.gov/omb/information-for-agencies/circulars/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The US federal rules for regulatory analysis (Circular A-4) and for benefit-cost analysis of federal programmes (Circular A-94), with the discount rates updated in Appendix C.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "A-94 Appendix C discount rates dated 6 March 2026",
+      "cadence": "annual",
+      "covers": "US federal agencies",
+      "formats": "PDF",
+      "licence": "US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page lists Circular A-4 of 17 September 2003. OMB rescinded the November 2023 revision on 12 February 2025 (memorandum M-25-15) and reinstated the 2003 text."
+    },
+    {
+      "id": "dot-vsl",
+      "name": "Value of a statistical life guidance",
+      "custodian": "US Department of Transportation",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.transportation.gov/office-policy/transportation-policy/revised-departmental-guidance-on-valuation-of-a-statistical-life-in-economic-analysis",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The value of a statistical life the department uses in economic analysis: US$14.2 million for analyses with a 2025 base year, adjusted each year for prices and real income.",
+      "group": "gov",
+      "holds": [
+        "values",
+        "guidance"
+      ],
+      "companions": [
+        "engineering"
+      ],
+      "updates": "Annual adjustment; effective 20 March 2026",
+      "cadence": "annual",
+      "covers": "US transportation analysis",
+      "formats": "Guidance and memo (documents)",
+      "licence": "US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The method dates from 2013; the guidance will be revised again only for a larger change of method."
+    },
+    {
+      "id": "oia-vsl",
+      "name": "Value of statistical life guidance note",
+      "custodian": "Office of Impact Analysis, Department of the Prime Minister and Cabinet",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://oia.pmc.gov.au/resources/guidance-assessing-impacts/value-statistical-life",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The values Australian governments use for a life and a life year in impact analysis: A$5.87 million and A$253,000 in 2025 dollars.",
+      "group": "gov",
+      "holds": [
+        "values",
+        "guidance"
+      ],
+      "companions": [
+        "government",
+        "healthcare"
+      ],
+      "updates": "Updated 4 February 2026",
+      "cadence": "annual",
+      "covers": "Australian Government impact analysis",
+      "formats": "PDF, DOCX",
+      "licence": "Copyright and disclaimer page linked; no licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "atap-guidelines",
+      "name": "Australian Transport Assessment and Planning Guidelines",
+      "custodian": "Australian Transport Assessment and Planning Steering Committee",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.atap.gov.au/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The framework for planning and assessing transport systems in Australia, which replaced the National Guidelines for Transport System Management, with the parameter values used in cost-benefit analysis.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "engineering"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Australian transport planning",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "nz-cbax",
+      "name": "CBAx",
+      "custodian": "The Treasury, New Zealand",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.treasury.govt.nz/information-and-services/state-sector-leadership/investment-management/plan-investment-choices/cost-benefit-analysis-including-public-sector-discount-rates/treasurys-cbax-tool",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A spreadsheet model with a database of New Zealand values for monetising impacts, including wellbeing values and values licensed from the Australian Social Value Bank. The public sector discount rate is 5%, with 2% as an alternative.",
+      "group": "gov",
+      "holds": [
+        "values",
+        "guidance"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "CBAx for Budget 2023, released October 2022",
+      "cadence": "irregular",
+      "covers": "New Zealand public sector",
+      "formats": "Spreadsheet",
+      "licence": "No licence stated; the Social Value Bank values need a sub-licence from the Treasury",
+      "terms": "free",
+      "status": "stale",
+      "note": "The page was last updated 7 October 2022."
+    },
+    {
+      "id": "eu-better-regulation",
+      "name": "Better Regulation guidelines and toolbox",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://commission.europa.eu/law/law-making-process/planning-and-proposing-law/better-regulation/better-regulation-guidelines-and-toolbox_en",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The principles and tools the Commission follows when it prepares an initiative and when it evaluates existing law: impact assessment, consultation, costs and benefits, and evaluation.",
+      "group": "gov",
+      "holds": [
+        "guidance"
+      ],
+      "companions": [
+        "legal",
+        "government"
+      ],
+      "updates": "Toolbox 1 December 2025; guidelines 3 November 2021",
+      "cadence": "irregular",
+      "covers": "European Commission initiatives",
+      "formats": "PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "wsipp-benefit-cost",
+      "name": "WSIPP benefit-cost results",
+      "custodian": "Washington State Institute for Public Policy",
+      "jurisdiction": "us-wa",
+      "located_in": "us",
+      "domain": "appraisal",
+      "url": "https://www.wsipp.wa.gov/BenefitCost",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Benefit-cost ratios, and the chance that benefits exceed costs, for programmes in eleven policy areas from juvenile justice and child welfare to education, health, substance use and workforce development.",
+      "group": "gov",
+      "holds": [
+        "cost-effectiveness"
+      ],
+      "companions": [
+        "legal",
+        "healthcare"
+      ],
+      "updates": "Method last updated December 2024; reviews to April 2026",
+      "cadence": "irregular",
+      "covers": "Programmes reviewed for Washington State",
+      "formats": "Web tables; PDF reports and technical documentation",
+      "licence": "No licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "Current estimates replace old ones. No CSV download was found."
+    },
+    {
+      "id": "tufts-cea-registry",
+      "name": "Tufts CEA Registry",
+      "custodian": "Center for the Evaluation of Value and Risk in Health, Tufts Medical Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://cevr.tuftsmedicalcenter.org/databases/cea-registry",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "More than 10,000 cost-utility analyses published since 1976, with their methods, cost-effectiveness ratios and utility weights.",
+      "group": "research",
+      "holds": [
+        "cost-effectiveness",
+        "values"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Quarterly; a year's articles are complete by the next autumn",
+      "cadence": "quarterly",
+      "covers": "Health interventions worldwide",
+      "formats": "Web",
+      "licence": "Premium access through ISPOR membership or by arrangement",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Custom analysis is a paid service. Whether a basic tier is free was not stated."
+    },
+    {
+      "id": "givewell-cea",
+      "name": "GiveWell cost-effectiveness models",
+      "custodian": "GiveWell",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.givewell.org/how-we-work/our-criteria/cost-effectiveness/cost-effectiveness-models",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Open spreadsheets estimating value per dollar for the programmes GiveWell recommends (malaria chemoprevention, bed nets, vitamin A, incentives for vaccination), with a tool for varying moral weights.",
+      "group": "civil",
+      "holds": [
+        "cost-effectiveness",
+        "values"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Updated September 2026",
+      "cadence": "irregular",
+      "covers": "Global health and development programmes",
+      "formats": "Google Sheets",
+      "licence": "CC BY-NC-SA 3.0 US (the site's licence)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "copenhagen-consensus",
+      "name": "Copenhagen Consensus research",
+      "custodian": "Copenhagen Consensus Center",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://copenhagenconsensus.com/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Benefit-cost research ranking development priorities, including Halftime for the SDGs and country projects for Bangladesh, Haiti, India, Malawi and Ghana.",
+      "group": "civil",
+      "holds": [
+        "cost-effectiveness"
+      ],
+      "companions": [
+        "government",
+        "healthcare"
+      ],
+      "updates": "Occasional; news on the page dates from 2023",
+      "cadence": "irregular",
+      "covers": "Development priorities worldwide",
+      "formats": "Web; reports and books",
+      "licence": "No licence stated",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-social-value-bank",
+      "name": "UK Social Value Bank",
+      "custodian": "HACT",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://hact.org.uk/tools-and-services/uk-social-value-bank/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "137 outcome values built from wellbeing valuation, each a wellbeing value, a health top-up and, where it applies, a saving to the state. Version 8 added 45 values; aligned with the Green Book.",
+      "group": "civil",
+      "holds": [
+        "values"
+      ],
+      "companions": [
+        "housing"
+      ],
+      "updates": "Version 8; page updated 9 November 2026",
+      "cadence": "irregular",
+      "covers": "Social outcomes in the United Kingdom",
+      "formats": "Online platform (Social Value Insight)",
+      "licence": "Subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Built from Understanding Society and ONS data with Simetrica-Jacobs."
+    },
+    {
+      "id": "rff-scc-explorer",
+      "name": "Social Cost of Carbon Explorer",
+      "custodian": "Resources for the Future",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.rff.org/publications/data-tools/scc-explorer/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Updated estimates of the damage from one more tonne of carbon dioxide, methane or nitrous oxide, from the open-source GIVE model, at 2% and 3% discount rates, with the temperature, sea level and damage paths behind them.",
+      "group": "research",
+      "holds": [
+        "values",
+        "code"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture",
+        "financial"
+      ],
+      "updates": "Published September 2022; updated 14 May 2026",
+      "cadence": "irregular",
+      "covers": "Global",
+      "formats": "Web tool",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The US federal estimates were withdrawn in January 2025 (Executive Order 14154); this tool is one of the independent estimates that remain."
+    }
+  ]
+}

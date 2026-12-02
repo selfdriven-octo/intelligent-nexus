@@ -1,0 +1,52 @@
+# intelligent.nexus
+
+> A Nexus for Intelligent Decisions. An independent, read-only register of the open data sources any decision can draw on, whatever its subject, and the front door to the nexus family of subject registers. First edition: International, 100 sources, compiled 2026-12-01.
+
+Use the JSON endpoints below rather than scraping the HTML. Cite each source's custodian and url. Only records with "terms": "open" allow reuse; "free" means free to read with rights reserved or reuse limited, and "restricted" means paid, by membership or open only to some users. Records with "checked": null are unconfirmed. The register informs decisions and makes none: values, forecasts and ratings belong to their publishers and change with each release.
+
+## Machine interface
+
+- [API index](https://intelligent.nexus/api/index.json): every edition and endpoint
+- [The family](https://intelligent.nexus/api/family.json): the subject registers and their API indexes
+- [Agent card](https://intelligent.nexus/.well-known/agent.json): capabilities, skills and usage policy
+- [All International sources](https://intelligent.nexus/api/international/sources.json)
+- [International sources with an API](https://intelligent.nexus/api/international/apis.json)
+- [Sources by standard](https://intelligent.nexus/api/international/standards.json): from an interface or data standard such as SDMX to the sources that use it
+
+## By domain
+
+- [Evidence & research](https://intelligent.nexus/api/international/domains/evidence.json): What is already known. Before deciding, find out what has been tried. Evidence networks such as Cochrane, Campbell and 3ie synthesise studies; toolkits rate approaches for schools, policing and youth work; open indexes such as OpenAlex, Crossref and Wikidata hold the metadata, and a database of retractions says what to stop citing. Most toolkits publish their ratings as web pages, not as data.
+- [Statistics & indicators](https://intelligent.nexus/api/international/domains/numbers.json): What the numbers say now. The baseline a decision starts from. International bodies publish indicators for every country, statistical offices serve their own through SDMX and REST APIs, and research groups add indices of governance, democracy and productivity. Our World in Data joins many of them under an open licence.
+- [Forecasts & scenarios](https://intelligent.nexus/api/international/domains/forecasts.json): What is likely to happen. Official forecasters such as the CBO and the OBR publish projections and check some of them against what happened. Central banks survey professional forecasters. Crowd platforms and prediction markets publish probabilities and prices. Scenario databases give the long run. Nobody keeps the forecasts in one place: the aggregator that tried has gone.
+- [Appraisal & values](https://intelligent.nexus/api/international/domains/appraisal.json): What each option is worth. How options are compared. Treasuries publish appraisal guidance and the values that go into it: a statistical life, travel time, wellbeing, carbon and the discount rate. Research groups and charities publish benefit-cost and cost-effectiveness results. The values differ by country, change with each revision, and the most detailed sets are sold.
+- [Consultation & opinion](https://intelligent.nexus/api/international/domains/voice.json): What people say and want. What the people affected think. Governments publish consultations and petitions, a few of them as data. Citizens' assemblies and other deliberative processes are catalogued. Long-running surveys, from the World Values Survey to the Afrobarometer, record values and opinion. Most survey microdata is free after registration; very little carries an open licence.
+- [Evaluation & records](https://intelligent.nexus/api/international/domains/outcomes.json): What was decided, and what happened. The part most often missing. Registries record plans; evaluation groups rate results; replication projects test findings. Records of decisions themselves are rare: the UK publishes its ministerial directions, trackers log policies as they are adopted, and standards such as DMN, PROV-O and decision records describe how a decision could be kept.
+
+## By kind of publisher
+
+- [International organisations](https://intelligent.nexus/api/international/groups/intl.json): The UN and its agencies, the World Bank, the IMF, the OECD, ECMWF, the NGFS and IATI.
+- [Governments, parliaments and the EU](https://intelligent.nexus/api/international/groups/gov.json): Statistical offices, treasuries, evaluation units, parliaments, central banks and the European Commission.
+- [Universities and research institutes](https://intelligent.nexus/api/international/groups/research.json): Universities, research institutes and survey programmes, from IIASA and NORC to V-Dem and the Blavatnik School.
+- [Evidence networks and registries](https://intelligent.nexus/api/international/groups/networks.json): Bodies that synthesise evidence or register studies: Cochrane, Campbell, 3ie, Epistemonikos, What Works centres and the AEA registry.
+- [Non-profits and civic projects](https://intelligent.nexus/api/international/groups/civil.json): Charities, think tanks and civic technology projects.
+- [Open infrastructure and standards](https://intelligent.nexus/api/international/groups/infra.json): Shared research infrastructure and the standards for recording decisions: OpenAlex, Crossref, Wikidata, OSF, Decidim, OMG and W3C.
+- [Companies and platforms](https://intelligent.nexus/api/international/groups/industry.json): Companies and their platforms, including forecasting platforms and prediction markets.
+
+## The family
+
+- [government.nexus](https://government.nexus/): A Nexus for Intelligent Governance. Australia, 78 sources. API: https://government.nexus/api/index.json
+- [housing.nexus](https://housing.nexus/): A Nexus for Intelligent Housing. Australia, 68 sources. API: https://housing.nexus/api/index.json
+- [standards.nexus](https://standards.nexus/): A Nexus for Intelligent Standards. International, 91 sources. API: https://standards.nexus/api/index.json
+- [legal.nexus](https://legal.nexus/): A Nexus for Intelligent Law. International, 126 sources; Australia, 61 sources. API: https://legal.nexus/api/index.json
+- [banking.nexus](https://banking.nexus/): A Nexus for Intelligent Banking. Australia, 64 sources. API: https://banking.nexus/api/index.json
+- [financial.nexus](https://financial.nexus/): A Nexus for Intelligent Financial Decisions. International, 150 sources. API: https://financial.nexus/api/index.json
+- [healthcare.nexus](https://healthcare.nexus/): A Nexus for Intelligent Healthcare. International, 158 sources. API: https://healthcare.nexus/api/index.json
+- [engineering.nexus](https://engineering.nexus/): A Nexus for Intelligent Engineering. International, 99 sources; Australia, 49 sources. API: https://engineering.nexus/api/index.json
+- [agriculture.nexus](https://agriculture.nexus/): A Nexus for Intelligent Agricultural Decisions. International, 225 sources; Australia, 107 sources. API: https://agriculture.nexus/api/index.json
+- [octonomous.nexus](https://octonomous.nexus/): A Nexus for Intelligent Autonomous AI Decisions. International, 111 sources. API: https://octonomous.nexus/api/index.json
+
+## For people
+
+- [Home: editions and the family](https://intelligent.nexus/)
+- [International edition](https://intelligent.nexus/international/)
+- [Agent interface guide](https://intelligent.nexus/agents/)

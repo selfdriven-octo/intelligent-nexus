@@ -1,0 +1,187 @@
+{
+  "name": "intelligent.nexus",
+  "tagline": "A Nexus for Intelligent Decisions",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "description": "Read-only JSON index of open data sources for decisions, and of the nexus family of subject registers. Static files; no key, no rate limit beyond GitHub Pages.",
+  "editions": [
+    {
+      "id": "international",
+      "name": "International",
+      "count": 100,
+      "page": "https://intelligent.nexus/international/",
+      "sources": "https://intelligent.nexus/api/international/sources.json",
+      "apis": "https://intelligent.nexus/api/international/apis.json",
+      "standards": "https://intelligent.nexus/api/international/standards.json",
+      "groups": [
+        {
+          "id": "intl",
+          "name": "International organisations",
+          "url": "https://intelligent.nexus/api/international/groups/intl.json"
+        },
+        {
+          "id": "gov",
+          "name": "Governments, parliaments and the EU",
+          "url": "https://intelligent.nexus/api/international/groups/gov.json"
+        },
+        {
+          "id": "research",
+          "name": "Universities and research institutes",
+          "url": "https://intelligent.nexus/api/international/groups/research.json"
+        },
+        {
+          "id": "networks",
+          "name": "Evidence networks and registries",
+          "url": "https://intelligent.nexus/api/international/groups/networks.json"
+        },
+        {
+          "id": "civil",
+          "name": "Non-profits and civic projects",
+          "url": "https://intelligent.nexus/api/international/groups/civil.json"
+        },
+        {
+          "id": "infra",
+          "name": "Open infrastructure and standards",
+          "url": "https://intelligent.nexus/api/international/groups/infra.json"
+        },
+        {
+          "id": "industry",
+          "name": "Companies and platforms",
+          "url": "https://intelligent.nexus/api/international/groups/industry.json"
+        }
+      ],
+      "domains": [
+        {
+          "id": "evidence",
+          "name": "Evidence & research",
+          "question": "What is already known",
+          "url": "https://intelligent.nexus/api/international/domains/evidence.json"
+        },
+        {
+          "id": "numbers",
+          "name": "Statistics & indicators",
+          "question": "What the numbers say now",
+          "url": "https://intelligent.nexus/api/international/domains/numbers.json"
+        },
+        {
+          "id": "forecasts",
+          "name": "Forecasts & scenarios",
+          "question": "What is likely to happen",
+          "url": "https://intelligent.nexus/api/international/domains/forecasts.json"
+        },
+        {
+          "id": "appraisal",
+          "name": "Appraisal & values",
+          "question": "What each option is worth",
+          "url": "https://intelligent.nexus/api/international/domains/appraisal.json"
+        },
+        {
+          "id": "voice",
+          "name": "Consultation & opinion",
+          "question": "What people say and want",
+          "url": "https://intelligent.nexus/api/international/domains/voice.json"
+        },
+        {
+          "id": "outcomes",
+          "name": "Evaluation & records",
+          "question": "What was decided, and what happened",
+          "url": "https://intelligent.nexus/api/international/domains/outcomes.json"
+        }
+      ]
+    }
+  ],
+  "family": {
+    "url": "https://intelligent.nexus/api/family.json",
+    "registers": [
+      {
+        "id": "government",
+        "name": "government.nexus",
+        "api": "https://government.nexus/api/index.json"
+      },
+      {
+        "id": "housing",
+        "name": "housing.nexus",
+        "api": "https://housing.nexus/api/index.json"
+      },
+      {
+        "id": "standards",
+        "name": "standards.nexus",
+        "api": "https://standards.nexus/api/index.json"
+      },
+      {
+        "id": "legal",
+        "name": "legal.nexus",
+        "api": "https://legal.nexus/api/index.json"
+      },
+      {
+        "id": "banking",
+        "name": "banking.nexus",
+        "api": "https://banking.nexus/api/index.json"
+      },
+      {
+        "id": "financial",
+        "name": "financial.nexus",
+        "api": "https://financial.nexus/api/index.json"
+      },
+      {
+        "id": "healthcare",
+        "name": "healthcare.nexus",
+        "api": "https://healthcare.nexus/api/index.json"
+      },
+      {
+        "id": "engineering",
+        "name": "engineering.nexus",
+        "api": "https://engineering.nexus/api/index.json"
+      },
+      {
+        "id": "agriculture",
+        "name": "agriculture.nexus",
+        "api": "https://agriculture.nexus/api/index.json"
+      },
+      {
+        "id": "octonomous",
+        "name": "octonomous.nexus",
+        "api": "https://octonomous.nexus/api/index.json"
+      }
+    ]
+  },
+  "record_fields": {
+    "id": "stable slug",
+    "name": "source name",
+    "custodian": "publisher responsible for the source",
+    "jurisdiction": "lower-case ISO 3166 code (us, gb, au, nz, de, us-wa, au-nsw), eu, or int for international bodies, open projects and platforms that publish for the world",
+    "located_in": "the parent of a state (us for us-wa, au for au-nsw), otherwise null",
+    "domain": "one of the six domain ids",
+    "url": "publisher's own address",
+    "access": "API|Download|Repository|Search|Documents",
+    "standards": "interface and data standards the source uses, e.g. REST, SDMX, SPARQL, GRIB2, OWL",
+    "key_required": "true if a key, account or registration is needed, false if not, null where the publisher does not say",
+    "checked": "ISO date the address was last confirmed against the publisher, null if unconfirmed",
+    "description": "one or two sentence summary",
+    "group": "kind of publisher: intl|gov|research|networks|civil|infra|industry",
+    "holds": "kinds of material, from a fixed list: reviews|studies|toolkit|metadata|retractions|facts|indicators|microdata|projections|scenarios|predictions|markets|scores|guidance|values|cost-effectiveness|consultations|petitions|deliberation|surveys|registrations|evaluations|replications|commitments|decisions|specification|code",
+    "companions": "the nexus family registers the source also bears on: government|housing|standards|legal|banking|financial|healthcare|engineering|agriculture|octonomous",
+    "updates": "how often the publisher updates it, or its latest release, in words",
+    "cadence": "monthly-or-faster|quarterly|twice-yearly|annual|irregular|unstated",
+    "covers": "what the source spans",
+    "formats": "file formats or interface",
+    "licence": "licence as the publisher states it, or a pointer to its terms",
+    "terms": "open|free|restricted: open licence, public domain or US government work; free of charge with rights reserved or reuse limited; paid, by membership or open only to some users",
+    "status": "null if current and usable, else stale|ended|not-open|paused|planned",
+    "note": "a caveat worth knowing, or null"
+  },
+  "related": [
+    {
+      "name": "dSociety.io",
+      "url": "https://dsociety.io/"
+    },
+    {
+      "name": "selfdriven.nexus",
+      "url": "https://selfdriven.nexus/"
+    },
+    {
+      "name": "cardano.nexus",
+      "url": "https://cardano.nexus/"
+    }
+  ]
+}

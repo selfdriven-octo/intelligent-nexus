@@ -1,0 +1,3400 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "home": "https://intelligent.nexus/international/",
+  "agents": "https://intelligent.nexus/agents/",
+  "domains": [
+    {
+      "id": "evidence",
+      "title": "Evidence & research",
+      "question": "What is already known"
+    },
+    {
+      "id": "numbers",
+      "title": "Statistics & indicators",
+      "question": "What the numbers say now"
+    },
+    {
+      "id": "forecasts",
+      "title": "Forecasts & scenarios",
+      "question": "What is likely to happen"
+    },
+    {
+      "id": "appraisal",
+      "title": "Appraisal & values",
+      "question": "What each option is worth"
+    },
+    {
+      "id": "voice",
+      "title": "Consultation & opinion",
+      "question": "What people say and want"
+    },
+    {
+      "id": "outcomes",
+      "title": "Evaluation & records",
+      "question": "What was decided, and what happened"
+    }
+  ],
+  "groups": [
+    {
+      "id": "intl",
+      "name": "International organisations"
+    },
+    {
+      "id": "gov",
+      "name": "Governments, parliaments and the EU"
+    },
+    {
+      "id": "research",
+      "name": "Universities and research institutes"
+    },
+    {
+      "id": "networks",
+      "name": "Evidence networks and registries"
+    },
+    {
+      "id": "civil",
+      "name": "Non-profits and civic projects"
+    },
+    {
+      "id": "infra",
+      "name": "Open infrastructure and standards"
+    },
+    {
+      "id": "industry",
+      "name": "Companies and platforms"
+    }
+  ],
+  "jurisdictions": [
+    {
+      "code": "au",
+      "name": "Australia"
+    },
+    {
+      "code": "au-nsw",
+      "name": "New South Wales"
+    },
+    {
+      "code": "de",
+      "name": "Germany"
+    },
+    {
+      "code": "eu",
+      "name": "European Union"
+    },
+    {
+      "code": "gb",
+      "name": "United Kingdom"
+    },
+    {
+      "code": "int",
+      "name": "International"
+    },
+    {
+      "code": "nz",
+      "name": "New Zealand"
+    },
+    {
+      "code": "us",
+      "name": "United States"
+    },
+    {
+      "code": "us-wa",
+      "name": "Washington State"
+    }
+  ],
+  "count": 100,
+  "sources": [
+    {
+      "id": "cochrane-library",
+      "name": "Cochrane Library",
+      "custodian": "Cochrane, published by Wiley",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.cochranelibrary.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Cochrane's databases of independent evidence: the Cochrane Database of Systematic Reviews and CENTRAL, a register of reports of controlled trials. A basic search also reaches Epistemonikos.",
+      "group": "networks",
+      "holds": [
+        "reviews",
+        "studies"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Reviews published continuously; CENTRAL monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Health care, public health and health policy",
+      "formats": "Web; citation export",
+      "licence": "Cochrane and Wiley terms; access terms were not on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The home page refused the reader; the About page opened. CENTRAL records hold citations and abstracts, not full text. Whether a review's full text is free depends on the country and the review's age (general knowledge)."
+    },
+    {
+      "id": "campbell-library",
+      "name": "Campbell Collaboration evidence library",
+      "custodian": "Campbell Collaboration",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.campbellcollaboration.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Systematic reviews and evidence and gap maps on social policy, from eleven coordinating groups covering education, crime and justice, social welfare, international development, climate, disability, ageing and management.",
+      "group": "networks",
+      "holds": [
+        "reviews"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "As reviews are published",
+      "cadence": "irregular",
+      "covers": "Social and economic policy worldwide",
+      "formats": "Web; PDF",
+      "licence": "No licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The reviews appear in the open access journal Campbell Systematic Reviews, published by Wiley (general knowledge; the journal page refused the reader)."
+    },
+    {
+      "id": "3ie-development-evidence",
+      "name": "3ie Development Evidence Portal",
+      "custodian": "International Initiative for Impact Evaluation (3ie)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://developmentevidence.3ieimpact.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Impact evaluations and systematic reviews of development programmes in low- and middle-income countries, with evidence gap maps.",
+      "group": "networks",
+      "holds": [
+        "studies",
+        "reviews"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Low- and middle-income countries",
+      "formats": "Web",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The portal is script-only and 3ie's page about it refused the reader, so this record is from general knowledge."
+    },
+    {
+      "id": "epistemonikos",
+      "name": "Epistemonikos",
+      "custodian": "Epistemonikos Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.epistemonikos.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A database of systematic reviews, overviews and the primary studies they include, cross-linked so that a question leads to every review that answers it. Searchable in nine languages.",
+      "group": "networks",
+      "holds": [
+        "reviews",
+        "studies"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "New reviews added continuously; saved searches alert on them",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 100,000 systematic reviews, mostly health",
+      "formats": "Web; API",
+      "licence": "CC BY 3.0",
+      "terms": "open",
+      "status": null,
+      "note": "An API is linked at api.epistemonikos.org; its terms and limits were not on the page read. Figures are from testimonials quoted on the page."
+    },
+    {
+      "id": "wwc-study-reviews",
+      "name": "What Works Clearinghouse: data from study reviews",
+      "custodian": "Institute of Education Sciences, US Department of Education",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://ies.ed.gov/ncee/wwc/StudyFindings",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every study the What Works Clearinghouse has reviewed, with its rating, findings, effect sizes, sample sizes, evidence tier and outcome domain, as one merged file or three linked spreadsheets.",
+      "group": "gov",
+      "holds": [
+        "studies",
+        "toolkit"
+      ],
+      "companions": [],
+      "updates": "Described as dynamically updated",
+      "cadence": "unstated",
+      "covers": "Education interventions in the United States",
+      "formats": "Flat file; spreadsheets",
+      "licence": "No licence on the page; a US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page gives no release dates. The non-merged studies file also lists studies that did not meet WWC standards."
+    },
+    {
+      "id": "eef-toolkit",
+      "name": "EEF Teaching and Learning Toolkit",
+      "custodian": "Education Endowment Foundation",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Approaches to teaching rated on cost, strength of evidence and impact in months of progress, with an Early Years Toolkit beside it. Offered as best bets to use alongside professional judgement.",
+      "group": "networks",
+      "holds": [
+        "toolkit"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "School and early years education, mostly English evidence",
+      "formats": "Web",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little. No download of the ratings was found."
+    },
+    {
+      "id": "jpal-evaluations",
+      "name": "J-PAL evaluations database",
+      "custodian": "Abdul Latif Jameel Poverty Action Lab (J-PAL), MIT",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.povertyactionlab.org/evaluations",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Summaries of more than 1,200 randomised evaluations run by J-PAL affiliates in 99 countries, filterable by sector, country, outcome, status and whether data is available.",
+      "group": "research",
+      "holds": [
+        "studies",
+        "evaluations"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Randomised evaluations of anti-poverty programmes",
+      "formats": "Web",
+      "licence": "No licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not say where the data behind a study is held."
+    },
+    {
+      "id": "nsw-evidence-portal",
+      "name": "NSW Evidence Portal",
+      "custodian": "NSW Department of Communities and Justice",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "evidence",
+      "url": "https://evidenceportal.dcj.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Evidence reviews of programmes for children, families and communities, with the core components that make them work, written to be used in service design.",
+      "group": "gov",
+      "holds": [
+        "reviews",
+        "toolkit"
+      ],
+      "companions": [
+        "government",
+        "housing"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Social services in New South Wales",
+      "formats": "Web",
+      "licence": "DCJ copyright and disclaimer page; no licence named on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "crime-reduction-toolkit",
+      "name": "Crime Reduction Toolkit",
+      "custodian": "College of Policing",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.college.police.uk/research/crime-reduction-toolkit",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "81 crime reduction interventions, each with its effect on crime and the quality of the evidence, rated with the EMMIE framework (effect, mechanism, moderators, implementation, economic cost).",
+      "group": "gov",
+      "holds": [
+        "toolkit",
+        "reviews"
+      ],
+      "companions": [
+        "legal"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "England and Wales, drawing on international reviews",
+      "formats": "Web",
+      "licence": "No licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Script-only table. Count of interventions is a tally of the list on the page."
+    },
+    {
+      "id": "yef-toolkit",
+      "name": "YEF Toolkit",
+      "custodian": "Youth Endowment Fund",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://youthendowmentfund.org.uk/toolkit/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "42 approaches to preventing violence involving children and young people, each with an impact rating, a one-to-five evidence score and a cost band per participant. Two are rated harmful.",
+      "group": "networks",
+      "holds": [
+        "toolkit"
+      ],
+      "companions": [
+        "legal"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Youth violence prevention, England and Wales",
+      "formats": "Web",
+      "licence": "Copyright the Youth Endowment Fund Charitable Trust",
+      "terms": "free",
+      "status": null,
+      "note": "No download of the ratings was found. A Welsh version exists."
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex",
+      "custodian": "OurResearch",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://openalex.org/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "An open index of about half a billion scholarly works with their authors, institutions, sources and topics, linked by citation.",
+      "group": "infra",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [],
+      "updates": "Not stated on the pages read",
+      "cadence": "unstated",
+      "covers": "Scholarly works worldwide",
+      "formats": "JSON (API); bulk download",
+      "licence": "Not on the pages read",
+      "terms": "free",
+      "status": null,
+      "note": "The help pages describe getting a key and the pricing of access. The data is CC0 and the bulk snapshot free (general knowledge; check the help pages)."
+    },
+    {
+      "id": "crossref-rest-api",
+      "name": "Crossref REST API",
+      "custodian": "Crossref",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "DOI"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Metadata that publishers deposit for their works: bibliographic data, funding, licences, ORCID and ROR identifiers, abstracts and post-publication updates such as corrections and retractions.",
+      "group": "infra",
+      "holds": [
+        "metadata",
+        "retractions"
+      ],
+      "companions": [],
+      "updates": "Continuous, as members deposit",
+      "cadence": "monthly-or-faster",
+      "covers": "Works with Crossref DOIs from member publishers worldwide",
+      "formats": "JSON; other formats by content negotiation",
+      "licence": "Crossref states almost none of the metadata is subject to copyright and it may be used for any purpose; some abstracts are publishers' copyright",
+      "terms": "open",
+      "status": null,
+      "note": "No sign-up is needed. A Plus service with a key is offered beside the public API."
+    },
+    {
+      "id": "retraction-watch",
+      "name": "Retraction Watch database",
+      "custodian": "Crossref (from the Center for Scientific Integrity)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+      "access": [
+        "Download",
+        "API",
+        "Repository"
+      ],
+      "standards": [
+        "REST",
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Retractions collected from publishers' sites, many of them never reported to Crossref, with expressions of concern, corrections and reinstatements. Crossref acquired it in September 2023.",
+      "group": "infra",
+      "holds": [
+        "retractions"
+      ],
+      "companions": [],
+      "updates": "Every working day",
+      "cadence": "monthly-or-faster",
+      "covers": "Retracted scholarly works across publishers",
+      "formats": "CSV (Git repository); JSON through the REST API",
+      "licence": "CC BY 4.0, as stated on the page",
+      "terms": "open",
+      "status": null,
+      "note": "The licence read is the page's own notice; check the repository before reuse."
+    },
+    {
+      "id": "semantic-scholar-api",
+      "name": "Semantic Scholar Academic Graph",
+      "custodian": "Allen Institute for AI (Ai2)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.semanticscholar.org/product/api",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "214 million papers, 2.49 billion citations and 79 million authors, with a recommendations service and paper embeddings, as an API and as bulk datasets.",
+      "group": "research",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [],
+      "updates": "Continually updated",
+      "cadence": "monthly-or-faster",
+      "covers": "Scholarly papers across all fields",
+      "formats": "JSON",
+      "licence": "API Licence Agreement (terms not on the page read)",
+      "terms": "free",
+      "status": null,
+      "note": "Most endpoints need no key, but unauthenticated users share a rate limit; some endpoints and the datasets need a key."
+    },
+    {
+      "id": "core-api",
+      "name": "CORE",
+      "custodian": "CORE, The Open University",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://core.ac.uk/services/api",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Open access research gathered from more than 15,000 repositories and journals in over 150 countries: more than 452 million searchable papers and 57 million full texts.",
+      "group": "infra",
+      "holds": [
+        "metadata",
+        "studies"
+      ],
+      "companions": [],
+      "updates": "Continuously growing",
+      "cadence": "monthly-or-faster",
+      "covers": "Open access research worldwide",
+      "formats": "JSON (API); R client and SDKs",
+      "licence": "CORE terms and conditions; commercial use allowed under them",
+      "terms": "free",
+      "status": null,
+      "note": "Free access needs no registration; a free key gives a faster rate, and faster tiers are usually paid. The page offers no bulk dump."
+    },
+    {
+      "id": "wb-open-knowledge",
+      "name": "World Bank Open Knowledge Repository",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://openknowledge.worldbank.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The World Bank's open access repository of research and knowledge products: 38,930 publications, from flagship reports to working papers.",
+      "group": "intl",
+      "holds": [
+        "studies"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Development policy worldwide",
+      "formats": "Web; PDF",
+      "licence": "Not on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The newest items the home page showed were dated 10 June 2025. Most items carry CC BY 3.0 IGO (general knowledge)."
+    },
+    {
+      "id": "overton",
+      "name": "Overton",
+      "custodian": "Overton",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.overton.io/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "An index of policy documents from governments, intergovernmental bodies and think tanks, linked to the research they cite.",
+      "group": "industry",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Policy documents worldwide",
+      "formats": "Web; API",
+      "licence": "Commercial subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Part of the description is from general knowledge, because the page read said little. The page names two products, Overton Index and Overton Engage."
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "custodian": "Wikimedia Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SPARQL",
+        "RDF",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A shared knowledge graph of more than 100 million items and 650,000 lexemes, editable by anyone and queryable by SPARQL.",
+      "group": "infra",
+      "holds": [
+        "facts"
+      ],
+      "companions": [],
+      "updates": "Continuous edits; regular full dumps",
+      "cadence": "monthly-or-faster",
+      "covers": "General knowledge in many languages",
+      "formats": "JSON, RDF/XML, Turtle, N-Triples, JSON-LD",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "No key, but send a descriptive User-Agent and back off on HTTP 429. The Wikibase REST API is still under development."
+    },
+    {
+      "id": "orkg",
+      "name": "Open Research Knowledge Graph",
+      "custodian": "TIB, Leibniz Information Centre for Science and Technology",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://orkg.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "SPARQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Research papers described as structured data, so that the findings of many papers can be lined up and compared side by side.",
+      "group": "infra",
+      "holds": [
+        "facts",
+        "studies"
+      ],
+      "companions": [],
+      "updates": "Continuous, by contributors",
+      "cadence": "monthly-or-faster",
+      "covers": "Research contributions across fields",
+      "formats": "Web; API",
+      "licence": "Licence page linked; wording not on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Run with Leibniz University Hannover, L3S and InfAI. Version 0.193.0 on the day. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "un-sdg-database",
+      "name": "SDG Global Database",
+      "custodian": "United Nations Statistics Division",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://unstats.un.org/sdgs/dataportal",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The official data behind the Sustainable Development Goals: global, regional and country series for each indicator in the framework, with metadata on how each is measured.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated on the page read",
+      "cadence": "unstated",
+      "covers": "SDG indicators for every country and area",
+      "formats": "Web; download; API",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The portal is script-only and the API page is a bare Swagger stub, so the description is from general knowledge."
+    },
+    {
+      "id": "wb-indicators-api",
+      "name": "World Bank Indicators API",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Nearly 16,000 time series indicators from over 45 databases, including the World Development Indicators, International Debt Statistics, the Human Capital Index and subnational poverty.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Varies by database",
+      "cadence": "irregular",
+      "covers": "Every World Bank member economy",
+      "formats": "JSON; XML",
+      "licence": "No licence on the page read; the general website terms are linked",
+      "terms": "free",
+      "status": null,
+      "note": "Version 2 is current; version 1 was switched off on 19 June 2020. Most World Bank data is CC BY 4.0 (general knowledge)."
+    },
+    {
+      "id": "imf-data",
+      "name": "IMF Data",
+      "custodian": "International Monetary Fund",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://data.imf.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The IMF's data portal: the World Economic Outlook and Fiscal Monitor databases, currency composition of reserves (COFER, 147 reporters), consumer prices, labour statistics and tax capacity estimates.",
+      "group": "intl",
+      "holds": [
+        "indicators",
+        "projections"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "By dataset: consumer prices last updated 24 November 2026, COFER quarterly",
+      "cadence": "monthly-or-faster",
+      "covers": "IMF member countries",
+      "formats": "Web; Excel add-in; API",
+      "licence": "All rights reserved; see the IMF's copyright and usage page",
+      "terms": "free",
+      "status": null,
+      "note": "COFER dropped its unallocated portion in 2025 and its advanced and emerging market split in December 2025. A preview AI tool, StatGPT, is linked."
+    },
+    {
+      "id": "oecd-data-explorer",
+      "name": "OECD Data Explorer",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://data-explorer.oecd.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "All of the OECD's statistical databases in one explorer, with an SDMX API behind it: economy, society, environment, government and the policy indicators the OECD collects from members.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "Varies by dataset",
+      "cadence": "irregular",
+      "covers": "OECD members and partner economies",
+      "formats": "CSV, JSON and XML through the API (general knowledge)",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The explorer is script-only and the API explainer's body did not load. The OECD has used CC BY 4.0 for its data since 2024 (general knowledge; check before reuse)."
+    },
+    {
+      "id": "eurostat-api",
+      "name": "Eurostat APIs",
+      "custodian": "Eurostat, European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SDMX",
+        "DCAT",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "European statistics through SDMX 2.1 and 3.0 APIs, a Statistics API, a catalogue API with DCAT metadata, an asynchronous API for large queries and bulk download.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "Daily releases across datasets",
+      "cadence": "monthly-or-faster",
+      "covers": "EU member states, EFTA and candidate countries",
+      "formats": "TSV, SDMX-ML, JSON-stat",
+      "licence": "Eurostat copyright notice and free re-use of data (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "The previous JSON web service has been retired; a guide covers moving from bulk listing URLs to the API."
+    },
+    {
+      "id": "our-world-in-data",
+      "name": "Our World in Data",
+      "custodian": "Global Change Data Lab",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://ourworldindata.org/",
+      "access": [
+        "Download",
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Charts and data on the world's largest problems, each with direct CSV and JSON addresses, and APIs for charts, tables, indicators and search.",
+      "group": "civil",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "healthcare",
+        "agriculture",
+        "government"
+      ],
+      "updates": "Continuously, chart by chart",
+      "cadence": "monthly-or-faster",
+      "covers": "Global, by country and over long periods",
+      "formats": "CSV; JSON metadata; PNG and SVG charts",
+      "licence": "CC BY, unless stated otherwise; third-party data keeps its provider's licence",
+      "terms": "open",
+      "status": null,
+      "note": "Most data comes from outside providers such as the WHO, UN and World Bank. The APIs are under active development and being consolidated."
+    },
+    {
+      "id": "data-commons",
+      "name": "Data Commons",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://docs.datacommons.org/api/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "schema.org",
+        "MCP"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Public data from many sources joined into one graph on the schema.org model, queryable by REST, Python, Google Sheets, web components, natural language and an MCP server for AI agents.",
+      "group": "industry",
+      "holds": [
+        "indicators",
+        "facts"
+      ],
+      "companions": [
+        "octonomous"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Statistics from public sources worldwide",
+      "formats": "JSON; Pandas data frames",
+      "licence": "Google terms and conditions; data keeps its source's licence",
+      "terms": "free",
+      "status": null,
+      "note": "A key is needed for the REST, Python and MCP interfaces, not yet for Sheets or web components."
+    },
+    {
+      "id": "undp-hdr-data",
+      "name": "Human Development Data Center",
+      "custodian": "United Nations Development Programme",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://hdr.undp.org/data-center",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The Human Development Index and its companion indices on inequality, gender, multidimensional poverty and planetary pressures, for 193 countries and territories.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "With each Human Development Report; the latest is the 2025 report and the 2026 Global MPI",
+      "cadence": "annual",
+      "covers": "193 countries and territories",
+      "formats": "Web; downloads with technical notes",
+      "licence": "UNDP terms of use (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "v-dem",
+      "name": "V-Dem dataset",
+      "custodian": "V-Dem Institute, University of Gothenburg",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://v-dem.net/data/the-v-dem-dataset/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Version 16 (March 2026): 531 indicators and 251 indices of democracy, coded by country experts, plus 62 indicators from other sources.",
+      "group": "research",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "Annual, each March",
+      "cadence": "annual",
+      "covers": "Countries of the world over time",
+      "formats": "CSV, Stata, R, SPSS",
+      "licence": "CC BY-SA 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Index scores are not comparable across versions; past ratings can be revised. An R package, vdemdata, is available."
+    },
+    {
+      "id": "worldwide-governance-indicators",
+      "name": "Worldwide Governance Indicators",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Six composite indicators of governance (voice and accountability, political stability, government effectiveness, regulatory quality, rule of law, control of corruption) for more than 200 economies from 1996 to 2025.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "Annual; the 2026 edition is published",
+      "cadence": "annual",
+      "covers": "More than 200 economies, 1996 to 2025",
+      "formats": "Excel, Stata",
+      "licence": "No licence stated; a usage advisory limits the data to research and policy analysis",
+      "terms": "free",
+      "status": null,
+      "note": "Built from perception data in 35 sources. History is recalculated back to 1996 with each release."
+    },
+    {
+      "id": "penn-world-table",
+      "name": "Penn World Table 11.0",
+      "custodian": "Groningen Growth and Development Centre, University of Groningen",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.rug.nl/ggdc/productivity/pwt/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "DOI"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Relative levels of income, output, inputs and productivity for 185 countries from 1950 to 2023.",
+      "group": "research",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Released 7 October 2025",
+      "cadence": "irregular",
+      "covers": "185 countries, 1950 to 2023",
+      "formats": "Excel, Stata; online tool",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Hosted on DataverseNL. Real GDP variables are in millions of US dollars, not per head."
+    },
+    {
+      "id": "abs-data-api",
+      "name": "ABS Data API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Detailed Australian economic, social and Census statistics with their metadata, by machine-to-machine query.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "housing"
+      ],
+      "updates": "With each ABS release",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "SDMX-ML, JSON, CSV",
+      "licence": "Creative Commons and copyright pages linked; no licence quoted on the page",
+      "terms": "free",
+      "status": null,
+      "note": "A beta whose availability is not guaranteed. The base address changed on 29 November 2024."
+    },
+    {
+      "id": "ons-api",
+      "name": "ONS API",
+      "custodian": "Office for National Statistics",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://developer.ons.gov.uk/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Datasets from the UK's national statistics office, filterable to the observations needed.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "With each ONS release",
+      "cadence": "monthly-or-faster",
+      "covers": "United Kingdom",
+      "formats": "JSON; CSV and XLSX for filtered outputs",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Beta and still in development; breaking changes may occur."
+    },
+    {
+      "id": "census-data-api",
+      "name": "Census Data API",
+      "custodian": "US Census Bureau",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.census.gov/data/developers.html",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Census Bureau datasets by API: the American Community Survey, the decennial census, the Economic Census, government finances, the Planning Database and microdata.",
+      "group": "gov",
+      "holds": [
+        "indicators",
+        "microdata"
+      ],
+      "companions": [
+        "government",
+        "housing"
+      ],
+      "updates": "As datasets are released",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "JSON",
+      "licence": "Terms of service linked; a US government work",
+      "terms": "open",
+      "status": null,
+      "note": "A free key is requested through an online form. The page was last revised 29 September 2026."
+    },
+    {
+      "id": "odin",
+      "name": "Open Data Inventory (ODIN)",
+      "custodian": "Open Data Watch",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://odin.opendatawatch.com/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Scores for how open and complete the official statistics of about 180 countries are, category by category, to show where national data falls short.",
+      "group": "civil",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "About 180 national statistical systems",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "world-happiness-report",
+      "name": "World Happiness Report data",
+      "custodian": "Wellbeing Research Centre, University of Oxford",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://worldhappiness.report/data-sharing/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The data behind each year's rankings: three-year averages of life evaluations with confidence intervals and six explanatory factors, for every edition from 2012 to 2026.",
+      "group": "research",
+      "holds": [
+        "indicators",
+        "surveys"
+      ],
+      "companions": [],
+      "updates": "Annual; latest edition 2026",
+      "cadence": "annual",
+      "covers": "Countries in the Gallup World Poll, 2012 to 2026",
+      "formats": "XLSX, XLS; PDF appendices",
+      "licence": "No licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "The Gallup World Poll microdata underneath is available only by request or subscription."
+    },
+    {
+      "id": "metaculus",
+      "name": "Metaculus",
+      "custodian": "Metaculus",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.metaculus.com/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Forecasting questions on science, technology, AI, health and geopolitics, each with a Community Prediction (a recency-weighted median of forecasts), resolution and a public track record of scores.",
+      "group": "industry",
+      "holds": [
+        "predictions",
+        "scores"
+      ],
+      "companions": [
+        "octonomous"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Open questions worldwide",
+      "formats": "Web; JSON (API)",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The API page refused the reader; the FAQ opened and says the API is still being worked on. The Metaculus Prediction aggregate has been deprecated since November 2024. Bots are left out of aggregates by default."
+    },
+    {
+      "id": "good-judgment-open",
+      "name": "Good Judgment Open",
+      "custodian": "Good Judgment Inc",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.gjopen.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Public forecasting challenges on political, economic and technology questions, some sponsored by UBS Asset Management, The Economist and Harvard Kennedy School, with the crowd's forecast on each.",
+      "group": "industry",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Open questions worldwide",
+      "formats": "Web",
+      "licence": "Terms of service (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "Forecasting needs a free account. No download or API was found. The firm's own Superforecaster forecasts are a paid service (general knowledge)."
+    },
+    {
+      "id": "manifold-api",
+      "name": "Manifold API",
+      "custodian": "Manifold Markets",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.manifold.markets/api",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "WebSocket"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Markets, bets, comments and prices from Manifold's play-money prediction markets, by REST and a websocket feed, with bulk downloads of historical data described separately.",
+      "group": "industry",
+      "holds": [
+        "markets",
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "User-created markets on any subject",
+      "formats": "JSON",
+      "licence": "Terms of service; training commercial AI models on the data needs a data licence",
+      "terms": "free",
+      "status": null,
+      "note": "Reads need no key; 500 requests a minute per IP. The API is alpha and moved to api.manifold.markets. The code is open source."
+    },
+    {
+      "id": "polymarket-api",
+      "name": "Polymarket APIs",
+      "custodian": "Polymarket",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.polymarket.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Prices and markets from Polymarket's real-money prediction markets, readable without credentials through the public Gamma API.",
+      "group": "industry",
+      "holds": [
+        "markets"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "Markets on politics, economics, sport and events",
+      "formats": "JSON",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "A separate Polymarket US has its own documentation. Who may trade depends on where they are; reading prices does not."
+    },
+    {
+      "id": "kalshi-api",
+      "name": "Kalshi API",
+      "custodian": "Kalshi",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.kalshi.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "WebSocket",
+        "FIX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Real-time market data and trading for Kalshi's event contracts and perpetual futures, by REST, WebSocket and FIX, with a demo environment.",
+      "group": "industry",
+      "holds": [
+        "markets"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "Event contracts listed in the United States",
+      "formats": "JSON; FIX",
+      "licence": "Kalshi Developer Agreement, accepted by using the API",
+      "terms": "free",
+      "status": null,
+      "note": "Rate limits use token budgets and tiers. Whether public market data needs a key was not stated."
+    },
+    {
+      "id": "metaforecast",
+      "name": "Metaforecast",
+      "custodian": "Quantified Uncertainty Research Institute (QURI)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://metaforecast.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "GraphQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A search engine and GraphQL API that gathered forecasts from many prediction platforms into one place.",
+      "group": "civil",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "None",
+      "cadence": "irregular",
+      "covers": "Forecasts from several platforms",
+      "formats": "Web; GraphQL",
+      "licence": "Not read",
+      "terms": "free",
+      "status": "ended",
+      "note": "The address now redirects to QURI's home page. QURI moved into maintenance mode on 20 June 2026 and named only Guesstimate and SquiggleHub as software it will keep up."
+    },
+    {
+      "id": "forecastbench",
+      "name": "ForecastBench",
+      "custodian": "Forecasting Research Institute",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.forecastbench.org/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A dynamic benchmark that scores the forecasts of language models and of superforecasters on questions that resolve after the forecast is made, with a tournament leaderboard and datasets.",
+      "group": "research",
+      "holds": [
+        "scores",
+        "predictions"
+      ],
+      "companions": [
+        "octonomous"
+      ],
+      "updates": "Continuous, as questions resolve",
+      "cadence": "monthly-or-faster",
+      "covers": "Forecasting accuracy of models and people",
+      "formats": "Datasets on GitHub and Hugging Face",
+      "licence": "CC BY-SA 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Also in octonomous.nexus. The page does not say which of GitHub or Hugging Face holds the data."
+    },
+    {
+      "id": "philly-fed-spf",
+      "name": "Survey of Professional Forecasters",
+      "custodian": "Federal Reserve Bank of Philadelphia",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/survey-of-professional-forecasters",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The oldest quarterly survey of macroeconomic forecasts in the United States, run since 1968: mean, median, dispersion and anonymised individual forecasts, probabilities and inflation expectations.",
+      "group": "gov",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Quarterly; latest Q4 2026 (November 2026)",
+      "cadence": "quarterly",
+      "covers": "United States economy, 1968 onward",
+      "formats": "Excel; PDF documentation",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Respondents are identified only by number, so one forecaster's record can be followed over time."
+    },
+    {
+      "id": "ecb-spf",
+      "name": "ECB Survey of Professional Forecasters",
+      "custodian": "European Central Bank",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.ecb.europa.eu/stats/ecb_surveys/survey_of_professional_forecasters/html/index.en.html",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Expected euro area inflation, growth and unemployment from the current year to the longer term, as point forecasts and probability distributions, since 1999. Aggregates and microdata are both published.",
+      "group": "gov",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Quarterly; Q4 2026 published 30 October 2026, next due 5 February 2027",
+      "cadence": "quarterly",
+      "covers": "Euro area, 1999 onward",
+      "formats": "Web dashboards; downloads",
+      "licence": "ECB disclaimer and copyright page (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "un-wpp",
+      "name": "World Population Prospects",
+      "custodian": "UN Department of Economic and Social Affairs, Population Division",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://population.un.org/wpp/",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The UN's official population estimates and projections by country, age and sex, with several projection variants and a data portal API.",
+      "group": "intl",
+      "holds": [
+        "projections"
+      ],
+      "companions": [
+        "government",
+        "housing",
+        "healthcare"
+      ],
+      "updates": "Revised every two years or so",
+      "cadence": "irregular",
+      "covers": "Every country and area, to 2100",
+      "formats": "CSV, Excel; API",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The page answered with its title only and the downloads page refused the reader, so this record is from general knowledge."
+    },
+    {
+      "id": "ssp-scenarios",
+      "name": "SSP Scenario Explorer",
+      "custodian": "International Institute for Applied Systems Analysis (IIASA)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://data.ece.iiasa.ac.at/ssp/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The Shared Socioeconomic Pathways: projections of population, education, urbanisation and GDP under five storylines, and the emissions and energy scenarios built on them.",
+      "group": "research",
+      "holds": [
+        "scenarios"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture"
+      ],
+      "updates": "Occasional releases",
+      "cadence": "irregular",
+      "covers": "Countries and world regions to 2100",
+      "formats": "Web; downloads",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The explorer has moved to ssp.apps.ece.iiasa.ac.at. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "ar6-scenarios",
+      "name": "AR6 Scenario Explorer and Database",
+      "custodian": "IIASA, for IPCC Working Group III",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://data.ece.iiasa.ac.at/ar6/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The emissions and energy scenarios assessed in the IPCC's Sixth Assessment Report, with the models, assumptions and climate outcomes behind each pathway.",
+      "group": "research",
+      "holds": [
+        "scenarios"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture",
+        "financial"
+      ],
+      "updates": "Released with AR6",
+      "cadence": "irregular",
+      "covers": "World and regions, to 2100",
+      "formats": "Web; downloads",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "Script-only. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "ngfs-scenarios",
+      "name": "NGFS Scenarios",
+      "custodian": "Network for Greening the Financial System",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.ngfs.net/ngfs-scenarios-portal/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Climate scenarios built for central banks and supervisors: long-term pathways (orderly, disorderly, hot house world, too little too late), version 5 of November 2024, and short-term scenarios first published in May 2025.",
+      "group": "intl",
+      "holds": [
+        "scenarios"
+      ],
+      "companions": [
+        "financial",
+        "banking"
+      ],
+      "updates": "Annual-to-irregular vintages",
+      "cadence": "irregular",
+      "covers": "World, regions and countries",
+      "formats": "Web explorers hosted by IIASA and Climate Analytics",
+      "licence": "Described as a public good; no licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "The page still says a major update of the Climate Impact Explorer is in preparation for 2025."
+    },
+    {
+      "id": "cbo-data",
+      "name": "CBO budget and economic data",
+      "custodian": "Congressional Budget Office",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.cbo.gov/data/budget-economic-data",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Ten-year and long-term budget, economic and demographic projections with their historical data, by vintage, and a GitHub repository of the same data as CSV with a catalogue and schemas.",
+      "group": "gov",
+      "holds": [
+        "projections"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "With each major report; latest projections February 2026",
+      "cadence": "irregular",
+      "covers": "US federal budget and economy",
+      "formats": "XLSX, ZIP; CSV and JSON catalogue on GitHub",
+      "licence": "A US government work",
+      "terms": "open",
+      "status": null,
+      "note": "Past projections are combined for checking against outcomes in a second repository, US-CBO/eval-projections."
+    },
+    {
+      "id": "obr-forecasts",
+      "name": "OBR forecasts",
+      "custodian": "Office for Budget Responsibility",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://obr.uk/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The UK's official economic and fiscal forecasts, published twice a year, with a forecast evaluation report, fiscal risks and welfare trends reports.",
+      "group": "gov",
+      "holds": [
+        "projections",
+        "scores"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Twice a year; latest 28 October 2026, next spring 2027",
+      "cadence": "twice-yearly",
+      "covers": "United Kingdom",
+      "formats": "PDF; downloads",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The forecast evaluation report checks past forecasts against outturns."
+    },
+    {
+      "id": "ecmwf-open-data",
+      "name": "ECMWF open data",
+      "custodian": "European Centre for Medium-Range Weather Forecasts",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.ecmwf.int/en/forecasts/datasets/open-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "GRIB2"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A free real-time subset of ECMWF's physics-based (IFS) and machine-learned (AIFS) weather forecasts: 15 days ahead, four runs a day, at 0.25 degrees and, from 20 October 2026, 0.1 degrees for IFS.",
+      "group": "intl",
+      "holds": [
+        "projections"
+      ],
+      "companions": [
+        "agriculture",
+        "engineering"
+      ],
+      "updates": "Four runs a day",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "GRIB2",
+      "licence": "CC BY 4.0 and the ECMWF terms of use",
+      "terms": "open",
+      "status": null,
+      "note": "Mirrored on AWS, Azure and Google Cloud. Only the latest 12 runs are kept; the full archive needs a service agreement."
+    },
+    {
+      "id": "social-science-prediction",
+      "name": "Social Science Prediction Platform",
+      "custodian": "Social Science Prediction Platform",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://socialscienceprediction.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Expert forecasts of what a social programme will do, collected before the study's results are known: 88,131 predictions on 178 studies in 54 countries.",
+      "group": "research",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "As studies open for prediction",
+      "cadence": "irregular",
+      "covers": "Field studies and evaluations",
+      "formats": "Web",
+      "licence": "Terms of use (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "Forecasting needs an account; whether the forecasts can be downloaded was not stated. The page shows a 2022 copyright, so figures may be dated. Run from UC Berkeley (general knowledge)."
+    },
+    {
+      "id": "green-book",
+      "name": "The Green Book",
+      "custodian": "HM Treasury",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The UK government's guidance on appraising options before spending or regulating, rewritten as a much shorter 2026 edition after the Green Book Review 2025, with a collection of supplementary guidance.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "Revised February 2026; discounting changed 28 October 2026",
+      "cadence": "irregular",
+      "covers": "UK central government",
+      "formats": "HTML; PDF (86 pages)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Business case guidance has moved to a separate GOV.UK site."
+    },
+    {
+      "id": "green-book-wellbeing",
+      "name": "Wellbeing guidance for appraisal",
+      "custodian": "HM Treasury",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.gov.uk/government/publications/green-book-supplementary-guidance-wellbeing",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Supplementary Green Book guidance on where wellbeing belongs in appraisal and how to put a money value on changes in life satisfaction, with a background paper on monetising effect sizes.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Published July 2021; last updated November 2022",
+      "cadence": "irregular",
+      "covers": "UK central government appraisal",
+      "formats": "HTML; PDF",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "tag-data-book",
+      "name": "TAG data book",
+      "custodian": "Department for Transport",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.gov.uk/government/publications/tag-data-book",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every appraisal and modelling value used in the UK's transport analysis guidance, in one workbook: values of time, of accidents and casualties, of carbon and air quality, and the forecasts behind them.",
+      "group": "gov",
+      "holds": [
+        "values"
+      ],
+      "companions": [
+        "engineering"
+      ],
+      "updates": "Version 2.03; page updated 5 November 2026",
+      "cadence": "twice-yearly",
+      "covers": "Transport appraisal in the United Kingdom",
+      "formats": "XLSM (5.75 MB)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page does not list what the workbook holds; the kinds of value are from general knowledge."
+    },
+    {
+      "id": "omb-circulars",
+      "name": "OMB Circulars A-4 and A-94",
+      "custodian": "Office of Management and Budget",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.whitehouse.gov/omb/information-for-agencies/circulars/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The US federal rules for regulatory analysis (Circular A-4) and for benefit-cost analysis of federal programmes (Circular A-94), with the discount rates updated in Appendix C.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "A-94 Appendix C discount rates dated 6 March 2026",
+      "cadence": "annual",
+      "covers": "US federal agencies",
+      "formats": "PDF",
+      "licence": "US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page lists Circular A-4 of 17 September 2003. OMB rescinded the November 2023 revision on 12 February 2025 (memorandum M-25-15) and reinstated the 2003 text."
+    },
+    {
+      "id": "dot-vsl",
+      "name": "Value of a statistical life guidance",
+      "custodian": "US Department of Transportation",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.transportation.gov/office-policy/transportation-policy/revised-departmental-guidance-on-valuation-of-a-statistical-life-in-economic-analysis",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The value of a statistical life the department uses in economic analysis: US$14.2 million for analyses with a 2025 base year, adjusted each year for prices and real income.",
+      "group": "gov",
+      "holds": [
+        "values",
+        "guidance"
+      ],
+      "companions": [
+        "engineering"
+      ],
+      "updates": "Annual adjustment; effective 20 March 2026",
+      "cadence": "annual",
+      "covers": "US transportation analysis",
+      "formats": "Guidance and memo (documents)",
+      "licence": "US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The method dates from 2013; the guidance will be revised again only for a larger change of method."
+    },
+    {
+      "id": "oia-vsl",
+      "name": "Value of statistical life guidance note",
+      "custodian": "Office of Impact Analysis, Department of the Prime Minister and Cabinet",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://oia.pmc.gov.au/resources/guidance-assessing-impacts/value-statistical-life",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The values Australian governments use for a life and a life year in impact analysis: A$5.87 million and A$253,000 in 2025 dollars.",
+      "group": "gov",
+      "holds": [
+        "values",
+        "guidance"
+      ],
+      "companions": [
+        "government",
+        "healthcare"
+      ],
+      "updates": "Updated 4 February 2026",
+      "cadence": "annual",
+      "covers": "Australian Government impact analysis",
+      "formats": "PDF, DOCX",
+      "licence": "Copyright and disclaimer page linked; no licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "atap-guidelines",
+      "name": "Australian Transport Assessment and Planning Guidelines",
+      "custodian": "Australian Transport Assessment and Planning Steering Committee",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.atap.gov.au/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The framework for planning and assessing transport systems in Australia, which replaced the National Guidelines for Transport System Management, with the parameter values used in cost-benefit analysis.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "engineering"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Australian transport planning",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "nz-cbax",
+      "name": "CBAx",
+      "custodian": "The Treasury, New Zealand",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.treasury.govt.nz/information-and-services/state-sector-leadership/investment-management/plan-investment-choices/cost-benefit-analysis-including-public-sector-discount-rates/treasurys-cbax-tool",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A spreadsheet model with a database of New Zealand values for monetising impacts, including wellbeing values and values licensed from the Australian Social Value Bank. The public sector discount rate is 5%, with 2% as an alternative.",
+      "group": "gov",
+      "holds": [
+        "values",
+        "guidance"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "CBAx for Budget 2023, released October 2022",
+      "cadence": "irregular",
+      "covers": "New Zealand public sector",
+      "formats": "Spreadsheet",
+      "licence": "No licence stated; the Social Value Bank values need a sub-licence from the Treasury",
+      "terms": "free",
+      "status": "stale",
+      "note": "The page was last updated 7 October 2022."
+    },
+    {
+      "id": "eu-better-regulation",
+      "name": "Better Regulation guidelines and toolbox",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://commission.europa.eu/law/law-making-process/planning-and-proposing-law/better-regulation/better-regulation-guidelines-and-toolbox_en",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The principles and tools the Commission follows when it prepares an initiative and when it evaluates existing law: impact assessment, consultation, costs and benefits, and evaluation.",
+      "group": "gov",
+      "holds": [
+        "guidance"
+      ],
+      "companions": [
+        "legal",
+        "government"
+      ],
+      "updates": "Toolbox 1 December 2025; guidelines 3 November 2021",
+      "cadence": "irregular",
+      "covers": "European Commission initiatives",
+      "formats": "PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "wsipp-benefit-cost",
+      "name": "WSIPP benefit-cost results",
+      "custodian": "Washington State Institute for Public Policy",
+      "jurisdiction": "us-wa",
+      "located_in": "us",
+      "domain": "appraisal",
+      "url": "https://www.wsipp.wa.gov/BenefitCost",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Benefit-cost ratios, and the chance that benefits exceed costs, for programmes in eleven policy areas from juvenile justice and child welfare to education, health, substance use and workforce development.",
+      "group": "gov",
+      "holds": [
+        "cost-effectiveness"
+      ],
+      "companions": [
+        "legal",
+        "healthcare"
+      ],
+      "updates": "Method last updated December 2024; reviews to April 2026",
+      "cadence": "irregular",
+      "covers": "Programmes reviewed for Washington State",
+      "formats": "Web tables; PDF reports and technical documentation",
+      "licence": "No licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "Current estimates replace old ones. No CSV download was found."
+    },
+    {
+      "id": "tufts-cea-registry",
+      "name": "Tufts CEA Registry",
+      "custodian": "Center for the Evaluation of Value and Risk in Health, Tufts Medical Center",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://cevr.tuftsmedicalcenter.org/databases/cea-registry",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "More than 10,000 cost-utility analyses published since 1976, with their methods, cost-effectiveness ratios and utility weights.",
+      "group": "research",
+      "holds": [
+        "cost-effectiveness",
+        "values"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Quarterly; a year's articles are complete by the next autumn",
+      "cadence": "quarterly",
+      "covers": "Health interventions worldwide",
+      "formats": "Web",
+      "licence": "Premium access through ISPOR membership or by arrangement",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Custom analysis is a paid service. Whether a basic tier is free was not stated."
+    },
+    {
+      "id": "givewell-cea",
+      "name": "GiveWell cost-effectiveness models",
+      "custodian": "GiveWell",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.givewell.org/how-we-work/our-criteria/cost-effectiveness/cost-effectiveness-models",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Open spreadsheets estimating value per dollar for the programmes GiveWell recommends (malaria chemoprevention, bed nets, vitamin A, incentives for vaccination), with a tool for varying moral weights.",
+      "group": "civil",
+      "holds": [
+        "cost-effectiveness",
+        "values"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Updated September 2026",
+      "cadence": "irregular",
+      "covers": "Global health and development programmes",
+      "formats": "Google Sheets",
+      "licence": "CC BY-NC-SA 3.0 US (the site's licence)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "copenhagen-consensus",
+      "name": "Copenhagen Consensus research",
+      "custodian": "Copenhagen Consensus Center",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://copenhagenconsensus.com/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Benefit-cost research ranking development priorities, including Halftime for the SDGs and country projects for Bangladesh, Haiti, India, Malawi and Ghana.",
+      "group": "civil",
+      "holds": [
+        "cost-effectiveness"
+      ],
+      "companions": [
+        "government",
+        "healthcare"
+      ],
+      "updates": "Occasional; news on the page dates from 2023",
+      "cadence": "irregular",
+      "covers": "Development priorities worldwide",
+      "formats": "Web; reports and books",
+      "licence": "No licence stated",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-social-value-bank",
+      "name": "UK Social Value Bank",
+      "custodian": "HACT",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://hact.org.uk/tools-and-services/uk-social-value-bank/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "137 outcome values built from wellbeing valuation, each a wellbeing value, a health top-up and, where it applies, a saving to the state. Version 8 added 45 values; aligned with the Green Book.",
+      "group": "civil",
+      "holds": [
+        "values"
+      ],
+      "companions": [
+        "housing"
+      ],
+      "updates": "Version 8; page updated 9 November 2026",
+      "cadence": "irregular",
+      "covers": "Social outcomes in the United Kingdom",
+      "formats": "Online platform (Social Value Insight)",
+      "licence": "Subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Built from Understanding Society and ONS data with Simetrica-Jacobs."
+    },
+    {
+      "id": "rff-scc-explorer",
+      "name": "Social Cost of Carbon Explorer",
+      "custodian": "Resources for the Future",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.rff.org/publications/data-tools/scc-explorer/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Updated estimates of the damage from one more tonne of carbon dioxide, methane or nitrous oxide, from the open-source GIVE model, at 2% and 3% discount rates, with the temperature, sea level and damage paths behind them.",
+      "group": "research",
+      "holds": [
+        "values",
+        "code"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture",
+        "financial"
+      ],
+      "updates": "Published September 2022; updated 14 May 2026",
+      "cadence": "irregular",
+      "covers": "Global",
+      "formats": "Web tool",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The US federal estimates were withdrawn in January 2025 (Executive Order 14154); this tool is one of the independent estimates that remain."
+    },
+    {
+      "id": "regulations-gov-api",
+      "name": "Regulations.gov API",
+      "custodian": "US General Services Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://open.gsa.gov/api/regulationsgov/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "OpenAPI"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Dockets, documents and public comments on US federal rulemaking, with an endpoint for submitting comments. Version 4.",
+      "group": "gov",
+      "holds": [
+        "consultations"
+      ],
+      "companions": [
+        "legal",
+        "government"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "US federal agencies' rulemaking",
+      "formats": "JSON",
+      "licence": "Agency documents are US government works; public comments are as submitted; the comment API has terms of participation",
+      "terms": "free",
+      "status": null,
+      "note": "A free api.data.gov key is needed. Comments sent through the API stay hidden until the agency approves them, and some comment fields are never public."
+    },
+    {
+      "id": "eu-have-your-say",
+      "name": "Have your say",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say_en",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The Commission's portal for feedback on its initiatives at each stage, from call for evidence to adopted act, with the public consultations and the feedback received published beside each.",
+      "group": "gov",
+      "holds": [
+        "consultations"
+      ],
+      "companions": [
+        "legal",
+        "government"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "European Commission initiatives",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page returned metadata only. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "uk-parliament-petitions",
+      "name": "UK Parliament petitions",
+      "custodian": "UK Parliament",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://petition.parliament.uk/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every e-petition to the UK Parliament with its signatures. The government responds at 10,000 signatures and the Petitions Committee considers a debate at 100,000.",
+      "group": "gov",
+      "holds": [
+        "petitions"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "United Kingdom",
+      "formats": "Web; JSON and CSV for each petition (general knowledge)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Only British citizens and UK residents can sign. Petitions stay open for six months. The help page read does not describe the data files."
+    },
+    {
+      "id": "govuk-consultations",
+      "name": "GOV.UK policy papers and consultations",
+      "custodian": "Government Digital Service",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.gov.uk/search/policy-papers-and-consultations",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "Atom"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "25,610 UK government policy papers, consultations and calls for evidence, open and closed, filterable by topic, department and date, with responses linked where published.",
+      "group": "gov",
+      "holds": [
+        "consultations"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "UK government departments and agencies",
+      "formats": "Web; Atom feed",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "No filter for consultation outcomes; some consultations link a response document."
+    },
+    {
+      "id": "participedia",
+      "name": "Participedia",
+      "custodian": "Participedia Project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://participedia.net/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A crowdsourced database of cases of public participation, the methods used (citizens' juries, participatory budgeting and others) and the organisations behind them.",
+      "group": "research",
+      "holds": [
+        "deliberation"
+      ],
+      "companions": [],
+      "updates": "Continuous, by contributors",
+      "cadence": "monthly-or-faster",
+      "covers": "Democratic innovations worldwide",
+      "formats": "Web; CSV",
+      "licence": "CC BY-NC-SA 3.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "oecd-deliberative-db",
+      "name": "OECD Database of Representative Deliberative Processes and Institutions",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.oecd.org/en/data/datasets/oecd-database-of-representative-deliberative-processes-and-institutions.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Citizens' assemblies, juries and panels in OECD countries and beyond: who was selected, how, what they were asked and what came of it.",
+      "group": "intl",
+      "holds": [
+        "deliberation"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "OECD and partner countries",
+      "formats": "Download",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The page refused the reader, so this record is from general knowledge."
+    },
+    {
+      "id": "decidim",
+      "name": "Decidim",
+      "custodian": "Associació de Software Lliure Decidim",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://decidim.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "GraphQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Free and open source software for participatory democracy, used by more than 500 organisations. Each installation publishes its proposals, votes, meetings and results.",
+      "group": "infra",
+      "holds": [
+        "consultations",
+        "code"
+      ],
+      "companions": [],
+      "updates": "Per installation",
+      "cadence": "irregular",
+      "covers": "Participation processes on Decidim installations",
+      "formats": "Open data exports and a GraphQL API on each installation (general knowledge)",
+      "licence": "Site content CC BY-SA; the software licence was not named on the page",
+      "terms": "free",
+      "status": null,
+      "note": "Barcelona public bodies are named as supporters. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "polis-open-data",
+      "name": "Polis open data",
+      "custodian": "The Computational Democracy Project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://github.com/compdemocracy/openData",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Exports of public Polis conversations, in which participants vote on each other's statements, including vTaiwan's ride-sharing debate, a Brexit consensus conversation and Canadian electoral reform.",
+      "group": "civil",
+      "holds": [
+        "deliberation",
+        "surveys"
+      ],
+      "companions": [],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "About twenty conversations",
+      "formats": "CSV",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The README names eight conversations; the repository holds twenty folders."
+    },
+    {
+      "id": "world-values-survey",
+      "name": "World Values Survey",
+      "custodian": "World Values Survey Association",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.worldvaluessurvey.org/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Repeated national surveys of values and beliefs since 1981, now in its eighth wave, with online analysis and downloadable data for each wave.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "By wave, about every five years",
+      "cadence": "irregular",
+      "covers": "About a hundred countries over all waves",
+      "formats": "SPSS, Stata, R, SAS (general knowledge)",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little. Downloads need a free registration and are for non-commercial use (general knowledge)."
+    },
+    {
+      "id": "ess-data-portal",
+      "name": "European Social Survey Data Portal",
+      "custodian": "European Social Survey ERIC",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.europeansocialsurvey.org/data-portal",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Attitudes, beliefs and behaviour across Europe every two years since 2002: rounds 1 to 11 and the CRONOS online panel, to search, visualise, build a custom file or download.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "Every two years; ESS11 edition 4.2 on 2 July 2026",
+      "cadence": "irregular",
+      "covers": "Participating European countries",
+      "formats": "Download; custom data files",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Notices in 2026 flag interviewer-entry errors in one ESS11 variable and incorrect weights for Iceland."
+    },
+    {
+      "id": "eurobarometer",
+      "name": "Eurobarometer",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://europa.eu/eurobarometer/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The European Commission's public opinion surveys: Standard surveys twice a year, Special and Flash surveys on single subjects, with the data archived for reuse.",
+      "group": "gov",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Several surveys a year",
+      "cadence": "quarterly",
+      "covers": "EU member states and candidate countries",
+      "formats": "Web; datasets through GESIS and data.europa.eu (general knowledge)",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page returned metadata only. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "afrobarometer",
+      "name": "Afrobarometer data",
+      "custodian": "Afrobarometer",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.afrobarometer.org/data/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Public attitude surveys across Africa on democracy, governance and society: country datasets by round, a merged multi-country file with codebook, geocoded data and online analysis.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "By round",
+      "cadence": "irregular",
+      "covers": "African countries",
+      "formats": "Data sets with codebooks; online analysis",
+      "licence": "Data usage and access policy (linked, not quoted); described as free to use",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "latinobarometro",
+      "name": "Latinobarómetro",
+      "custodian": "Corporación Latinobarómetro",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.latinobarometro.org/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Annual public opinion study of Latin America since 1995, about 20,000 interviews a year in 18 countries, with questionnaires, data files and an online analysis platform covering every wave.",
+      "group": "civil",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Annual; latest the 2025/2026 wave",
+      "cadence": "annual",
+      "covers": "18 Latin American countries, 1995 onward",
+      "formats": "Data files; PDF documentation",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "general-social-survey",
+      "name": "General Social Survey",
+      "custodian": "NORC at the University of Chicago",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://gss.norc.org/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Attitudes, behaviours and attributes of the American public, measured since 1972. The latest release is the 2024 cross-section.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "Every two years or so; latest 2024",
+      "cadence": "irregular",
+      "covers": "United States, 1972 onward",
+      "formats": "SAS, Stata, SPSS; Data Explorer extracts",
+      "licence": "Terms and conditions (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "pew-datasets",
+      "name": "Pew Research Center datasets",
+      "custodian": "Pew Research Center",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.pewresearch.org/datasets/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Case-level microdata behind much of Pew's survey research, released to the public for secondary analysis after a period of time.",
+      "group": "civil",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "As datasets are released",
+      "cadence": "irregular",
+      "covers": "United States and international surveys",
+      "formats": "Not stated",
+      "licence": "Terms and conditions (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "Downloading needs a free account (general knowledge)."
+    },
+    {
+      "id": "australian-data-archive",
+      "name": "Australian Data Archive",
+      "custodian": "Australian Data Archive, Australian National University",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://ada.edu.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Over 1,700 social science datasets from 1838 to the present, including election and politics studies, social attitudes surveys and public opinion polls, catalogued in a Dataverse.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "As deposits arrive",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Dataverse",
+      "licence": "Access conditions set per dataset (general knowledge)",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not state registration or access conditions."
+    },
+    {
+      "id": "aea-rct-registry",
+      "name": "AEA RCT Registry",
+      "custodian": "American Economic Association",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.socialscienceregistry.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The registry of randomised controlled trials in economics and the social sciences: 13,214 studies with locations in 174 countries, each registered with its design, outcomes and analysis plan.",
+      "group": "networks",
+      "holds": [
+        "registrations"
+      ],
+      "companions": [],
+      "updates": "Daily; studies registered up to 1 December 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "Randomised trials in the social sciences worldwide",
+      "formats": "Web; data link",
+      "licence": "Copyright MIT; no data licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "Run with J-PAL at MIT (general knowledge). A Data link is in the navigation; the page gives no detail."
+    },
+    {
+      "id": "ridie",
+      "name": "RIDIE",
+      "custodian": "International Initiative for Impact Evaluation (3ie)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://ridie.3ieimpact.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A prospective registry of impact evaluations of development programmes in low- and middle-income countries, randomised or not, kept to improve transparency.",
+      "group": "networks",
+      "holds": [
+        "registrations"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Low- and middle-income countries",
+      "formats": "Web",
+      "licence": "Not stated",
+      "terms": "free",
+      "status": null,
+      "note": "Registering needs an account. The page gives no counts or dates, so it is not clear how active the registry is."
+    },
+    {
+      "id": "osf-registries",
+      "name": "OSF Registries",
+      "custodian": "Center for Open Science",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://osf.io/registries",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "JSON:API"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Preregistrations and registered reports on the Open Science Framework, from 14 templates, plus community registries hosted on OSF. Each registration is time-stamped and cannot be changed.",
+      "group": "infra",
+      "holds": [
+        "registrations"
+      ],
+      "companions": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Research plans across disciplines",
+      "formats": "Web; JSON (API)",
+      "licence": "Each registration carries its contributors' licence",
+      "terms": "free",
+      "status": null,
+      "note": "The registrations help page was read. The OSF API documentation page loaded empty, so the API is from general knowledge."
+    },
+    {
+      "id": "uk-evaluation-registry",
+      "name": "Evaluation Registry",
+      "custodian": "Evaluation Task Force (Cabinet Office and HM Treasury)",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://evaluation-registry.cabinetoffice.gov.uk/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "A single home for evaluations across the UK government, launched in March 2025 by the joint Cabinet Office and Treasury unit that puts evaluation at the heart of spending decisions.",
+      "group": "gov",
+      "holds": [
+        "evaluations",
+        "registrations"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "UK government departments",
+      "formats": "Web",
+      "licence": "Not stated",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The address read asks for a Civil Service email to sign in; no public view was found."
+    },
+    {
+      "id": "evaluation-gov",
+      "name": "Evaluation.gov",
+      "custodian": "Evaluation Officer Council, US federal government",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.evaluation.gov/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The home of federal programme evaluation: a toolkit, an evidence project portal for outside partners, and the agencies' evaluation plans and learning agendas under the Evidence Act.",
+      "group": "gov",
+      "holds": [
+        "evaluations",
+        "guidance"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "US federal agencies",
+      "formats": "Web",
+      "licence": "US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page read does not mention learning agendas or evaluation plans; they are from general knowledge."
+    },
+    {
+      "id": "iati",
+      "name": "IATI data",
+      "custodian": "International Aid Transparency Initiative",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://datastore.iatistandard.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "IATI Standard"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "What aid and development organisations publish about their activities under the IATI Standard: budgets, transactions and the results each activity reports.",
+      "group": "intl",
+      "holds": [
+        "commitments",
+        "evaluations"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Continuous, as publishers update",
+      "cadence": "monthly-or-faster",
+      "covers": "Development and humanitarian activities worldwide",
+      "formats": "XML; JSON and CSV through the Datastore (general knowledge)",
+      "licence": "Set by each publisher",
+      "terms": "free",
+      "status": null,
+      "note": "The Datastore search page is script-only. The API gateway needs a subscription key; full access is approved by the IATI Secretariat."
+    },
+    {
+      "id": "ieg-project-ratings",
+      "name": "World Bank project ratings",
+      "custodian": "Independent Evaluation Group, World Bank Group",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://ieg.worldbankgroup.org/data",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Independent ratings of how World Bank projects turned out, from IEG's validations of each project's completion report, with a visualisation and a dataset to download.",
+      "group": "intl",
+      "holds": [
+        "evaluations"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "covers": "World Bank lending projects",
+      "formats": "Download; data visualisation",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "IEG also assesses IFC and MIGA operations."
+    },
+    {
+      "id": "ministerial-directions",
+      "name": "Ministerial directions",
+      "custodian": "HM Government",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.gov.uk/government/collections/ministerial-directions",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every published case since 2015 in which a UK minister directed a department to go ahead against its accounting officer's advice on value for money or propriety: 58 directions, the latest on 28 October 2026.",
+      "group": "gov",
+      "holds": [
+        "decisions"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "As directions are issued",
+      "cadence": "irregular",
+      "covers": "UK government departments, 2015 onward",
+      "formats": "Correspondence (HTML and PDF)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Directions have been published since 2011 unless confidential; none were published from 2011 to 2014."
+    },
+    {
+      "id": "oxcgrt",
+      "name": "Oxford COVID-19 Government Response Tracker",
+      "custodian": "Blavatnik School of Government, University of Oxford",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://github.com/OxCGRT/covid-policy-dataset",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Daily records of 24 government policy responses to COVID-19 (closures, economic support, health system, vaccination) and four indices, for 185 countries and 210 subnational jurisdictions over 2020, 2021 and 2022.",
+      "group": "research",
+      "holds": [
+        "decisions"
+      ],
+      "companions": [
+        "healthcare",
+        "government"
+      ],
+      "updates": "Final version published June 2023",
+      "cadence": "irregular",
+      "covers": "185 countries and 210 subnational jurisdictions, 2020 to 2022",
+      "formats": "CSV (27 files); Markdown codebook",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": "ended",
+      "note": "An archive: the tracker is complete and no longer updated. It remains the largest open record of comparable government decisions in one crisis."
+    },
+    {
+      "id": "climate-policy-database",
+      "name": "Climate Policy Database",
+      "custodian": "NewClimate Institute and partners",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://climatepolicydatabase.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "6,727 climate policies in 198 countries, recorded as they are adopted, with sector, instrument and status.",
+      "group": "civil",
+      "holds": [
+        "commitments",
+        "decisions"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture",
+        "government"
+      ],
+      "updates": "Last updated 21 April 2026",
+      "cadence": "irregular",
+      "covers": "198 countries",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Partners named are Wageningen University, PBL Netherlands Environmental Assessment Agency and CD-LINKS."
+    },
+    {
+      "id": "stip-compass",
+      "name": "STIP Compass",
+      "custodian": "European Commission and OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://stip.oecd.org/stip/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "National science, technology and innovation policy initiatives, reported by governments to the EC-OECD survey, with their instruments, budgets and status.",
+      "group": "intl",
+      "holds": [
+        "commitments",
+        "decisions"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "By survey round",
+      "cadence": "irregular",
+      "covers": "OECD members, the EU and partner countries",
+      "formats": "Web; download",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "Script-only. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "indigo",
+      "name": "INDIGO",
+      "custodian": "Government Outcomes Lab, Blavatnik School of Government, University of Oxford",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://golab.bsg.ox.ac.uk/knowledge-bank/indigo/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "INDIGO Data Standard",
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Open data on outcomes-based contracts: an impact bond dataset, a directory of outcomes funds and a pipeline of planned projects, with the INDIGO data standard that describes them.",
+      "group": "research",
+      "holds": [
+        "commitments",
+        "evaluations"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Data standard documentation updated 28 October 2026",
+      "cadence": "irregular",
+      "covers": "Outcomes-based projects worldwide",
+      "formats": "Download; code on GitHub",
+      "licence": "Openly available to access, use and share, as the page states; a Creative Commons page is linked",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "institute-for-replication",
+      "name": "Institute for Replication",
+      "custodian": "Institute for Replication (I4R)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://i4replication.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Reproductions and replications of published empirical research, mostly in economics and the social sciences, from replication games run worldwide: more than 232 discussion papers so far.",
+      "group": "research",
+      "holds": [
+        "replications"
+      ],
+      "companions": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Published social science",
+      "formats": "Web; PDF",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fred-replication",
+      "name": "FORRT Replication Database (FReD)",
+      "custodian": "FORRT",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://forrt.org/replication-hub/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Replication findings matched to the original studies they test, browsable in the FReD Explorer and usable from an R package.",
+      "group": "civil",
+      "holds": [
+        "replications"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Replications across the behavioural and social sciences",
+      "formats": "Web explorer; R package",
+      "licence": "No licence for the data on the page read; the website is CC BY-NC-SA 4.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "omg-dmn",
+      "name": "Decision Model and Notation (DMN)",
+      "custodian": "Object Management Group",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.omg.org/spec/DMN/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [
+        "XSD",
+        "XMI"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A standard language for specifying decisions and business rules precisely, in decision tables and diagrams that a machine can execute. Version 1.6, with 1.7 in beta, both September 2026.",
+      "group": "infra",
+      "holds": [
+        "specification"
+      ],
+      "companions": [
+        "standards",
+        "octonomous"
+      ],
+      "updates": "Version 1.6 adopted September 2026",
+      "cadence": "irregular",
+      "covers": "Decision logic in any domain",
+      "formats": "PDF specification; XSD schemas; XMI models",
+      "licence": "OMG terms; the documents are public links",
+      "terms": "free",
+      "status": null,
+      "note": "Change bars between versions are for OMG members only."
+    },
+    {
+      "id": "adr",
+      "name": "Architectural Decision Records",
+      "custodian": "ADR community (github.com/adr)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://adr.github.io/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "Markdown",
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A practice and set of templates for recording one decision at a time with its context, the options weighed and the consequences, so that a project keeps a log of why it is the way it is.",
+      "group": "infra",
+      "holds": [
+        "specification"
+      ],
+      "companions": [
+        "engineering",
+        "octonomous"
+      ],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "Decisions in software and systems projects",
+      "formats": "Web; Markdown templates",
+      "licence": "Some rights reserved; licence not named on the page",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "w3c-prov-o",
+      "name": "PROV-O: the PROV Ontology",
+      "custodian": "World Wide Web Consortium (W3C)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.w3.org/TR/prov-o/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "OWL",
+        "RDF"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The W3C vocabulary for provenance: which entities, activities and agents produced a thing, so that a decision's inputs and the people and systems behind it can be recorded and checked.",
+      "group": "infra",
+      "holds": [
+        "specification"
+      ],
+      "companions": [
+        "standards",
+        "octonomous"
+      ],
+      "updates": "W3C Recommendation of 30 April 2013",
+      "cadence": "irregular",
+      "covers": "Provenance of any data or decision",
+      "formats": "OWL 2 ontology; Turtle examples",
+      "licence": "W3C document licence (all rights reserved, with W3C document use rules)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

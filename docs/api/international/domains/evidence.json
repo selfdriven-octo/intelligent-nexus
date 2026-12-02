@@ -1,0 +1,628 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "evidence",
+    "title": "Evidence & research",
+    "question": "What is already known",
+    "summary": "Before deciding, find out what has been tried. Evidence networks such as Cochrane, Campbell and 3ie synthesise studies; toolkits rate approaches for schools, policing and youth work; open indexes such as OpenAlex, Crossref and Wikidata hold the metadata, and a database of retractions says what to stop citing. Most toolkits publish their ratings as web pages, not as data."
+  },
+  "count": 19,
+  "sources": [
+    {
+      "id": "cochrane-library",
+      "name": "Cochrane Library",
+      "custodian": "Cochrane, published by Wiley",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.cochranelibrary.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Cochrane's databases of independent evidence: the Cochrane Database of Systematic Reviews and CENTRAL, a register of reports of controlled trials. A basic search also reaches Epistemonikos.",
+      "group": "networks",
+      "holds": [
+        "reviews",
+        "studies"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Reviews published continuously; CENTRAL monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Health care, public health and health policy",
+      "formats": "Web; citation export",
+      "licence": "Cochrane and Wiley terms; access terms were not on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The home page refused the reader; the About page opened. CENTRAL records hold citations and abstracts, not full text. Whether a review's full text is free depends on the country and the review's age (general knowledge)."
+    },
+    {
+      "id": "campbell-library",
+      "name": "Campbell Collaboration evidence library",
+      "custodian": "Campbell Collaboration",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.campbellcollaboration.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Systematic reviews and evidence and gap maps on social policy, from eleven coordinating groups covering education, crime and justice, social welfare, international development, climate, disability, ageing and management.",
+      "group": "networks",
+      "holds": [
+        "reviews"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "As reviews are published",
+      "cadence": "irregular",
+      "covers": "Social and economic policy worldwide",
+      "formats": "Web; PDF",
+      "licence": "No licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The reviews appear in the open access journal Campbell Systematic Reviews, published by Wiley (general knowledge; the journal page refused the reader)."
+    },
+    {
+      "id": "3ie-development-evidence",
+      "name": "3ie Development Evidence Portal",
+      "custodian": "International Initiative for Impact Evaluation (3ie)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://developmentevidence.3ieimpact.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Impact evaluations and systematic reviews of development programmes in low- and middle-income countries, with evidence gap maps.",
+      "group": "networks",
+      "holds": [
+        "studies",
+        "reviews"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Low- and middle-income countries",
+      "formats": "Web",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The portal is script-only and 3ie's page about it refused the reader, so this record is from general knowledge."
+    },
+    {
+      "id": "epistemonikos",
+      "name": "Epistemonikos",
+      "custodian": "Epistemonikos Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.epistemonikos.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A database of systematic reviews, overviews and the primary studies they include, cross-linked so that a question leads to every review that answers it. Searchable in nine languages.",
+      "group": "networks",
+      "holds": [
+        "reviews",
+        "studies"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "New reviews added continuously; saved searches alert on them",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 100,000 systematic reviews, mostly health",
+      "formats": "Web; API",
+      "licence": "CC BY 3.0",
+      "terms": "open",
+      "status": null,
+      "note": "An API is linked at api.epistemonikos.org; its terms and limits were not on the page read. Figures are from testimonials quoted on the page."
+    },
+    {
+      "id": "wwc-study-reviews",
+      "name": "What Works Clearinghouse: data from study reviews",
+      "custodian": "Institute of Education Sciences, US Department of Education",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://ies.ed.gov/ncee/wwc/StudyFindings",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every study the What Works Clearinghouse has reviewed, with its rating, findings, effect sizes, sample sizes, evidence tier and outcome domain, as one merged file or three linked spreadsheets.",
+      "group": "gov",
+      "holds": [
+        "studies",
+        "toolkit"
+      ],
+      "companions": [],
+      "updates": "Described as dynamically updated",
+      "cadence": "unstated",
+      "covers": "Education interventions in the United States",
+      "formats": "Flat file; spreadsheets",
+      "licence": "No licence on the page; a US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page gives no release dates. The non-merged studies file also lists studies that did not meet WWC standards."
+    },
+    {
+      "id": "eef-toolkit",
+      "name": "EEF Teaching and Learning Toolkit",
+      "custodian": "Education Endowment Foundation",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Approaches to teaching rated on cost, strength of evidence and impact in months of progress, with an Early Years Toolkit beside it. Offered as best bets to use alongside professional judgement.",
+      "group": "networks",
+      "holds": [
+        "toolkit"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "School and early years education, mostly English evidence",
+      "formats": "Web",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little. No download of the ratings was found."
+    },
+    {
+      "id": "jpal-evaluations",
+      "name": "J-PAL evaluations database",
+      "custodian": "Abdul Latif Jameel Poverty Action Lab (J-PAL), MIT",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.povertyactionlab.org/evaluations",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Summaries of more than 1,200 randomised evaluations run by J-PAL affiliates in 99 countries, filterable by sector, country, outcome, status and whether data is available.",
+      "group": "research",
+      "holds": [
+        "studies",
+        "evaluations"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Randomised evaluations of anti-poverty programmes",
+      "formats": "Web",
+      "licence": "No licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not say where the data behind a study is held."
+    },
+    {
+      "id": "nsw-evidence-portal",
+      "name": "NSW Evidence Portal",
+      "custodian": "NSW Department of Communities and Justice",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "evidence",
+      "url": "https://evidenceportal.dcj.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Evidence reviews of programmes for children, families and communities, with the core components that make them work, written to be used in service design.",
+      "group": "gov",
+      "holds": [
+        "reviews",
+        "toolkit"
+      ],
+      "companions": [
+        "government",
+        "housing"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Social services in New South Wales",
+      "formats": "Web",
+      "licence": "DCJ copyright and disclaimer page; no licence named on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "crime-reduction-toolkit",
+      "name": "Crime Reduction Toolkit",
+      "custodian": "College of Policing",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.college.police.uk/research/crime-reduction-toolkit",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "81 crime reduction interventions, each with its effect on crime and the quality of the evidence, rated with the EMMIE framework (effect, mechanism, moderators, implementation, economic cost).",
+      "group": "gov",
+      "holds": [
+        "toolkit",
+        "reviews"
+      ],
+      "companions": [
+        "legal"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "England and Wales, drawing on international reviews",
+      "formats": "Web",
+      "licence": "No licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Script-only table. Count of interventions is a tally of the list on the page."
+    },
+    {
+      "id": "yef-toolkit",
+      "name": "YEF Toolkit",
+      "custodian": "Youth Endowment Fund",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://youthendowmentfund.org.uk/toolkit/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "42 approaches to preventing violence involving children and young people, each with an impact rating, a one-to-five evidence score and a cost band per participant. Two are rated harmful.",
+      "group": "networks",
+      "holds": [
+        "toolkit"
+      ],
+      "companions": [
+        "legal"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Youth violence prevention, England and Wales",
+      "formats": "Web",
+      "licence": "Copyright the Youth Endowment Fund Charitable Trust",
+      "terms": "free",
+      "status": null,
+      "note": "No download of the ratings was found. A Welsh version exists."
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex",
+      "custodian": "OurResearch",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://openalex.org/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "An open index of about half a billion scholarly works with their authors, institutions, sources and topics, linked by citation.",
+      "group": "infra",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [],
+      "updates": "Not stated on the pages read",
+      "cadence": "unstated",
+      "covers": "Scholarly works worldwide",
+      "formats": "JSON (API); bulk download",
+      "licence": "Not on the pages read",
+      "terms": "free",
+      "status": null,
+      "note": "The help pages describe getting a key and the pricing of access. The data is CC0 and the bulk snapshot free (general knowledge; check the help pages)."
+    },
+    {
+      "id": "crossref-rest-api",
+      "name": "Crossref REST API",
+      "custodian": "Crossref",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "DOI"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Metadata that publishers deposit for their works: bibliographic data, funding, licences, ORCID and ROR identifiers, abstracts and post-publication updates such as corrections and retractions.",
+      "group": "infra",
+      "holds": [
+        "metadata",
+        "retractions"
+      ],
+      "companions": [],
+      "updates": "Continuous, as members deposit",
+      "cadence": "monthly-or-faster",
+      "covers": "Works with Crossref DOIs from member publishers worldwide",
+      "formats": "JSON; other formats by content negotiation",
+      "licence": "Crossref states almost none of the metadata is subject to copyright and it may be used for any purpose; some abstracts are publishers' copyright",
+      "terms": "open",
+      "status": null,
+      "note": "No sign-up is needed. A Plus service with a key is offered beside the public API."
+    },
+    {
+      "id": "retraction-watch",
+      "name": "Retraction Watch database",
+      "custodian": "Crossref (from the Center for Scientific Integrity)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+      "access": [
+        "Download",
+        "API",
+        "Repository"
+      ],
+      "standards": [
+        "REST",
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Retractions collected from publishers' sites, many of them never reported to Crossref, with expressions of concern, corrections and reinstatements. Crossref acquired it in September 2023.",
+      "group": "infra",
+      "holds": [
+        "retractions"
+      ],
+      "companions": [],
+      "updates": "Every working day",
+      "cadence": "monthly-or-faster",
+      "covers": "Retracted scholarly works across publishers",
+      "formats": "CSV (Git repository); JSON through the REST API",
+      "licence": "CC BY 4.0, as stated on the page",
+      "terms": "open",
+      "status": null,
+      "note": "The licence read is the page's own notice; check the repository before reuse."
+    },
+    {
+      "id": "semantic-scholar-api",
+      "name": "Semantic Scholar Academic Graph",
+      "custodian": "Allen Institute for AI (Ai2)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.semanticscholar.org/product/api",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "214 million papers, 2.49 billion citations and 79 million authors, with a recommendations service and paper embeddings, as an API and as bulk datasets.",
+      "group": "research",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [],
+      "updates": "Continually updated",
+      "cadence": "monthly-or-faster",
+      "covers": "Scholarly papers across all fields",
+      "formats": "JSON",
+      "licence": "API Licence Agreement (terms not on the page read)",
+      "terms": "free",
+      "status": null,
+      "note": "Most endpoints need no key, but unauthenticated users share a rate limit; some endpoints and the datasets need a key."
+    },
+    {
+      "id": "core-api",
+      "name": "CORE",
+      "custodian": "CORE, The Open University",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://core.ac.uk/services/api",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Open access research gathered from more than 15,000 repositories and journals in over 150 countries: more than 452 million searchable papers and 57 million full texts.",
+      "group": "infra",
+      "holds": [
+        "metadata",
+        "studies"
+      ],
+      "companions": [],
+      "updates": "Continuously growing",
+      "cadence": "monthly-or-faster",
+      "covers": "Open access research worldwide",
+      "formats": "JSON (API); R client and SDKs",
+      "licence": "CORE terms and conditions; commercial use allowed under them",
+      "terms": "free",
+      "status": null,
+      "note": "Free access needs no registration; a free key gives a faster rate, and faster tiers are usually paid. The page offers no bulk dump."
+    },
+    {
+      "id": "wb-open-knowledge",
+      "name": "World Bank Open Knowledge Repository",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://openknowledge.worldbank.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The World Bank's open access repository of research and knowledge products: 38,930 publications, from flagship reports to working papers.",
+      "group": "intl",
+      "holds": [
+        "studies"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Development policy worldwide",
+      "formats": "Web; PDF",
+      "licence": "Not on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The newest items the home page showed were dated 10 June 2025. Most items carry CC BY 3.0 IGO (general knowledge)."
+    },
+    {
+      "id": "overton",
+      "name": "Overton",
+      "custodian": "Overton",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.overton.io/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "An index of policy documents from governments, intergovernmental bodies and think tanks, linked to the research they cite.",
+      "group": "industry",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Policy documents worldwide",
+      "formats": "Web; API",
+      "licence": "Commercial subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Part of the description is from general knowledge, because the page read said little. The page names two products, Overton Index and Overton Engage."
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "custodian": "Wikimedia Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SPARQL",
+        "RDF",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A shared knowledge graph of more than 100 million items and 650,000 lexemes, editable by anyone and queryable by SPARQL.",
+      "group": "infra",
+      "holds": [
+        "facts"
+      ],
+      "companions": [],
+      "updates": "Continuous edits; regular full dumps",
+      "cadence": "monthly-or-faster",
+      "covers": "General knowledge in many languages",
+      "formats": "JSON, RDF/XML, Turtle, N-Triples, JSON-LD",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "No key, but send a descriptive User-Agent and back off on HTTP 429. The Wikibase REST API is still under development."
+    },
+    {
+      "id": "orkg",
+      "name": "Open Research Knowledge Graph",
+      "custodian": "TIB, Leibniz Information Centre for Science and Technology",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://orkg.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "SPARQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Research papers described as structured data, so that the findings of many papers can be lined up and compared side by side.",
+      "group": "infra",
+      "holds": [
+        "facts",
+        "studies"
+      ],
+      "companions": [],
+      "updates": "Continuous, by contributors",
+      "cadence": "monthly-or-faster",
+      "covers": "Research contributions across fields",
+      "formats": "Web; API",
+      "licence": "Licence page linked; wording not on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Run with Leibniz University Hannover, L3S and InfAI. Version 0.193.0 on the day. Part of the description is from general knowledge, because the page read said little."
+    }
+  ]
+}

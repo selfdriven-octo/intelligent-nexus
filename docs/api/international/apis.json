@@ -1,0 +1,1007 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "description": "Sources that expose a machine API.",
+  "count": 29,
+  "sources": [
+    {
+      "id": "epistemonikos",
+      "name": "Epistemonikos",
+      "custodian": "Epistemonikos Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.epistemonikos.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A database of systematic reviews, overviews and the primary studies they include, cross-linked so that a question leads to every review that answers it. Searchable in nine languages.",
+      "group": "networks",
+      "holds": [
+        "reviews",
+        "studies"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "New reviews added continuously; saved searches alert on them",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 100,000 systematic reviews, mostly health",
+      "formats": "Web; API",
+      "licence": "CC BY 3.0",
+      "terms": "open",
+      "status": null,
+      "note": "An API is linked at api.epistemonikos.org; its terms and limits were not on the page read. Figures are from testimonials quoted on the page."
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex",
+      "custodian": "OurResearch",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://openalex.org/",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "An open index of about half a billion scholarly works with their authors, institutions, sources and topics, linked by citation.",
+      "group": "infra",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [],
+      "updates": "Not stated on the pages read",
+      "cadence": "unstated",
+      "covers": "Scholarly works worldwide",
+      "formats": "JSON (API); bulk download",
+      "licence": "Not on the pages read",
+      "terms": "free",
+      "status": null,
+      "note": "The help pages describe getting a key and the pricing of access. The data is CC0 and the bulk snapshot free (general knowledge; check the help pages)."
+    },
+    {
+      "id": "crossref-rest-api",
+      "name": "Crossref REST API",
+      "custodian": "Crossref",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "DOI"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Metadata that publishers deposit for their works: bibliographic data, funding, licences, ORCID and ROR identifiers, abstracts and post-publication updates such as corrections and retractions.",
+      "group": "infra",
+      "holds": [
+        "metadata",
+        "retractions"
+      ],
+      "companions": [],
+      "updates": "Continuous, as members deposit",
+      "cadence": "monthly-or-faster",
+      "covers": "Works with Crossref DOIs from member publishers worldwide",
+      "formats": "JSON; other formats by content negotiation",
+      "licence": "Crossref states almost none of the metadata is subject to copyright and it may be used for any purpose; some abstracts are publishers' copyright",
+      "terms": "open",
+      "status": null,
+      "note": "No sign-up is needed. A Plus service with a key is offered beside the public API."
+    },
+    {
+      "id": "retraction-watch",
+      "name": "Retraction Watch database",
+      "custodian": "Crossref (from the Center for Scientific Integrity)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+      "access": [
+        "Download",
+        "API",
+        "Repository"
+      ],
+      "standards": [
+        "REST",
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Retractions collected from publishers' sites, many of them never reported to Crossref, with expressions of concern, corrections and reinstatements. Crossref acquired it in September 2023.",
+      "group": "infra",
+      "holds": [
+        "retractions"
+      ],
+      "companions": [],
+      "updates": "Every working day",
+      "cadence": "monthly-or-faster",
+      "covers": "Retracted scholarly works across publishers",
+      "formats": "CSV (Git repository); JSON through the REST API",
+      "licence": "CC BY 4.0, as stated on the page",
+      "terms": "open",
+      "status": null,
+      "note": "The licence read is the page's own notice; check the repository before reuse."
+    },
+    {
+      "id": "semantic-scholar-api",
+      "name": "Semantic Scholar Academic Graph",
+      "custodian": "Allen Institute for AI (Ai2)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.semanticscholar.org/product/api",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "214 million papers, 2.49 billion citations and 79 million authors, with a recommendations service and paper embeddings, as an API and as bulk datasets.",
+      "group": "research",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [],
+      "updates": "Continually updated",
+      "cadence": "monthly-or-faster",
+      "covers": "Scholarly papers across all fields",
+      "formats": "JSON",
+      "licence": "API Licence Agreement (terms not on the page read)",
+      "terms": "free",
+      "status": null,
+      "note": "Most endpoints need no key, but unauthenticated users share a rate limit; some endpoints and the datasets need a key."
+    },
+    {
+      "id": "core-api",
+      "name": "CORE",
+      "custodian": "CORE, The Open University",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://core.ac.uk/services/api",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Open access research gathered from more than 15,000 repositories and journals in over 150 countries: more than 452 million searchable papers and 57 million full texts.",
+      "group": "infra",
+      "holds": [
+        "metadata",
+        "studies"
+      ],
+      "companions": [],
+      "updates": "Continuously growing",
+      "cadence": "monthly-or-faster",
+      "covers": "Open access research worldwide",
+      "formats": "JSON (API); R client and SDKs",
+      "licence": "CORE terms and conditions; commercial use allowed under them",
+      "terms": "free",
+      "status": null,
+      "note": "Free access needs no registration; a free key gives a faster rate, and faster tiers are usually paid. The page offers no bulk dump."
+    },
+    {
+      "id": "overton",
+      "name": "Overton",
+      "custodian": "Overton",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.overton.io/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "An index of policy documents from governments, intergovernmental bodies and think tanks, linked to the research they cite.",
+      "group": "industry",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Policy documents worldwide",
+      "formats": "Web; API",
+      "licence": "Commercial subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Part of the description is from general knowledge, because the page read said little. The page names two products, Overton Index and Overton Engage."
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "custodian": "Wikimedia Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "access": [
+        "API",
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "SPARQL",
+        "RDF",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "A shared knowledge graph of more than 100 million items and 650,000 lexemes, editable by anyone and queryable by SPARQL.",
+      "group": "infra",
+      "holds": [
+        "facts"
+      ],
+      "companions": [],
+      "updates": "Continuous edits; regular full dumps",
+      "cadence": "monthly-or-faster",
+      "covers": "General knowledge in many languages",
+      "formats": "JSON, RDF/XML, Turtle, N-Triples, JSON-LD",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "No key, but send a descriptive User-Agent and back off on HTTP 429. The Wikibase REST API is still under development."
+    },
+    {
+      "id": "orkg",
+      "name": "Open Research Knowledge Graph",
+      "custodian": "TIB, Leibniz Information Centre for Science and Technology",
+      "jurisdiction": "de",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://orkg.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "SPARQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Research papers described as structured data, so that the findings of many papers can be lined up and compared side by side.",
+      "group": "infra",
+      "holds": [
+        "facts",
+        "studies"
+      ],
+      "companions": [],
+      "updates": "Continuous, by contributors",
+      "cadence": "monthly-or-faster",
+      "covers": "Research contributions across fields",
+      "formats": "Web; API",
+      "licence": "Licence page linked; wording not on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Run with Leibniz University Hannover, L3S and InfAI. Version 0.193.0 on the day. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "un-sdg-database",
+      "name": "SDG Global Database",
+      "custodian": "United Nations Statistics Division",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://unstats.un.org/sdgs/dataportal",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The official data behind the Sustainable Development Goals: global, regional and country series for each indicator in the framework, with metadata on how each is measured.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated on the page read",
+      "cadence": "unstated",
+      "covers": "SDG indicators for every country and area",
+      "formats": "Web; download; API",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The portal is script-only and the API page is a bare Swagger stub, so the description is from general knowledge."
+    },
+    {
+      "id": "wb-indicators-api",
+      "name": "World Bank Indicators API",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Nearly 16,000 time series indicators from over 45 databases, including the World Development Indicators, International Debt Statistics, the Human Capital Index and subnational poverty.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Varies by database",
+      "cadence": "irregular",
+      "covers": "Every World Bank member economy",
+      "formats": "JSON; XML",
+      "licence": "No licence on the page read; the general website terms are linked",
+      "terms": "free",
+      "status": null,
+      "note": "Version 2 is current; version 1 was switched off on 19 June 2020. Most World Bank data is CC BY 4.0 (general knowledge)."
+    },
+    {
+      "id": "imf-data",
+      "name": "IMF Data",
+      "custodian": "International Monetary Fund",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://data.imf.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The IMF's data portal: the World Economic Outlook and Fiscal Monitor databases, currency composition of reserves (COFER, 147 reporters), consumer prices, labour statistics and tax capacity estimates.",
+      "group": "intl",
+      "holds": [
+        "indicators",
+        "projections"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "By dataset: consumer prices last updated 24 November 2026, COFER quarterly",
+      "cadence": "monthly-or-faster",
+      "covers": "IMF member countries",
+      "formats": "Web; Excel add-in; API",
+      "licence": "All rights reserved; see the IMF's copyright and usage page",
+      "terms": "free",
+      "status": null,
+      "note": "COFER dropped its unallocated portion in 2025 and its advanced and emerging market split in December 2025. A preview AI tool, StatGPT, is linked."
+    },
+    {
+      "id": "oecd-data-explorer",
+      "name": "OECD Data Explorer",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://data-explorer.oecd.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "All of the OECD's statistical databases in one explorer, with an SDMX API behind it: economy, society, environment, government and the policy indicators the OECD collects from members.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "Varies by dataset",
+      "cadence": "irregular",
+      "covers": "OECD members and partner economies",
+      "formats": "CSV, JSON and XML through the API (general knowledge)",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The explorer is script-only and the API explainer's body did not load. The OECD has used CC BY 4.0 for its data since 2024 (general knowledge; check before reuse)."
+    },
+    {
+      "id": "eurostat-api",
+      "name": "Eurostat APIs",
+      "custodian": "Eurostat, European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SDMX",
+        "DCAT",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "European statistics through SDMX 2.1 and 3.0 APIs, a Statistics API, a catalogue API with DCAT metadata, an asynchronous API for large queries and bulk download.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "Daily releases across datasets",
+      "cadence": "monthly-or-faster",
+      "covers": "EU member states, EFTA and candidate countries",
+      "formats": "TSV, SDMX-ML, JSON-stat",
+      "licence": "Eurostat copyright notice and free re-use of data (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "The previous JSON web service has been retired; a guide covers moving from bulk listing URLs to the API."
+    },
+    {
+      "id": "our-world-in-data",
+      "name": "Our World in Data",
+      "custodian": "Global Change Data Lab",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://ourworldindata.org/",
+      "access": [
+        "Download",
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Charts and data on the world's largest problems, each with direct CSV and JSON addresses, and APIs for charts, tables, indicators and search.",
+      "group": "civil",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "healthcare",
+        "agriculture",
+        "government"
+      ],
+      "updates": "Continuously, chart by chart",
+      "cadence": "monthly-or-faster",
+      "covers": "Global, by country and over long periods",
+      "formats": "CSV; JSON metadata; PNG and SVG charts",
+      "licence": "CC BY, unless stated otherwise; third-party data keeps its provider's licence",
+      "terms": "open",
+      "status": null,
+      "note": "Most data comes from outside providers such as the WHO, UN and World Bank. The APIs are under active development and being consolidated."
+    },
+    {
+      "id": "data-commons",
+      "name": "Data Commons",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://docs.datacommons.org/api/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "schema.org",
+        "MCP"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Public data from many sources joined into one graph on the schema.org model, queryable by REST, Python, Google Sheets, web components, natural language and an MCP server for AI agents.",
+      "group": "industry",
+      "holds": [
+        "indicators",
+        "facts"
+      ],
+      "companions": [
+        "octonomous"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Statistics from public sources worldwide",
+      "formats": "JSON; Pandas data frames",
+      "licence": "Google terms and conditions; data keeps its source's licence",
+      "terms": "free",
+      "status": null,
+      "note": "A key is needed for the REST, Python and MCP interfaces, not yet for Sheets or web components."
+    },
+    {
+      "id": "abs-data-api",
+      "name": "ABS Data API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Detailed Australian economic, social and Census statistics with their metadata, by machine-to-machine query.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "housing"
+      ],
+      "updates": "With each ABS release",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "SDMX-ML, JSON, CSV",
+      "licence": "Creative Commons and copyright pages linked; no licence quoted on the page",
+      "terms": "free",
+      "status": null,
+      "note": "A beta whose availability is not guaranteed. The base address changed on 29 November 2024."
+    },
+    {
+      "id": "ons-api",
+      "name": "ONS API",
+      "custodian": "Office for National Statistics",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://developer.ons.gov.uk/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Datasets from the UK's national statistics office, filterable to the observations needed.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "With each ONS release",
+      "cadence": "monthly-or-faster",
+      "covers": "United Kingdom",
+      "formats": "JSON; CSV and XLSX for filtered outputs",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Beta and still in development; breaking changes may occur."
+    },
+    {
+      "id": "census-data-api",
+      "name": "Census Data API",
+      "custodian": "US Census Bureau",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.census.gov/data/developers.html",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Census Bureau datasets by API: the American Community Survey, the decennial census, the Economic Census, government finances, the Planning Database and microdata.",
+      "group": "gov",
+      "holds": [
+        "indicators",
+        "microdata"
+      ],
+      "companions": [
+        "government",
+        "housing"
+      ],
+      "updates": "As datasets are released",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "JSON",
+      "licence": "Terms of service linked; a US government work",
+      "terms": "open",
+      "status": null,
+      "note": "A free key is requested through an online form. The page was last revised 29 September 2026."
+    },
+    {
+      "id": "metaculus",
+      "name": "Metaculus",
+      "custodian": "Metaculus",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.metaculus.com/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Forecasting questions on science, technology, AI, health and geopolitics, each with a Community Prediction (a recency-weighted median of forecasts), resolution and a public track record of scores.",
+      "group": "industry",
+      "holds": [
+        "predictions",
+        "scores"
+      ],
+      "companions": [
+        "octonomous"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Open questions worldwide",
+      "formats": "Web; JSON (API)",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The API page refused the reader; the FAQ opened and says the API is still being worked on. The Metaculus Prediction aggregate has been deprecated since November 2024. Bots are left out of aggregates by default."
+    },
+    {
+      "id": "manifold-api",
+      "name": "Manifold API",
+      "custodian": "Manifold Markets",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.manifold.markets/api",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "WebSocket"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Markets, bets, comments and prices from Manifold's play-money prediction markets, by REST and a websocket feed, with bulk downloads of historical data described separately.",
+      "group": "industry",
+      "holds": [
+        "markets",
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "User-created markets on any subject",
+      "formats": "JSON",
+      "licence": "Terms of service; training commercial AI models on the data needs a data licence",
+      "terms": "free",
+      "status": null,
+      "note": "Reads need no key; 500 requests a minute per IP. The API is alpha and moved to api.manifold.markets. The code is open source."
+    },
+    {
+      "id": "polymarket-api",
+      "name": "Polymarket APIs",
+      "custodian": "Polymarket",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.polymarket.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Prices and markets from Polymarket's real-money prediction markets, readable without credentials through the public Gamma API.",
+      "group": "industry",
+      "holds": [
+        "markets"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "Markets on politics, economics, sport and events",
+      "formats": "JSON",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "A separate Polymarket US has its own documentation. Who may trade depends on where they are; reading prices does not."
+    },
+    {
+      "id": "kalshi-api",
+      "name": "Kalshi API",
+      "custodian": "Kalshi",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.kalshi.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "WebSocket",
+        "FIX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Real-time market data and trading for Kalshi's event contracts and perpetual futures, by REST, WebSocket and FIX, with a demo environment.",
+      "group": "industry",
+      "holds": [
+        "markets"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "Event contracts listed in the United States",
+      "formats": "JSON; FIX",
+      "licence": "Kalshi Developer Agreement, accepted by using the API",
+      "terms": "free",
+      "status": null,
+      "note": "Rate limits use token budgets and tiers. Whether public market data needs a key was not stated."
+    },
+    {
+      "id": "metaforecast",
+      "name": "Metaforecast",
+      "custodian": "Quantified Uncertainty Research Institute (QURI)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://metaforecast.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "GraphQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A search engine and GraphQL API that gathered forecasts from many prediction platforms into one place.",
+      "group": "civil",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "None",
+      "cadence": "irregular",
+      "covers": "Forecasts from several platforms",
+      "formats": "Web; GraphQL",
+      "licence": "Not read",
+      "terms": "free",
+      "status": "ended",
+      "note": "The address now redirects to QURI's home page. QURI moved into maintenance mode on 20 June 2026 and named only Guesstimate and SquiggleHub as software it will keep up."
+    },
+    {
+      "id": "un-wpp",
+      "name": "World Population Prospects",
+      "custodian": "UN Department of Economic and Social Affairs, Population Division",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://population.un.org/wpp/",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The UN's official population estimates and projections by country, age and sex, with several projection variants and a data portal API.",
+      "group": "intl",
+      "holds": [
+        "projections"
+      ],
+      "companions": [
+        "government",
+        "housing",
+        "healthcare"
+      ],
+      "updates": "Revised every two years or so",
+      "cadence": "irregular",
+      "covers": "Every country and area, to 2100",
+      "formats": "CSV, Excel; API",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The page answered with its title only and the downloads page refused the reader, so this record is from general knowledge."
+    },
+    {
+      "id": "regulations-gov-api",
+      "name": "Regulations.gov API",
+      "custodian": "US General Services Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://open.gsa.gov/api/regulationsgov/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "OpenAPI"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Dockets, documents and public comments on US federal rulemaking, with an endpoint for submitting comments. Version 4.",
+      "group": "gov",
+      "holds": [
+        "consultations"
+      ],
+      "companions": [
+        "legal",
+        "government"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "US federal agencies' rulemaking",
+      "formats": "JSON",
+      "licence": "Agency documents are US government works; public comments are as submitted; the comment API has terms of participation",
+      "terms": "free",
+      "status": null,
+      "note": "A free api.data.gov key is needed. Comments sent through the API stay hidden until the agency approves them, and some comment fields are never public."
+    },
+    {
+      "id": "decidim",
+      "name": "Decidim",
+      "custodian": "Associació de Software Lliure Decidim",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://decidim.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "GraphQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Free and open source software for participatory democracy, used by more than 500 organisations. Each installation publishes its proposals, votes, meetings and results.",
+      "group": "infra",
+      "holds": [
+        "consultations",
+        "code"
+      ],
+      "companions": [],
+      "updates": "Per installation",
+      "cadence": "irregular",
+      "covers": "Participation processes on Decidim installations",
+      "formats": "Open data exports and a GraphQL API on each installation (general knowledge)",
+      "licence": "Site content CC BY-SA; the software licence was not named on the page",
+      "terms": "free",
+      "status": null,
+      "note": "Barcelona public bodies are named as supporters. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "osf-registries",
+      "name": "OSF Registries",
+      "custodian": "Center for Open Science",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://osf.io/registries",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "JSON:API"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Preregistrations and registered reports on the Open Science Framework, from 14 templates, plus community registries hosted on OSF. Each registration is time-stamped and cannot be changed.",
+      "group": "infra",
+      "holds": [
+        "registrations"
+      ],
+      "companions": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Research plans across disciplines",
+      "formats": "Web; JSON (API)",
+      "licence": "Each registration carries its contributors' licence",
+      "terms": "free",
+      "status": null,
+      "note": "The registrations help page was read. The OSF API documentation page loaded empty, so the API is from general knowledge."
+    },
+    {
+      "id": "iati",
+      "name": "IATI data",
+      "custodian": "International Aid Transparency Initiative",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://datastore.iatistandard.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "IATI Standard"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "What aid and development organisations publish about their activities under the IATI Standard: budgets, transactions and the results each activity reports.",
+      "group": "intl",
+      "holds": [
+        "commitments",
+        "evaluations"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Continuous, as publishers update",
+      "cadence": "monthly-or-faster",
+      "covers": "Development and humanitarian activities worldwide",
+      "formats": "XML; JSON and CSV through the Datastore (general knowledge)",
+      "licence": "Set by each publisher",
+      "terms": "free",
+      "status": null,
+      "note": "The Datastore search page is script-only. The API gateway needs a subscription key; full access is approved by the IATI Secretariat."
+    }
+  ]
+}

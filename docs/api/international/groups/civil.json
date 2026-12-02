@@ -1,0 +1,371 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "civil",
+    "name": "Non-profits and civic projects",
+    "includes": "Charities, think tanks and civic technology projects."
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "our-world-in-data",
+      "name": "Our World in Data",
+      "custodian": "Global Change Data Lab",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://ourworldindata.org/",
+      "access": [
+        "Download",
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Charts and data on the world's largest problems, each with direct CSV and JSON addresses, and APIs for charts, tables, indicators and search.",
+      "group": "civil",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "healthcare",
+        "agriculture",
+        "government"
+      ],
+      "updates": "Continuously, chart by chart",
+      "cadence": "monthly-or-faster",
+      "covers": "Global, by country and over long periods",
+      "formats": "CSV; JSON metadata; PNG and SVG charts",
+      "licence": "CC BY, unless stated otherwise; third-party data keeps its provider's licence",
+      "terms": "open",
+      "status": null,
+      "note": "Most data comes from outside providers such as the WHO, UN and World Bank. The APIs are under active development and being consolidated."
+    },
+    {
+      "id": "odin",
+      "name": "Open Data Inventory (ODIN)",
+      "custodian": "Open Data Watch",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://odin.opendatawatch.com/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Scores for how open and complete the official statistics of about 180 countries are, category by category, to show where national data falls short.",
+      "group": "civil",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "About 180 national statistical systems",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "metaforecast",
+      "name": "Metaforecast",
+      "custodian": "Quantified Uncertainty Research Institute (QURI)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://metaforecast.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "GraphQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A search engine and GraphQL API that gathered forecasts from many prediction platforms into one place.",
+      "group": "civil",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "None",
+      "cadence": "irregular",
+      "covers": "Forecasts from several platforms",
+      "formats": "Web; GraphQL",
+      "licence": "Not read",
+      "terms": "free",
+      "status": "ended",
+      "note": "The address now redirects to QURI's home page. QURI moved into maintenance mode on 20 June 2026 and named only Guesstimate and SquiggleHub as software it will keep up."
+    },
+    {
+      "id": "givewell-cea",
+      "name": "GiveWell cost-effectiveness models",
+      "custodian": "GiveWell",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.givewell.org/how-we-work/our-criteria/cost-effectiveness/cost-effectiveness-models",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Open spreadsheets estimating value per dollar for the programmes GiveWell recommends (malaria chemoprevention, bed nets, vitamin A, incentives for vaccination), with a tool for varying moral weights.",
+      "group": "civil",
+      "holds": [
+        "cost-effectiveness",
+        "values"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Updated September 2026",
+      "cadence": "irregular",
+      "covers": "Global health and development programmes",
+      "formats": "Google Sheets",
+      "licence": "CC BY-NC-SA 3.0 US (the site's licence)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "copenhagen-consensus",
+      "name": "Copenhagen Consensus research",
+      "custodian": "Copenhagen Consensus Center",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://copenhagenconsensus.com/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Benefit-cost research ranking development priorities, including Halftime for the SDGs and country projects for Bangladesh, Haiti, India, Malawi and Ghana.",
+      "group": "civil",
+      "holds": [
+        "cost-effectiveness"
+      ],
+      "companions": [
+        "government",
+        "healthcare"
+      ],
+      "updates": "Occasional; news on the page dates from 2023",
+      "cadence": "irregular",
+      "covers": "Development priorities worldwide",
+      "formats": "Web; reports and books",
+      "licence": "No licence stated",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "uk-social-value-bank",
+      "name": "UK Social Value Bank",
+      "custodian": "HACT",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://hact.org.uk/tools-and-services/uk-social-value-bank/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "137 outcome values built from wellbeing valuation, each a wellbeing value, a health top-up and, where it applies, a saving to the state. Version 8 added 45 values; aligned with the Green Book.",
+      "group": "civil",
+      "holds": [
+        "values"
+      ],
+      "companions": [
+        "housing"
+      ],
+      "updates": "Version 8; page updated 9 November 2026",
+      "cadence": "irregular",
+      "covers": "Social outcomes in the United Kingdom",
+      "formats": "Online platform (Social Value Insight)",
+      "licence": "Subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Built from Understanding Society and ONS data with Simetrica-Jacobs."
+    },
+    {
+      "id": "polis-open-data",
+      "name": "Polis open data",
+      "custodian": "The Computational Democracy Project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://github.com/compdemocracy/openData",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Exports of public Polis conversations, in which participants vote on each other's statements, including vTaiwan's ride-sharing debate, a Brexit consensus conversation and Canadian electoral reform.",
+      "group": "civil",
+      "holds": [
+        "deliberation",
+        "surveys"
+      ],
+      "companions": [],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "About twenty conversations",
+      "formats": "CSV",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The README names eight conversations; the repository holds twenty folders."
+    },
+    {
+      "id": "latinobarometro",
+      "name": "Latinobarómetro",
+      "custodian": "Corporación Latinobarómetro",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.latinobarometro.org/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Annual public opinion study of Latin America since 1995, about 20,000 interviews a year in 18 countries, with questionnaires, data files and an online analysis platform covering every wave.",
+      "group": "civil",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Annual; latest the 2025/2026 wave",
+      "cadence": "annual",
+      "covers": "18 Latin American countries, 1995 onward",
+      "formats": "Data files; PDF documentation",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "pew-datasets",
+      "name": "Pew Research Center datasets",
+      "custodian": "Pew Research Center",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.pewresearch.org/datasets/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Case-level microdata behind much of Pew's survey research, released to the public for secondary analysis after a period of time.",
+      "group": "civil",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "As datasets are released",
+      "cadence": "irregular",
+      "covers": "United States and international surveys",
+      "formats": "Not stated",
+      "licence": "Terms and conditions (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "Downloading needs a free account (general knowledge)."
+    },
+    {
+      "id": "climate-policy-database",
+      "name": "Climate Policy Database",
+      "custodian": "NewClimate Institute and partners",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://climatepolicydatabase.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "6,727 climate policies in 198 countries, recorded as they are adopted, with sector, instrument and status.",
+      "group": "civil",
+      "holds": [
+        "commitments",
+        "decisions"
+      ],
+      "companions": [
+        "engineering",
+        "agriculture",
+        "government"
+      ],
+      "updates": "Last updated 21 April 2026",
+      "cadence": "irregular",
+      "covers": "198 countries",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Partners named are Wageningen University, PBL Netherlands Environmental Assessment Agency and CD-LINKS."
+    },
+    {
+      "id": "fred-replication",
+      "name": "FORRT Replication Database (FReD)",
+      "custodian": "FORRT",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://forrt.org/replication-hub/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Replication findings matched to the original studies they test, browsable in the FReD Explorer and usable from an R package.",
+      "group": "civil",
+      "holds": [
+        "replications"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Replications across the behavioural and social sciences",
+      "formats": "Web explorer; R package",
+      "licence": "No licence for the data on the page read; the website is CC BY-NC-SA 4.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

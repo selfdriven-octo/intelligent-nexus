@@ -1,0 +1,16 @@
+title: "intelligent.nexus"
+description: "A Nexus for Intelligent Decisions. A register of the open data any decision can draw on, whatever its subject, and the front door to the nexus family of subject registers."
+baseurl: ""
+url: "https://intelligent.nexus"
+defaults:
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: default
+include:
+  - .well-known
+  - llms.txt
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

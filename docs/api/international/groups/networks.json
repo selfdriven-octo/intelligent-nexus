@@ -1,0 +1,261 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "networks",
+    "name": "Evidence networks and registries",
+    "includes": "Bodies that synthesise evidence or register studies: Cochrane, Campbell, 3ie, Epistemonikos, What Works centres and the AEA registry."
+  },
+  "count": 8,
+  "sources": [
+    {
+      "id": "cochrane-library",
+      "name": "Cochrane Library",
+      "custodian": "Cochrane, published by Wiley",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.cochranelibrary.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Cochrane's databases of independent evidence: the Cochrane Database of Systematic Reviews and CENTRAL, a register of reports of controlled trials. A basic search also reaches Epistemonikos.",
+      "group": "networks",
+      "holds": [
+        "reviews",
+        "studies"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Reviews published continuously; CENTRAL monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Health care, public health and health policy",
+      "formats": "Web; citation export",
+      "licence": "Cochrane and Wiley terms; access terms were not on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The home page refused the reader; the About page opened. CENTRAL records hold citations and abstracts, not full text. Whether a review's full text is free depends on the country and the review's age (general knowledge)."
+    },
+    {
+      "id": "campbell-library",
+      "name": "Campbell Collaboration evidence library",
+      "custodian": "Campbell Collaboration",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.campbellcollaboration.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Systematic reviews and evidence and gap maps on social policy, from eleven coordinating groups covering education, crime and justice, social welfare, international development, climate, disability, ageing and management.",
+      "group": "networks",
+      "holds": [
+        "reviews"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "As reviews are published",
+      "cadence": "irregular",
+      "covers": "Social and economic policy worldwide",
+      "formats": "Web; PDF",
+      "licence": "No licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The reviews appear in the open access journal Campbell Systematic Reviews, published by Wiley (general knowledge; the journal page refused the reader)."
+    },
+    {
+      "id": "3ie-development-evidence",
+      "name": "3ie Development Evidence Portal",
+      "custodian": "International Initiative for Impact Evaluation (3ie)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://developmentevidence.3ieimpact.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Impact evaluations and systematic reviews of development programmes in low- and middle-income countries, with evidence gap maps.",
+      "group": "networks",
+      "holds": [
+        "studies",
+        "reviews"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Low- and middle-income countries",
+      "formats": "Web",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The portal is script-only and 3ie's page about it refused the reader, so this record is from general knowledge."
+    },
+    {
+      "id": "epistemonikos",
+      "name": "Epistemonikos",
+      "custodian": "Epistemonikos Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.epistemonikos.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A database of systematic reviews, overviews and the primary studies they include, cross-linked so that a question leads to every review that answers it. Searchable in nine languages.",
+      "group": "networks",
+      "holds": [
+        "reviews",
+        "studies"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "New reviews added continuously; saved searches alert on them",
+      "cadence": "monthly-or-faster",
+      "covers": "More than 100,000 systematic reviews, mostly health",
+      "formats": "Web; API",
+      "licence": "CC BY 3.0",
+      "terms": "open",
+      "status": null,
+      "note": "An API is linked at api.epistemonikos.org; its terms and limits were not on the page read. Figures are from testimonials quoted on the page."
+    },
+    {
+      "id": "eef-toolkit",
+      "name": "EEF Teaching and Learning Toolkit",
+      "custodian": "Education Endowment Foundation",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Approaches to teaching rated on cost, strength of evidence and impact in months of progress, with an Early Years Toolkit beside it. Offered as best bets to use alongside professional judgement.",
+      "group": "networks",
+      "holds": [
+        "toolkit"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "School and early years education, mostly English evidence",
+      "formats": "Web",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little. No download of the ratings was found."
+    },
+    {
+      "id": "yef-toolkit",
+      "name": "YEF Toolkit",
+      "custodian": "Youth Endowment Fund",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://youthendowmentfund.org.uk/toolkit/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "42 approaches to preventing violence involving children and young people, each with an impact rating, a one-to-five evidence score and a cost band per participant. Two are rated harmful.",
+      "group": "networks",
+      "holds": [
+        "toolkit"
+      ],
+      "companions": [
+        "legal"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Youth violence prevention, England and Wales",
+      "formats": "Web",
+      "licence": "Copyright the Youth Endowment Fund Charitable Trust",
+      "terms": "free",
+      "status": null,
+      "note": "No download of the ratings was found. A Welsh version exists."
+    },
+    {
+      "id": "aea-rct-registry",
+      "name": "AEA RCT Registry",
+      "custodian": "American Economic Association",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.socialscienceregistry.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The registry of randomised controlled trials in economics and the social sciences: 13,214 studies with locations in 174 countries, each registered with its design, outcomes and analysis plan.",
+      "group": "networks",
+      "holds": [
+        "registrations"
+      ],
+      "companions": [],
+      "updates": "Daily; studies registered up to 1 December 2026",
+      "cadence": "monthly-or-faster",
+      "covers": "Randomised trials in the social sciences worldwide",
+      "formats": "Web; data link",
+      "licence": "Copyright MIT; no data licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "Run with J-PAL at MIT (general knowledge). A Data link is in the navigation; the page gives no detail."
+    },
+    {
+      "id": "ridie",
+      "name": "RIDIE",
+      "custodian": "International Initiative for Impact Evaluation (3ie)",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://ridie.3ieimpact.org/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A prospective registry of impact evaluations of development programmes in low- and middle-income countries, randomised or not, kept to improve transparency.",
+      "group": "networks",
+      "holds": [
+        "registrations"
+      ],
+      "companions": [],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Low- and middle-income countries",
+      "formats": "Web",
+      "licence": "Not stated",
+      "terms": "free",
+      "status": null,
+      "note": "Registering needs an account. The page gives no counts or dates, so it is not clear how active the registry is."
+    }
+  ]
+}

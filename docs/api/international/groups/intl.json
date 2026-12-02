@@ -1,0 +1,490 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "intl",
+    "name": "International organisations",
+    "includes": "The UN and its agencies, the World Bank, the IMF, the OECD, ECMWF, the NGFS and IATI."
+  },
+  "count": 14,
+  "sources": [
+    {
+      "id": "wb-open-knowledge",
+      "name": "World Bank Open Knowledge Repository",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://openknowledge.worldbank.org/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The World Bank's open access repository of research and knowledge products: 38,930 publications, from flagship reports to working papers.",
+      "group": "intl",
+      "holds": [
+        "studies"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Development policy worldwide",
+      "formats": "Web; PDF",
+      "licence": "Not on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The newest items the home page showed were dated 10 June 2025. Most items carry CC BY 3.0 IGO (general knowledge)."
+    },
+    {
+      "id": "un-sdg-database",
+      "name": "SDG Global Database",
+      "custodian": "United Nations Statistics Division",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://unstats.un.org/sdgs/dataportal",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The official data behind the Sustainable Development Goals: global, regional and country series for each indicator in the framework, with metadata on how each is measured.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated on the page read",
+      "cadence": "unstated",
+      "covers": "SDG indicators for every country and area",
+      "formats": "Web; download; API",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The portal is script-only and the API page is a bare Swagger stub, so the description is from general knowledge."
+    },
+    {
+      "id": "wb-indicators-api",
+      "name": "World Bank Indicators API",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Nearly 16,000 time series indicators from over 45 databases, including the World Development Indicators, International Debt Statistics, the Human Capital Index and subnational poverty.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Varies by database",
+      "cadence": "irregular",
+      "covers": "Every World Bank member economy",
+      "formats": "JSON; XML",
+      "licence": "No licence on the page read; the general website terms are linked",
+      "terms": "free",
+      "status": null,
+      "note": "Version 2 is current; version 1 was switched off on 19 June 2020. Most World Bank data is CC BY 4.0 (general knowledge)."
+    },
+    {
+      "id": "imf-data",
+      "name": "IMF Data",
+      "custodian": "International Monetary Fund",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://data.imf.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The IMF's data portal: the World Economic Outlook and Fiscal Monitor databases, currency composition of reserves (COFER, 147 reporters), consumer prices, labour statistics and tax capacity estimates.",
+      "group": "intl",
+      "holds": [
+        "indicators",
+        "projections"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "By dataset: consumer prices last updated 24 November 2026, COFER quarterly",
+      "cadence": "monthly-or-faster",
+      "covers": "IMF member countries",
+      "formats": "Web; Excel add-in; API",
+      "licence": "All rights reserved; see the IMF's copyright and usage page",
+      "terms": "free",
+      "status": null,
+      "note": "COFER dropped its unallocated portion in 2025 and its advanced and emerging market split in December 2025. A preview AI tool, StatGPT, is linked."
+    },
+    {
+      "id": "oecd-data-explorer",
+      "name": "OECD Data Explorer",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://data-explorer.oecd.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "All of the OECD's statistical databases in one explorer, with an SDMX API behind it: economy, society, environment, government and the policy indicators the OECD collects from members.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "Varies by dataset",
+      "cadence": "irregular",
+      "covers": "OECD members and partner economies",
+      "formats": "CSV, JSON and XML through the API (general knowledge)",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The explorer is script-only and the API explainer's body did not load. The OECD has used CC BY 4.0 for its data since 2024 (general knowledge; check before reuse)."
+    },
+    {
+      "id": "undp-hdr-data",
+      "name": "Human Development Data Center",
+      "custodian": "United Nations Development Programme",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://hdr.undp.org/data-center",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The Human Development Index and its companion indices on inequality, gender, multidimensional poverty and planetary pressures, for 193 countries and territories.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "With each Human Development Report; the latest is the 2025 report and the 2026 Global MPI",
+      "cadence": "annual",
+      "covers": "193 countries and territories",
+      "formats": "Web; downloads with technical notes",
+      "licence": "UNDP terms of use (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "worldwide-governance-indicators",
+      "name": "Worldwide Governance Indicators",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Six composite indicators of governance (voice and accountability, political stability, government effectiveness, regulatory quality, rule of law, control of corruption) for more than 200 economies from 1996 to 2025.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "Annual; the 2026 edition is published",
+      "cadence": "annual",
+      "covers": "More than 200 economies, 1996 to 2025",
+      "formats": "Excel, Stata",
+      "licence": "No licence stated; a usage advisory limits the data to research and policy analysis",
+      "terms": "free",
+      "status": null,
+      "note": "Built from perception data in 35 sources. History is recalculated back to 1996 with each release."
+    },
+    {
+      "id": "un-wpp",
+      "name": "World Population Prospects",
+      "custodian": "UN Department of Economic and Social Affairs, Population Division",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://population.un.org/wpp/",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The UN's official population estimates and projections by country, age and sex, with several projection variants and a data portal API.",
+      "group": "intl",
+      "holds": [
+        "projections"
+      ],
+      "companions": [
+        "government",
+        "housing",
+        "healthcare"
+      ],
+      "updates": "Revised every two years or so",
+      "cadence": "irregular",
+      "covers": "Every country and area, to 2100",
+      "formats": "CSV, Excel; API",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The page answered with its title only and the downloads page refused the reader, so this record is from general knowledge."
+    },
+    {
+      "id": "ngfs-scenarios",
+      "name": "NGFS Scenarios",
+      "custodian": "Network for Greening the Financial System",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.ngfs.net/ngfs-scenarios-portal/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Climate scenarios built for central banks and supervisors: long-term pathways (orderly, disorderly, hot house world, too little too late), version 5 of November 2024, and short-term scenarios first published in May 2025.",
+      "group": "intl",
+      "holds": [
+        "scenarios"
+      ],
+      "companions": [
+        "financial",
+        "banking"
+      ],
+      "updates": "Annual-to-irregular vintages",
+      "cadence": "irregular",
+      "covers": "World, regions and countries",
+      "formats": "Web explorers hosted by IIASA and Climate Analytics",
+      "licence": "Described as a public good; no licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "The page still says a major update of the Climate Impact Explorer is in preparation for 2025."
+    },
+    {
+      "id": "ecmwf-open-data",
+      "name": "ECMWF open data",
+      "custodian": "European Centre for Medium-Range Weather Forecasts",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.ecmwf.int/en/forecasts/datasets/open-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "GRIB2"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A free real-time subset of ECMWF's physics-based (IFS) and machine-learned (AIFS) weather forecasts: 15 days ahead, four runs a day, at 0.25 degrees and, from 20 October 2026, 0.1 degrees for IFS.",
+      "group": "intl",
+      "holds": [
+        "projections"
+      ],
+      "companions": [
+        "agriculture",
+        "engineering"
+      ],
+      "updates": "Four runs a day",
+      "cadence": "monthly-or-faster",
+      "covers": "Global",
+      "formats": "GRIB2",
+      "licence": "CC BY 4.0 and the ECMWF terms of use",
+      "terms": "open",
+      "status": null,
+      "note": "Mirrored on AWS, Azure and Google Cloud. Only the latest 12 runs are kept; the full archive needs a service agreement."
+    },
+    {
+      "id": "oecd-deliberative-db",
+      "name": "OECD Database of Representative Deliberative Processes and Institutions",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.oecd.org/en/data/datasets/oecd-database-of-representative-deliberative-processes-and-institutions.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Citizens' assemblies, juries and panels in OECD countries and beyond: who was selected, how, what they were asked and what came of it.",
+      "group": "intl",
+      "holds": [
+        "deliberation"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "OECD and partner countries",
+      "formats": "Download",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The page refused the reader, so this record is from general knowledge."
+    },
+    {
+      "id": "iati",
+      "name": "IATI data",
+      "custodian": "International Aid Transparency Initiative",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://datastore.iatistandard.org/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "IATI Standard"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "What aid and development organisations publish about their activities under the IATI Standard: budgets, transactions and the results each activity reports.",
+      "group": "intl",
+      "holds": [
+        "commitments",
+        "evaluations"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Continuous, as publishers update",
+      "cadence": "monthly-or-faster",
+      "covers": "Development and humanitarian activities worldwide",
+      "formats": "XML; JSON and CSV through the Datastore (general knowledge)",
+      "licence": "Set by each publisher",
+      "terms": "free",
+      "status": null,
+      "note": "The Datastore search page is script-only. The API gateway needs a subscription key; full access is approved by the IATI Secretariat."
+    },
+    {
+      "id": "ieg-project-ratings",
+      "name": "World Bank project ratings",
+      "custodian": "Independent Evaluation Group, World Bank Group",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://ieg.worldbankgroup.org/data",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Independent ratings of how World Bank projects turned out, from IEG's validations of each project's completion report, with a visualisation and a dataset to download.",
+      "group": "intl",
+      "holds": [
+        "evaluations"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "covers": "World Bank lending projects",
+      "formats": "Download; data visualisation",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "IEG also assesses IFC and MIGA operations."
+    },
+    {
+      "id": "stip-compass",
+      "name": "STIP Compass",
+      "custodian": "European Commission and OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://stip.oecd.org/stip/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "National science, technology and innovation policy initiatives, reported by governments to the EC-OECD survey, with their instruments, budgets and status.",
+      "group": "intl",
+      "holds": [
+        "commitments",
+        "decisions"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "By survey round",
+      "cadence": "irregular",
+      "covers": "OECD members, the EU and partner countries",
+      "formats": "Web; download",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "Script-only. Part of the description is from general knowledge, because the page read said little."
+    }
+  ]
+}

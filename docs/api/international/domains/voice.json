@@ -1,0 +1,530 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "voice",
+    "title": "Consultation & opinion",
+    "question": "What people say and want",
+    "summary": "What the people affected think. Governments publish consultations and petitions, a few of them as data. Citizens' assemblies and other deliberative processes are catalogued. Long-running surveys, from the World Values Survey to the Afrobarometer, record values and opinion. Most survey microdata is free after registration; very little carries an open licence."
+  },
+  "count": 16,
+  "sources": [
+    {
+      "id": "regulations-gov-api",
+      "name": "Regulations.gov API",
+      "custodian": "US General Services Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://open.gsa.gov/api/regulationsgov/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "OpenAPI"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Dockets, documents and public comments on US federal rulemaking, with an endpoint for submitting comments. Version 4.",
+      "group": "gov",
+      "holds": [
+        "consultations"
+      ],
+      "companions": [
+        "legal",
+        "government"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "US federal agencies' rulemaking",
+      "formats": "JSON",
+      "licence": "Agency documents are US government works; public comments are as submitted; the comment API has terms of participation",
+      "terms": "free",
+      "status": null,
+      "note": "A free api.data.gov key is needed. Comments sent through the API stay hidden until the agency approves them, and some comment fields are never public."
+    },
+    {
+      "id": "eu-have-your-say",
+      "name": "Have your say",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say_en",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The Commission's portal for feedback on its initiatives at each stage, from call for evidence to adopted act, with the public consultations and the feedback received published beside each.",
+      "group": "gov",
+      "holds": [
+        "consultations"
+      ],
+      "companions": [
+        "legal",
+        "government"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "European Commission initiatives",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page returned metadata only. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "uk-parliament-petitions",
+      "name": "UK Parliament petitions",
+      "custodian": "UK Parliament",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://petition.parliament.uk/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every e-petition to the UK Parliament with its signatures. The government responds at 10,000 signatures and the Petitions Committee considers a debate at 100,000.",
+      "group": "gov",
+      "holds": [
+        "petitions"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "United Kingdom",
+      "formats": "Web; JSON and CSV for each petition (general knowledge)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Only British citizens and UK residents can sign. Petitions stay open for six months. The help page read does not describe the data files."
+    },
+    {
+      "id": "govuk-consultations",
+      "name": "GOV.UK policy papers and consultations",
+      "custodian": "Government Digital Service",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.gov.uk/search/policy-papers-and-consultations",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "Atom"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "25,610 UK government policy papers, consultations and calls for evidence, open and closed, filterable by topic, department and date, with responses linked where published.",
+      "group": "gov",
+      "holds": [
+        "consultations"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "UK government departments and agencies",
+      "formats": "Web; Atom feed",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "No filter for consultation outcomes; some consultations link a response document."
+    },
+    {
+      "id": "participedia",
+      "name": "Participedia",
+      "custodian": "Participedia Project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://participedia.net/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A crowdsourced database of cases of public participation, the methods used (citizens' juries, participatory budgeting and others) and the organisations behind them.",
+      "group": "research",
+      "holds": [
+        "deliberation"
+      ],
+      "companions": [],
+      "updates": "Continuous, by contributors",
+      "cadence": "monthly-or-faster",
+      "covers": "Democratic innovations worldwide",
+      "formats": "Web; CSV",
+      "licence": "CC BY-NC-SA 3.0",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "oecd-deliberative-db",
+      "name": "OECD Database of Representative Deliberative Processes and Institutions",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.oecd.org/en/data/datasets/oecd-database-of-representative-deliberative-processes-and-institutions.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": null,
+      "description": "Citizens' assemblies, juries and panels in OECD countries and beyond: who was selected, how, what they were asked and what came of it.",
+      "group": "intl",
+      "holds": [
+        "deliberation"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "OECD and partner countries",
+      "formats": "Download",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The page refused the reader, so this record is from general knowledge."
+    },
+    {
+      "id": "decidim",
+      "name": "Decidim",
+      "custodian": "Associació de Software Lliure Decidim",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://decidim.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "GraphQL"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Free and open source software for participatory democracy, used by more than 500 organisations. Each installation publishes its proposals, votes, meetings and results.",
+      "group": "infra",
+      "holds": [
+        "consultations",
+        "code"
+      ],
+      "companions": [],
+      "updates": "Per installation",
+      "cadence": "irregular",
+      "covers": "Participation processes on Decidim installations",
+      "formats": "Open data exports and a GraphQL API on each installation (general knowledge)",
+      "licence": "Site content CC BY-SA; the software licence was not named on the page",
+      "terms": "free",
+      "status": null,
+      "note": "Barcelona public bodies are named as supporters. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "polis-open-data",
+      "name": "Polis open data",
+      "custodian": "The Computational Democracy Project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://github.com/compdemocracy/openData",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Exports of public Polis conversations, in which participants vote on each other's statements, including vTaiwan's ride-sharing debate, a Brexit consensus conversation and Canadian electoral reform.",
+      "group": "civil",
+      "holds": [
+        "deliberation",
+        "surveys"
+      ],
+      "companions": [],
+      "updates": "Occasional",
+      "cadence": "irregular",
+      "covers": "About twenty conversations",
+      "formats": "CSV",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The README names eight conversations; the repository holds twenty folders."
+    },
+    {
+      "id": "world-values-survey",
+      "name": "World Values Survey",
+      "custodian": "World Values Survey Association",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.worldvaluessurvey.org/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Repeated national surveys of values and beliefs since 1981, now in its eighth wave, with online analysis and downloadable data for each wave.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "By wave, about every five years",
+      "cadence": "irregular",
+      "covers": "About a hundred countries over all waves",
+      "formats": "SPSS, Stata, R, SAS (general knowledge)",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little. Downloads need a free registration and are for non-commercial use (general knowledge)."
+    },
+    {
+      "id": "ess-data-portal",
+      "name": "European Social Survey Data Portal",
+      "custodian": "European Social Survey ERIC",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.europeansocialsurvey.org/data-portal",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Attitudes, beliefs and behaviour across Europe every two years since 2002: rounds 1 to 11 and the CRONOS online panel, to search, visualise, build a custom file or download.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "Every two years; ESS11 edition 4.2 on 2 July 2026",
+      "cadence": "irregular",
+      "covers": "Participating European countries",
+      "formats": "Download; custom data files",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Notices in 2026 flag interviewer-entry errors in one ESS11 variable and incorrect weights for Iceland."
+    },
+    {
+      "id": "eurobarometer",
+      "name": "Eurobarometer",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://europa.eu/eurobarometer/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The European Commission's public opinion surveys: Standard surveys twice a year, Special and Flash surveys on single subjects, with the data archived for reuse.",
+      "group": "gov",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Several surveys a year",
+      "cadence": "quarterly",
+      "covers": "EU member states and candidate countries",
+      "formats": "Web; datasets through GESIS and data.europa.eu (general knowledge)",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page returned metadata only. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "afrobarometer",
+      "name": "Afrobarometer data",
+      "custodian": "Afrobarometer",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.afrobarometer.org/data/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Public attitude surveys across Africa on democracy, governance and society: country datasets by round, a merged multi-country file with codebook, geocoded data and online analysis.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "By round",
+      "cadence": "irregular",
+      "covers": "African countries",
+      "formats": "Data sets with codebooks; online analysis",
+      "licence": "Data usage and access policy (linked, not quoted); described as free to use",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "latinobarometro",
+      "name": "Latinobarómetro",
+      "custodian": "Corporación Latinobarómetro",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.latinobarometro.org/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Annual public opinion study of Latin America since 1995, about 20,000 interviews a year in 18 countries, with questionnaires, data files and an online analysis platform covering every wave.",
+      "group": "civil",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Annual; latest the 2025/2026 wave",
+      "cadence": "annual",
+      "covers": "18 Latin American countries, 1995 onward",
+      "formats": "Data files; PDF documentation",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "general-social-survey",
+      "name": "General Social Survey",
+      "custodian": "NORC at the University of Chicago",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://gss.norc.org/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Attitudes, behaviours and attributes of the American public, measured since 1972. The latest release is the 2024 cross-section.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "Every two years or so; latest 2024",
+      "cadence": "irregular",
+      "covers": "United States, 1972 onward",
+      "formats": "SAS, Stata, SPSS; Data Explorer extracts",
+      "licence": "Terms and conditions (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "pew-datasets",
+      "name": "Pew Research Center datasets",
+      "custodian": "Pew Research Center",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.pewresearch.org/datasets/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Case-level microdata behind much of Pew's survey research, released to the public for secondary analysis after a period of time.",
+      "group": "civil",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [],
+      "updates": "As datasets are released",
+      "cadence": "irregular",
+      "covers": "United States and international surveys",
+      "formats": "Not stated",
+      "licence": "Terms and conditions (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "Downloading needs a free account (general knowledge)."
+    },
+    {
+      "id": "australian-data-archive",
+      "name": "Australian Data Archive",
+      "custodian": "Australian Data Archive, Australian National University",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://ada.edu.au/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Over 1,700 social science datasets from 1838 to the present, including election and politics studies, social attitudes surveys and public opinion polls, catalogued in a Dataverse.",
+      "group": "research",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "As deposits arrive",
+      "cadence": "irregular",
+      "covers": "Australia",
+      "formats": "Dataverse",
+      "licence": "Access conditions set per dataset (general knowledge)",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not state registration or access conditions."
+    }
+  ]
+}

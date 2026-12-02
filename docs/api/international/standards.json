@@ -1,0 +1,179 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "description": "Interface and data standards named in the standards field of one or more sources, with the ids of those sources.",
+  "count": 22,
+  "standards": [
+    {
+      "standard": "Atom",
+      "sources": [
+        "govuk-consultations"
+      ]
+    },
+    {
+      "standard": "DCAT",
+      "sources": [
+        "eurostat-api"
+      ]
+    },
+    {
+      "standard": "DOI",
+      "sources": [
+        "crossref-rest-api",
+        "penn-world-table"
+      ]
+    },
+    {
+      "standard": "FIX",
+      "sources": [
+        "kalshi-api"
+      ]
+    },
+    {
+      "standard": "Git",
+      "sources": [
+        "retraction-watch",
+        "forecastbench",
+        "cbo-data",
+        "polis-open-data",
+        "oxcgrt",
+        "indigo",
+        "adr"
+      ]
+    },
+    {
+      "standard": "GraphQL",
+      "sources": [
+        "metaforecast",
+        "decidim"
+      ]
+    },
+    {
+      "standard": "GRIB2",
+      "sources": [
+        "ecmwf-open-data"
+      ]
+    },
+    {
+      "standard": "IATI Standard",
+      "sources": [
+        "iati"
+      ]
+    },
+    {
+      "standard": "INDIGO Data Standard",
+      "sources": [
+        "indigo"
+      ]
+    },
+    {
+      "standard": "JSON:API",
+      "sources": [
+        "osf-registries"
+      ]
+    },
+    {
+      "standard": "Markdown",
+      "sources": [
+        "adr"
+      ]
+    },
+    {
+      "standard": "MCP",
+      "sources": [
+        "data-commons"
+      ]
+    },
+    {
+      "standard": "OpenAPI",
+      "sources": [
+        "regulations-gov-api"
+      ]
+    },
+    {
+      "standard": "OWL",
+      "sources": [
+        "w3c-prov-o"
+      ]
+    },
+    {
+      "standard": "RDF",
+      "sources": [
+        "wikidata",
+        "w3c-prov-o"
+      ]
+    },
+    {
+      "standard": "REST",
+      "sources": [
+        "openalex",
+        "crossref-rest-api",
+        "retraction-watch",
+        "semantic-scholar-api",
+        "core-api",
+        "wikidata",
+        "orkg",
+        "un-sdg-database",
+        "wb-indicators-api",
+        "oecd-data-explorer",
+        "eurostat-api",
+        "our-world-in-data",
+        "data-commons",
+        "abs-data-api",
+        "ons-api",
+        "census-data-api",
+        "metaculus",
+        "manifold-api",
+        "polymarket-api",
+        "kalshi-api",
+        "un-wpp",
+        "regulations-gov-api",
+        "osf-registries",
+        "iati"
+      ]
+    },
+    {
+      "standard": "schema.org",
+      "sources": [
+        "data-commons"
+      ]
+    },
+    {
+      "standard": "SDMX",
+      "sources": [
+        "un-sdg-database",
+        "oecd-data-explorer",
+        "eurostat-api",
+        "abs-data-api"
+      ]
+    },
+    {
+      "standard": "SPARQL",
+      "sources": [
+        "wikidata",
+        "orkg"
+      ]
+    },
+    {
+      "standard": "WebSocket",
+      "sources": [
+        "manifold-api",
+        "kalshi-api"
+      ]
+    },
+    {
+      "standard": "XMI",
+      "sources": [
+        "omg-dmn"
+      ]
+    },
+    {
+      "standard": "XSD",
+      "sources": [
+        "omg-dmn"
+      ]
+    }
+  ]
+}

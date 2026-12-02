@@ -1,0 +1,438 @@
+{
+  "name": "intelligent.nexus",
+  "tagline": "A Nexus for Intelligent Decisions",
+  "version": "1.0.0",
+  "read": "2026-12-01",
+  "description": "The nexus family of subject registers. Counts, taglines and checked dates are copied from each register's api/index.json on the read date; follow the api address for the current figures.",
+  "count": 10,
+  "editions": 13,
+  "records": 1387,
+  "registers": [
+    {
+      "id": "government",
+      "name": "government.nexus",
+      "url": "https://government.nexus/",
+      "tagline": "A Nexus for Intelligent Governance",
+      "api": "https://government.nexus/api/index.json",
+      "agent_card": "https://government.nexus/.well-known/agent.json",
+      "llms_txt": "https://government.nexus/llms.txt",
+      "checked": "2026-11-28",
+      "editions": [
+        {
+          "id": "australia",
+          "name": "Australia",
+          "count": 78,
+          "page": "https://government.nexus/australia/"
+        }
+      ],
+      "domains": [
+        "Front Doors",
+        "People & Economy",
+        "Money & Accountability",
+        "Law & Democracy",
+        "Land, Sea & Climate",
+        "Services & Society"
+      ],
+      "related_here": [
+        "campbell-library",
+        "nsw-evidence-portal",
+        "wb-open-knowledge",
+        "overton",
+        "un-sdg-database",
+        "wb-indicators-api",
+        "oecd-data-explorer",
+        "eurostat-api",
+        "our-world-in-data",
+        "undp-hdr-data",
+        "v-dem",
+        "worldwide-governance-indicators",
+        "abs-data-api",
+        "ons-api",
+        "census-data-api",
+        "odin",
+        "un-wpp",
+        "cbo-data",
+        "obr-forecasts",
+        "green-book",
+        "omb-circulars",
+        "oia-vsl",
+        "nz-cbax",
+        "eu-better-regulation",
+        "copenhagen-consensus",
+        "regulations-gov-api",
+        "eu-have-your-say",
+        "uk-parliament-petitions",
+        "govuk-consultations",
+        "oecd-deliberative-db",
+        "eurobarometer",
+        "afrobarometer",
+        "latinobarometro",
+        "australian-data-archive",
+        "uk-evaluation-registry",
+        "evaluation-gov",
+        "iati",
+        "ieg-project-ratings",
+        "ministerial-directions",
+        "oxcgrt",
+        "climate-policy-database",
+        "stip-compass",
+        "indigo"
+      ]
+    },
+    {
+      "id": "housing",
+      "name": "housing.nexus",
+      "url": "https://housing.nexus/",
+      "tagline": "A Nexus for Intelligent Housing",
+      "api": "https://housing.nexus/api/index.json",
+      "agent_card": "https://housing.nexus/.well-known/agent.json",
+      "llms_txt": "https://housing.nexus/llms.txt",
+      "checked": "2026-11-28",
+      "editions": [
+        {
+          "id": "australia",
+          "name": "Australia",
+          "count": 68,
+          "page": "https://housing.nexus/australia/"
+        }
+      ],
+      "domains": [
+        "Supply & pipeline",
+        "Prices & rents",
+        "Finance & ownership",
+        "Social housing & homelessness",
+        "Households & stock",
+        "Place & platforms"
+      ],
+      "related_here": [
+        "nsw-evidence-portal",
+        "abs-data-api",
+        "census-data-api",
+        "un-wpp",
+        "uk-social-value-bank"
+      ]
+    },
+    {
+      "id": "standards",
+      "name": "standards.nexus",
+      "url": "https://standards.nexus/",
+      "tagline": "A Nexus for Intelligent Standards",
+      "api": "https://standards.nexus/api/index.json",
+      "agent_card": "https://standards.nexus/.well-known/agent.json",
+      "llms_txt": "https://standards.nexus/llms.txt",
+      "checked": "2026-11-29",
+      "editions": [
+        {
+          "id": "international",
+          "name": "International",
+          "count": 91,
+          "page": "https://standards.nexus/international/"
+        }
+      ],
+      "domains": [
+        "Catalogues & metadata",
+        "Committees & pipeline",
+        "Free text & access",
+        "Codes & registries",
+        "Schemas & models",
+        "Conformance & law"
+      ],
+      "related_here": [
+        "omg-dmn",
+        "w3c-prov-o"
+      ]
+    },
+    {
+      "id": "legal",
+      "name": "legal.nexus",
+      "url": "https://legal.nexus/",
+      "tagline": "A Nexus for Intelligent Law",
+      "api": "https://legal.nexus/api/index.json",
+      "agent_card": "https://legal.nexus/.well-known/agent.json",
+      "llms_txt": "https://legal.nexus/llms.txt",
+      "checked": "2026-11-30",
+      "editions": [
+        {
+          "id": "international",
+          "name": "International",
+          "count": 126,
+          "page": "https://legal.nexus/international/"
+        },
+        {
+          "id": "australia",
+          "name": "Australia",
+          "count": 61,
+          "page": "https://legal.nexus/australia/"
+        }
+      ],
+      "domains": [
+        "Legislation",
+        "Bills & lawmaking",
+        "Case law",
+        "Treaties & international law",
+        "Identifiers, schemas & corpora",
+        "Courts & justice data"
+      ],
+      "related_here": [
+        "campbell-library",
+        "crime-reduction-toolkit",
+        "yef-toolkit",
+        "v-dem",
+        "worldwide-governance-indicators",
+        "omb-circulars",
+        "eu-better-regulation",
+        "wsipp-benefit-cost",
+        "regulations-gov-api",
+        "eu-have-your-say",
+        "uk-parliament-petitions"
+      ]
+    },
+    {
+      "id": "banking",
+      "name": "banking.nexus",
+      "url": "https://banking.nexus/",
+      "tagline": "A Nexus for Intelligent Banking",
+      "api": "https://banking.nexus/api/index.json",
+      "agent_card": "https://banking.nexus/.well-known/agent.json",
+      "llms_txt": "https://banking.nexus/llms.txt",
+      "checked": "2026-11-29",
+      "editions": [
+        {
+          "id": "australia",
+          "name": "Australia",
+          "count": 64,
+          "page": "https://banking.nexus/australia/"
+        }
+      ],
+      "domains": [
+        "Open banking",
+        "Payments & transactions",
+        "Rates & products",
+        "Banks & balance sheets",
+        "Conduct & crime",
+        "Identifiers & platforms"
+      ],
+      "related_here": [
+        "ngfs-scenarios"
+      ]
+    },
+    {
+      "id": "financial",
+      "name": "financial.nexus",
+      "url": "https://financial.nexus/",
+      "tagline": "A Nexus for Intelligent Financial Decisions",
+      "api": "https://financial.nexus/api/index.json",
+      "agent_card": "https://financial.nexus/.well-known/agent.json",
+      "llms_txt": "https://financial.nexus/llms.txt",
+      "checked": "2026-11-30",
+      "editions": [
+        {
+          "id": "international",
+          "name": "International",
+          "count": 150,
+          "page": "https://financial.nexus/international/"
+        }
+      ],
+      "domains": [
+        "Economy & public finance",
+        "Money, rates & credit",
+        "Markets & instruments",
+        "Companies & filings",
+        "Identifiers, codes & schemas",
+        "Supervision & conduct"
+      ],
+      "related_here": [
+        "wb-open-knowledge",
+        "wb-indicators-api",
+        "imf-data",
+        "oecd-data-explorer",
+        "eurostat-api",
+        "penn-world-table",
+        "polymarket-api",
+        "kalshi-api",
+        "philly-fed-spf",
+        "ecb-spf",
+        "ar6-scenarios",
+        "ngfs-scenarios",
+        "cbo-data",
+        "obr-forecasts",
+        "green-book",
+        "rff-scc-explorer",
+        "iati",
+        "ieg-project-ratings",
+        "ministerial-directions",
+        "indigo"
+      ]
+    },
+    {
+      "id": "healthcare",
+      "name": "healthcare.nexus",
+      "url": "https://healthcare.nexus/",
+      "tagline": "A Nexus for Intelligent Healthcare",
+      "api": "https://healthcare.nexus/api/index.json",
+      "agent_card": "https://healthcare.nexus/.well-known/agent.json",
+      "llms_txt": "https://healthcare.nexus/llms.txt",
+      "checked": "2026-11-30",
+      "editions": [
+        {
+          "id": "international",
+          "name": "International",
+          "count": 158,
+          "page": "https://healthcare.nexus/international/"
+        }
+      ],
+      "domains": [
+        "Population health",
+        "Services & workforce",
+        "Medicines & devices",
+        "Trials & evidence",
+        "Codes, schemas & records",
+        "Safety, quality & cost"
+      ],
+      "related_here": [
+        "cochrane-library",
+        "epistemonikos",
+        "our-world-in-data",
+        "un-wpp",
+        "green-book-wellbeing",
+        "oia-vsl",
+        "wsipp-benefit-cost",
+        "tufts-cea-registry",
+        "givewell-cea",
+        "copenhagen-consensus",
+        "oxcgrt"
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "engineering.nexus",
+      "url": "https://engineering.nexus/",
+      "tagline": "A Nexus for Intelligent Engineering",
+      "api": "https://engineering.nexus/api/index.json",
+      "agent_card": "https://engineering.nexus/.well-known/agent.json",
+      "llms_txt": "https://engineering.nexus/llms.txt",
+      "checked": "2026-12-01",
+      "editions": [
+        {
+          "id": "international",
+          "name": "International",
+          "count": 99,
+          "page": "https://engineering.nexus/international/"
+        },
+        {
+          "id": "australia",
+          "name": "Australia",
+          "count": 49,
+          "page": "https://engineering.nexus/australia/"
+        }
+      ],
+      "domains": [
+        "Materials & properties",
+        "Parts & designs",
+        "Sites & loads",
+        "Models & tools",
+        "Assets & networks",
+        "Failures & safety"
+      ],
+      "related_here": [
+        "ssp-scenarios",
+        "ar6-scenarios",
+        "ecmwf-open-data",
+        "tag-data-book",
+        "dot-vsl",
+        "atap-guidelines",
+        "rff-scc-explorer",
+        "climate-policy-database",
+        "adr"
+      ]
+    },
+    {
+      "id": "agriculture",
+      "name": "agriculture.nexus",
+      "url": "https://agriculture.nexus/",
+      "tagline": "A Nexus for Intelligent Agricultural Decisions",
+      "api": "https://agriculture.nexus/api/index.json",
+      "agent_card": "https://agriculture.nexus/.well-known/agent.json",
+      "llms_txt": "https://agriculture.nexus/llms.txt",
+      "checked": "2026-12-01",
+      "editions": [
+        {
+          "id": "international",
+          "name": "International",
+          "count": 225,
+          "page": "https://agriculture.nexus/international/"
+        },
+        {
+          "id": "australia",
+          "name": "Australia",
+          "count": 107,
+          "page": "https://agriculture.nexus/australia/"
+        }
+      ],
+      "domains": [
+        "Crops, livestock & land use",
+        "Weather, water & soil",
+        "Prices, trade & food security",
+        "Seeds, inputs & biosecurity",
+        "Codes, vocabularies & schemas",
+        "Support, rules & research"
+      ],
+      "related_here": [
+        "our-world-in-data",
+        "ssp-scenarios",
+        "ar6-scenarios",
+        "ecmwf-open-data",
+        "rff-scc-explorer",
+        "climate-policy-database"
+      ]
+    },
+    {
+      "id": "octonomous",
+      "name": "octonomous.nexus",
+      "url": "https://octonomous.nexus/",
+      "tagline": "A Nexus for Intelligent Autonomous AI Decisions",
+      "api": "https://octonomous.nexus/api/index.json",
+      "agent_card": "https://octonomous.nexus/.well-known/agent.json",
+      "llms_txt": "https://octonomous.nexus/llms.txt",
+      "checked": "2026-11-30",
+      "editions": [
+        {
+          "id": "international",
+          "name": "International",
+          "count": 111,
+          "page": "https://octonomous.nexus/international/"
+        }
+      ],
+      "domains": [
+        "Identity & delegation",
+        "Rules & policy",
+        "Context & tools",
+        "Models & evaluation",
+        "Incidents & risks",
+        "Records & oversight"
+      ],
+      "related_here": [
+        "data-commons",
+        "metaculus",
+        "forecastbench",
+        "omg-dmn",
+        "adr",
+        "w3c-prov-o"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "name": "dSociety.io",
+      "url": "https://dsociety.io/"
+    },
+    {
+      "name": "selfdriven.nexus",
+      "url": "https://selfdriven.nexus/"
+    },
+    {
+      "name": "cardano.nexus",
+      "url": "https://cardano.nexus/"
+    }
+  ]
+}

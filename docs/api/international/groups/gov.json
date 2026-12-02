@@ -1,0 +1,968 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "gov",
+    "name": "Governments, parliaments and the EU",
+    "includes": "Statistical offices, treasuries, evaluation units, parliaments, central banks and the European Commission."
+  },
+  "count": 29,
+  "sources": [
+    {
+      "id": "wwc-study-reviews",
+      "name": "What Works Clearinghouse: data from study reviews",
+      "custodian": "Institute of Education Sciences, US Department of Education",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://ies.ed.gov/ncee/wwc/StudyFindings",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every study the What Works Clearinghouse has reviewed, with its rating, findings, effect sizes, sample sizes, evidence tier and outcome domain, as one merged file or three linked spreadsheets.",
+      "group": "gov",
+      "holds": [
+        "studies",
+        "toolkit"
+      ],
+      "companions": [],
+      "updates": "Described as dynamically updated",
+      "cadence": "unstated",
+      "covers": "Education interventions in the United States",
+      "formats": "Flat file; spreadsheets",
+      "licence": "No licence on the page; a US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page gives no release dates. The non-merged studies file also lists studies that did not meet WWC standards."
+    },
+    {
+      "id": "nsw-evidence-portal",
+      "name": "NSW Evidence Portal",
+      "custodian": "NSW Department of Communities and Justice",
+      "jurisdiction": "au-nsw",
+      "located_in": "au",
+      "domain": "evidence",
+      "url": "https://evidenceportal.dcj.nsw.gov.au/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Evidence reviews of programmes for children, families and communities, with the core components that make them work, written to be used in service design.",
+      "group": "gov",
+      "holds": [
+        "reviews",
+        "toolkit"
+      ],
+      "companions": [
+        "government",
+        "housing"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Social services in New South Wales",
+      "formats": "Web",
+      "licence": "DCJ copyright and disclaimer page; no licence named on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "crime-reduction-toolkit",
+      "name": "Crime Reduction Toolkit",
+      "custodian": "College of Policing",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.college.police.uk/research/crime-reduction-toolkit",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "81 crime reduction interventions, each with its effect on crime and the quality of the evidence, rated with the EMMIE framework (effect, mechanism, moderators, implementation, economic cost).",
+      "group": "gov",
+      "holds": [
+        "toolkit",
+        "reviews"
+      ],
+      "companions": [
+        "legal"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "England and Wales, drawing on international reviews",
+      "formats": "Web",
+      "licence": "No licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Script-only table. Count of interventions is a tally of the list on the page."
+    },
+    {
+      "id": "eurostat-api",
+      "name": "Eurostat APIs",
+      "custodian": "Eurostat, European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SDMX",
+        "DCAT",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "European statistics through SDMX 2.1 and 3.0 APIs, a Statistics API, a catalogue API with DCAT metadata, an asynchronous API for large queries and bulk download.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "Daily releases across datasets",
+      "cadence": "monthly-or-faster",
+      "covers": "EU member states, EFTA and candidate countries",
+      "formats": "TSV, SDMX-ML, JSON-stat",
+      "licence": "Eurostat copyright notice and free re-use of data (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "The previous JSON web service has been retired; a guide covers moving from bulk listing URLs to the API."
+    },
+    {
+      "id": "abs-data-api",
+      "name": "ABS Data API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Detailed Australian economic, social and Census statistics with their metadata, by machine-to-machine query.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "housing"
+      ],
+      "updates": "With each ABS release",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "SDMX-ML, JSON, CSV",
+      "licence": "Creative Commons and copyright pages linked; no licence quoted on the page",
+      "terms": "free",
+      "status": null,
+      "note": "A beta whose availability is not guaranteed. The base address changed on 29 November 2024."
+    },
+    {
+      "id": "ons-api",
+      "name": "ONS API",
+      "custodian": "Office for National Statistics",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://developer.ons.gov.uk/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Datasets from the UK's national statistics office, filterable to the observations needed.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "With each ONS release",
+      "cadence": "monthly-or-faster",
+      "covers": "United Kingdom",
+      "formats": "JSON; CSV and XLSX for filtered outputs",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Beta and still in development; breaking changes may occur."
+    },
+    {
+      "id": "census-data-api",
+      "name": "Census Data API",
+      "custodian": "US Census Bureau",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.census.gov/data/developers.html",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Census Bureau datasets by API: the American Community Survey, the decennial census, the Economic Census, government finances, the Planning Database and microdata.",
+      "group": "gov",
+      "holds": [
+        "indicators",
+        "microdata"
+      ],
+      "companions": [
+        "government",
+        "housing"
+      ],
+      "updates": "As datasets are released",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "JSON",
+      "licence": "Terms of service linked; a US government work",
+      "terms": "open",
+      "status": null,
+      "note": "A free key is requested through an online form. The page was last revised 29 September 2026."
+    },
+    {
+      "id": "philly-fed-spf",
+      "name": "Survey of Professional Forecasters",
+      "custodian": "Federal Reserve Bank of Philadelphia",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/survey-of-professional-forecasters",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The oldest quarterly survey of macroeconomic forecasts in the United States, run since 1968: mean, median, dispersion and anonymised individual forecasts, probabilities and inflation expectations.",
+      "group": "gov",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Quarterly; latest Q4 2026 (November 2026)",
+      "cadence": "quarterly",
+      "covers": "United States economy, 1968 onward",
+      "formats": "Excel; PDF documentation",
+      "licence": "All rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Respondents are identified only by number, so one forecaster's record can be followed over time."
+    },
+    {
+      "id": "ecb-spf",
+      "name": "ECB Survey of Professional Forecasters",
+      "custodian": "European Central Bank",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.ecb.europa.eu/stats/ecb_surveys/survey_of_professional_forecasters/html/index.en.html",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Expected euro area inflation, growth and unemployment from the current year to the longer term, as point forecasts and probability distributions, since 1999. Aggregates and microdata are both published.",
+      "group": "gov",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Quarterly; Q4 2026 published 30 October 2026, next due 5 February 2027",
+      "cadence": "quarterly",
+      "covers": "Euro area, 1999 onward",
+      "formats": "Web dashboards; downloads",
+      "licence": "ECB disclaimer and copyright page (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cbo-data",
+      "name": "CBO budget and economic data",
+      "custodian": "Congressional Budget Office",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.cbo.gov/data/budget-economic-data",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "Git"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Ten-year and long-term budget, economic and demographic projections with their historical data, by vintage, and a GitHub repository of the same data as CSV with a catalogue and schemas.",
+      "group": "gov",
+      "holds": [
+        "projections"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "With each major report; latest projections February 2026",
+      "cadence": "irregular",
+      "covers": "US federal budget and economy",
+      "formats": "XLSX, ZIP; CSV and JSON catalogue on GitHub",
+      "licence": "A US government work",
+      "terms": "open",
+      "status": null,
+      "note": "Past projections are combined for checking against outcomes in a second repository, US-CBO/eval-projections."
+    },
+    {
+      "id": "obr-forecasts",
+      "name": "OBR forecasts",
+      "custodian": "Office for Budget Responsibility",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://obr.uk/",
+      "access": [
+        "Documents",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The UK's official economic and fiscal forecasts, published twice a year, with a forecast evaluation report, fiscal risks and welfare trends reports.",
+      "group": "gov",
+      "holds": [
+        "projections",
+        "scores"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Twice a year; latest 28 October 2026, next spring 2027",
+      "cadence": "twice-yearly",
+      "covers": "United Kingdom",
+      "formats": "PDF; downloads",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The forecast evaluation report checks past forecasts against outturns."
+    },
+    {
+      "id": "green-book",
+      "name": "The Green Book",
+      "custodian": "HM Treasury",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The UK government's guidance on appraising options before spending or regulating, rewritten as a much shorter 2026 edition after the Green Book Review 2025, with a collection of supplementary guidance.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "Revised February 2026; discounting changed 28 October 2026",
+      "cadence": "irregular",
+      "covers": "UK central government",
+      "formats": "HTML; PDF (86 pages)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Business case guidance has moved to a separate GOV.UK site."
+    },
+    {
+      "id": "green-book-wellbeing",
+      "name": "Wellbeing guidance for appraisal",
+      "custodian": "HM Treasury",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.gov.uk/government/publications/green-book-supplementary-guidance-wellbeing",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Supplementary Green Book guidance on where wellbeing belongs in appraisal and how to put a money value on changes in life satisfaction, with a background paper on monetising effect sizes.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "healthcare"
+      ],
+      "updates": "Published July 2021; last updated November 2022",
+      "cadence": "irregular",
+      "covers": "UK central government appraisal",
+      "formats": "HTML; PDF",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "tag-data-book",
+      "name": "TAG data book",
+      "custodian": "Department for Transport",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.gov.uk/government/publications/tag-data-book",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every appraisal and modelling value used in the UK's transport analysis guidance, in one workbook: values of time, of accidents and casualties, of carbon and air quality, and the forecasts behind them.",
+      "group": "gov",
+      "holds": [
+        "values"
+      ],
+      "companions": [
+        "engineering"
+      ],
+      "updates": "Version 2.03; page updated 5 November 2026",
+      "cadence": "twice-yearly",
+      "covers": "Transport appraisal in the United Kingdom",
+      "formats": "XLSM (5.75 MB)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "The page does not list what the workbook holds; the kinds of value are from general knowledge."
+    },
+    {
+      "id": "omb-circulars",
+      "name": "OMB Circulars A-4 and A-94",
+      "custodian": "Office of Management and Budget",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.whitehouse.gov/omb/information-for-agencies/circulars/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The US federal rules for regulatory analysis (Circular A-4) and for benefit-cost analysis of federal programmes (Circular A-94), with the discount rates updated in Appendix C.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "A-94 Appendix C discount rates dated 6 March 2026",
+      "cadence": "annual",
+      "covers": "US federal agencies",
+      "formats": "PDF",
+      "licence": "US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page lists Circular A-4 of 17 September 2003. OMB rescinded the November 2023 revision on 12 February 2025 (memorandum M-25-15) and reinstated the 2003 text."
+    },
+    {
+      "id": "dot-vsl",
+      "name": "Value of a statistical life guidance",
+      "custodian": "US Department of Transportation",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.transportation.gov/office-policy/transportation-policy/revised-departmental-guidance-on-valuation-of-a-statistical-life-in-economic-analysis",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The value of a statistical life the department uses in economic analysis: US$14.2 million for analyses with a 2025 base year, adjusted each year for prices and real income.",
+      "group": "gov",
+      "holds": [
+        "values",
+        "guidance"
+      ],
+      "companions": [
+        "engineering"
+      ],
+      "updates": "Annual adjustment; effective 20 March 2026",
+      "cadence": "annual",
+      "covers": "US transportation analysis",
+      "formats": "Guidance and memo (documents)",
+      "licence": "US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The method dates from 2013; the guidance will be revised again only for a larger change of method."
+    },
+    {
+      "id": "oia-vsl",
+      "name": "Value of statistical life guidance note",
+      "custodian": "Office of Impact Analysis, Department of the Prime Minister and Cabinet",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://oia.pmc.gov.au/resources/guidance-assessing-impacts/value-statistical-life",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The values Australian governments use for a life and a life year in impact analysis: A$5.87 million and A$253,000 in 2025 dollars.",
+      "group": "gov",
+      "holds": [
+        "values",
+        "guidance"
+      ],
+      "companions": [
+        "government",
+        "healthcare"
+      ],
+      "updates": "Updated 4 February 2026",
+      "cadence": "annual",
+      "covers": "Australian Government impact analysis",
+      "formats": "PDF, DOCX",
+      "licence": "Copyright and disclaimer page linked; no licence on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "atap-guidelines",
+      "name": "Australian Transport Assessment and Planning Guidelines",
+      "custodian": "Australian Transport Assessment and Planning Steering Committee",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.atap.gov.au/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The framework for planning and assessing transport systems in Australia, which replaced the National Guidelines for Transport System Management, with the parameter values used in cost-benefit analysis.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "values"
+      ],
+      "companions": [
+        "engineering"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Australian transport planning",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "nz-cbax",
+      "name": "CBAx",
+      "custodian": "The Treasury, New Zealand",
+      "jurisdiction": "nz",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://www.treasury.govt.nz/information-and-services/state-sector-leadership/investment-management/plan-investment-choices/cost-benefit-analysis-including-public-sector-discount-rates/treasurys-cbax-tool",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "A spreadsheet model with a database of New Zealand values for monetising impacts, including wellbeing values and values licensed from the Australian Social Value Bank. The public sector discount rate is 5%, with 2% as an alternative.",
+      "group": "gov",
+      "holds": [
+        "values",
+        "guidance"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "CBAx for Budget 2023, released October 2022",
+      "cadence": "irregular",
+      "covers": "New Zealand public sector",
+      "formats": "Spreadsheet",
+      "licence": "No licence stated; the Social Value Bank values need a sub-licence from the Treasury",
+      "terms": "free",
+      "status": "stale",
+      "note": "The page was last updated 7 October 2022."
+    },
+    {
+      "id": "eu-better-regulation",
+      "name": "Better Regulation guidelines and toolbox",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "appraisal",
+      "url": "https://commission.europa.eu/law/law-making-process/planning-and-proposing-law/better-regulation/better-regulation-guidelines-and-toolbox_en",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The principles and tools the Commission follows when it prepares an initiative and when it evaluates existing law: impact assessment, consultation, costs and benefits, and evaluation.",
+      "group": "gov",
+      "holds": [
+        "guidance"
+      ],
+      "companions": [
+        "legal",
+        "government"
+      ],
+      "updates": "Toolbox 1 December 2025; guidelines 3 November 2021",
+      "cadence": "irregular",
+      "covers": "European Commission initiatives",
+      "formats": "PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "wsipp-benefit-cost",
+      "name": "WSIPP benefit-cost results",
+      "custodian": "Washington State Institute for Public Policy",
+      "jurisdiction": "us-wa",
+      "located_in": "us",
+      "domain": "appraisal",
+      "url": "https://www.wsipp.wa.gov/BenefitCost",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Benefit-cost ratios, and the chance that benefits exceed costs, for programmes in eleven policy areas from juvenile justice and child welfare to education, health, substance use and workforce development.",
+      "group": "gov",
+      "holds": [
+        "cost-effectiveness"
+      ],
+      "companions": [
+        "legal",
+        "healthcare"
+      ],
+      "updates": "Method last updated December 2024; reviews to April 2026",
+      "cadence": "irregular",
+      "covers": "Programmes reviewed for Washington State",
+      "formats": "Web tables; PDF reports and technical documentation",
+      "licence": "No licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "Current estimates replace old ones. No CSV download was found."
+    },
+    {
+      "id": "regulations-gov-api",
+      "name": "Regulations.gov API",
+      "custodian": "US General Services Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://open.gsa.gov/api/regulationsgov/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "OpenAPI"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Dockets, documents and public comments on US federal rulemaking, with an endpoint for submitting comments. Version 4.",
+      "group": "gov",
+      "holds": [
+        "consultations"
+      ],
+      "companions": [
+        "legal",
+        "government"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "US federal agencies' rulemaking",
+      "formats": "JSON",
+      "licence": "Agency documents are US government works; public comments are as submitted; the comment API has terms of participation",
+      "terms": "free",
+      "status": null,
+      "note": "A free api.data.gov key is needed. Comments sent through the API stay hidden until the agency approves them, and some comment fields are never public."
+    },
+    {
+      "id": "eu-have-your-say",
+      "name": "Have your say",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say_en",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The Commission's portal for feedback on its initiatives at each stage, from call for evidence to adopted act, with the public consultations and the feedback received published beside each.",
+      "group": "gov",
+      "holds": [
+        "consultations"
+      ],
+      "companions": [
+        "legal",
+        "government"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "European Commission initiatives",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page returned metadata only. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "uk-parliament-petitions",
+      "name": "UK Parliament petitions",
+      "custodian": "UK Parliament",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://petition.parliament.uk/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every e-petition to the UK Parliament with its signatures. The government responds at 10,000 signatures and the Petitions Committee considers a debate at 100,000.",
+      "group": "gov",
+      "holds": [
+        "petitions"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "United Kingdom",
+      "formats": "Web; JSON and CSV for each petition (general knowledge)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Only British citizens and UK residents can sign. Petitions stay open for six months. The help page read does not describe the data files."
+    },
+    {
+      "id": "govuk-consultations",
+      "name": "GOV.UK policy papers and consultations",
+      "custodian": "Government Digital Service",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://www.gov.uk/search/policy-papers-and-consultations",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "Atom"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "25,610 UK government policy papers, consultations and calls for evidence, open and closed, filterable by topic, department and date, with responses linked where published.",
+      "group": "gov",
+      "holds": [
+        "consultations"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "UK government departments and agencies",
+      "formats": "Web; Atom feed",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "No filter for consultation outcomes; some consultations link a response document."
+    },
+    {
+      "id": "eurobarometer",
+      "name": "Eurobarometer",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "voice",
+      "url": "https://europa.eu/eurobarometer/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The European Commission's public opinion surveys: Standard surveys twice a year, Special and Flash surveys on single subjects, with the data archived for reuse.",
+      "group": "gov",
+      "holds": [
+        "surveys",
+        "microdata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Several surveys a year",
+      "cadence": "quarterly",
+      "covers": "EU member states and candidate countries",
+      "formats": "Web; datasets through GESIS and data.europa.eu (general knowledge)",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page returned metadata only. Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "uk-evaluation-registry",
+      "name": "Evaluation Registry",
+      "custodian": "Evaluation Task Force (Cabinet Office and HM Treasury)",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://evaluation-registry.cabinetoffice.gov.uk/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "A single home for evaluations across the UK government, launched in March 2025 by the joint Cabinet Office and Treasury unit that puts evaluation at the heart of spending decisions.",
+      "group": "gov",
+      "holds": [
+        "evaluations",
+        "registrations"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "UK government departments",
+      "formats": "Web",
+      "licence": "Not stated",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "The address read asks for a Civil Service email to sign in; no public view was found."
+    },
+    {
+      "id": "evaluation-gov",
+      "name": "Evaluation.gov",
+      "custodian": "Evaluation Officer Council, US federal government",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.evaluation.gov/",
+      "access": [
+        "Documents",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The home of federal programme evaluation: a toolkit, an evidence project portal for outside partners, and the agencies' evaluation plans and learning agendas under the Evidence Act.",
+      "group": "gov",
+      "holds": [
+        "evaluations",
+        "guidance"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "US federal agencies",
+      "formats": "Web",
+      "licence": "US government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page read does not mention learning agendas or evaluation plans; they are from general knowledge."
+    },
+    {
+      "id": "ministerial-directions",
+      "name": "Ministerial directions",
+      "custodian": "HM Government",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "outcomes",
+      "url": "https://www.gov.uk/government/collections/ministerial-directions",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Every published case since 2015 in which a UK minister directed a department to go ahead against its accounting officer's advice on value for money or propriety: 58 directions, the latest on 28 October 2026.",
+      "group": "gov",
+      "holds": [
+        "decisions"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "As directions are issued",
+      "cadence": "irregular",
+      "covers": "UK government departments, 2015 onward",
+      "formats": "Correspondence (HTML and PDF)",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Directions have been published since 2011 unless confidential; none were published from 2011 to 2014."
+    }
+  ]
+}

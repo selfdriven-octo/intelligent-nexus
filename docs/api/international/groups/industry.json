@@ -1,0 +1,249 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "group": {
+    "id": "industry",
+    "name": "Companies and platforms",
+    "includes": "Companies and their platforms, including forecasting platforms and prediction markets."
+  },
+  "count": 7,
+  "sources": [
+    {
+      "id": "overton",
+      "name": "Overton",
+      "custodian": "Overton",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evidence",
+      "url": "https://www.overton.io/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "An index of policy documents from governments, intergovernmental bodies and think tanks, linked to the research they cite.",
+      "group": "industry",
+      "holds": [
+        "metadata"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Policy documents worldwide",
+      "formats": "Web; API",
+      "licence": "Commercial subscription",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "Part of the description is from general knowledge, because the page read said little. The page names two products, Overton Index and Overton Engage."
+    },
+    {
+      "id": "data-commons",
+      "name": "Data Commons",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://docs.datacommons.org/api/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "schema.org",
+        "MCP"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Public data from many sources joined into one graph on the schema.org model, queryable by REST, Python, Google Sheets, web components, natural language and an MCP server for AI agents.",
+      "group": "industry",
+      "holds": [
+        "indicators",
+        "facts"
+      ],
+      "companions": [
+        "octonomous"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Statistics from public sources worldwide",
+      "formats": "JSON; Pandas data frames",
+      "licence": "Google terms and conditions; data keeps its source's licence",
+      "terms": "free",
+      "status": null,
+      "note": "A key is needed for the REST, Python and MCP interfaces, not yet for Sheets or web components."
+    },
+    {
+      "id": "metaculus",
+      "name": "Metaculus",
+      "custodian": "Metaculus",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.metaculus.com/",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Forecasting questions on science, technology, AI, health and geopolitics, each with a Community Prediction (a recency-weighted median of forecasts), resolution and a public track record of scores.",
+      "group": "industry",
+      "holds": [
+        "predictions",
+        "scores"
+      ],
+      "companions": [
+        "octonomous"
+      ],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Open questions worldwide",
+      "formats": "Web; JSON (API)",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The API page refused the reader; the FAQ opened and says the API is still being worked on. The Metaculus Prediction aggregate has been deprecated since November 2024. Bots are left out of aggregates by default."
+    },
+    {
+      "id": "good-judgment-open",
+      "name": "Good Judgment Open",
+      "custodian": "Good Judgment Inc",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://www.gjopen.com/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Public forecasting challenges on political, economic and technology questions, some sponsored by UBS Asset Management, The Economist and Harvard Kennedy School, with the crowd's forecast on each.",
+      "group": "industry",
+      "holds": [
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Open questions worldwide",
+      "formats": "Web",
+      "licence": "Terms of service (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "Forecasting needs a free account. No download or API was found. The firm's own Superforecaster forecasts are a paid service (general knowledge)."
+    },
+    {
+      "id": "manifold-api",
+      "name": "Manifold API",
+      "custodian": "Manifold Markets",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.manifold.markets/api",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "WebSocket"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Markets, bets, comments and prices from Manifold's play-money prediction markets, by REST and a websocket feed, with bulk downloads of historical data described separately.",
+      "group": "industry",
+      "holds": [
+        "markets",
+        "predictions"
+      ],
+      "companions": [],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "User-created markets on any subject",
+      "formats": "JSON",
+      "licence": "Terms of service; training commercial AI models on the data needs a data licence",
+      "terms": "free",
+      "status": null,
+      "note": "Reads need no key; 500 requests a minute per IP. The API is alpha and moved to api.manifold.markets. The code is open source."
+    },
+    {
+      "id": "polymarket-api",
+      "name": "Polymarket APIs",
+      "custodian": "Polymarket",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.polymarket.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Prices and markets from Polymarket's real-money prediction markets, readable without credentials through the public Gamma API.",
+      "group": "industry",
+      "holds": [
+        "markets"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "Markets on politics, economics, sport and events",
+      "formats": "JSON",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "A separate Polymarket US has its own documentation. Who may trade depends on where they are; reading prices does not."
+    },
+    {
+      "id": "kalshi-api",
+      "name": "Kalshi API",
+      "custodian": "Kalshi",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "forecasts",
+      "url": "https://docs.kalshi.com/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "WebSocket",
+        "FIX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Real-time market data and trading for Kalshi's event contracts and perpetual futures, by REST, WebSocket and FIX, with a demo environment.",
+      "group": "industry",
+      "holds": [
+        "markets"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Real time",
+      "cadence": "monthly-or-faster",
+      "covers": "Event contracts listed in the United States",
+      "formats": "JSON; FIX",
+      "licence": "Kalshi Developer Agreement, accepted by using the API",
+      "terms": "free",
+      "status": null,
+      "note": "Rate limits use token budgets and tiers. Whether public market data needs a key was not stated."
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+{
+  "name": "intelligent.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-12-01",
+  "domain": {
+    "id": "numbers",
+    "title": "Statistics & indicators",
+    "question": "What the numbers say now",
+    "summary": "The baseline a decision starts from. International bodies publish indicators for every country, statistical offices serve their own through SDMX and REST APIs, and research groups add indices of governance, democracy and productivity. Our World in Data joins many of them under an open licence."
+  },
+  "count": 16,
+  "sources": [
+    {
+      "id": "un-sdg-database",
+      "name": "SDG Global Database",
+      "custodian": "United Nations Statistics Division",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://unstats.un.org/sdgs/dataportal",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "REST",
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The official data behind the Sustainable Development Goals: global, regional and country series for each indicator in the framework, with metadata on how each is measured.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated on the page read",
+      "cadence": "unstated",
+      "covers": "SDG indicators for every country and area",
+      "formats": "Web; download; API",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The portal is script-only and the API page is a bare Swagger stub, so the description is from general knowledge."
+    },
+    {
+      "id": "wb-indicators-api",
+      "name": "World Bank Indicators API",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Nearly 16,000 time series indicators from over 45 databases, including the World Development Indicators, International Debt Statistics, the Human Capital Index and subnational poverty.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "financial",
+        "government"
+      ],
+      "updates": "Varies by database",
+      "cadence": "irregular",
+      "covers": "Every World Bank member economy",
+      "formats": "JSON; XML",
+      "licence": "No licence on the page read; the general website terms are linked",
+      "terms": "free",
+      "status": null,
+      "note": "Version 2 is current; version 1 was switched off on 19 June 2020. Most World Bank data is CC BY 4.0 (general knowledge)."
+    },
+    {
+      "id": "imf-data",
+      "name": "IMF Data",
+      "custodian": "International Monetary Fund",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://data.imf.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The IMF's data portal: the World Economic Outlook and Fiscal Monitor databases, currency composition of reserves (COFER, 147 reporters), consumer prices, labour statistics and tax capacity estimates.",
+      "group": "intl",
+      "holds": [
+        "indicators",
+        "projections"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "By dataset: consumer prices last updated 24 November 2026, COFER quarterly",
+      "cadence": "monthly-or-faster",
+      "covers": "IMF member countries",
+      "formats": "Web; Excel add-in; API",
+      "licence": "All rights reserved; see the IMF's copyright and usage page",
+      "terms": "free",
+      "status": null,
+      "note": "COFER dropped its unallocated portion in 2025 and its advanced and emerging market split in December 2025. A preview AI tool, StatGPT, is linked."
+    },
+    {
+      "id": "oecd-data-explorer",
+      "name": "OECD Data Explorer",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://data-explorer.oecd.org/",
+      "access": [
+        "Search",
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "All of the OECD's statistical databases in one explorer, with an SDMX API behind it: economy, society, environment, government and the policy indicators the OECD collects from members.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "Varies by dataset",
+      "cadence": "irregular",
+      "covers": "OECD members and partner economies",
+      "formats": "CSV, JSON and XML through the API (general knowledge)",
+      "licence": "Not read",
+      "terms": "free",
+      "status": null,
+      "note": "The explorer is script-only and the API explainer's body did not load. The OECD has used CC BY 4.0 for its data since 2024 (general knowledge; check before reuse)."
+    },
+    {
+      "id": "eurostat-api",
+      "name": "Eurostat APIs",
+      "custodian": "Eurostat, European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SDMX",
+        "DCAT",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "European statistics through SDMX 2.1 and 3.0 APIs, a Statistics API, a catalogue API with DCAT metadata, an asynchronous API for large queries and bulk download.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "financial"
+      ],
+      "updates": "Daily releases across datasets",
+      "cadence": "monthly-or-faster",
+      "covers": "EU member states, EFTA and candidate countries",
+      "formats": "TSV, SDMX-ML, JSON-stat",
+      "licence": "Eurostat copyright notice and free re-use of data (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": "The previous JSON web service has been retired; a guide covers moving from bulk listing URLs to the API."
+    },
+    {
+      "id": "our-world-in-data",
+      "name": "Our World in Data",
+      "custodian": "Global Change Data Lab",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://ourworldindata.org/",
+      "access": [
+        "Download",
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Charts and data on the world's largest problems, each with direct CSV and JSON addresses, and APIs for charts, tables, indicators and search.",
+      "group": "civil",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "healthcare",
+        "agriculture",
+        "government"
+      ],
+      "updates": "Continuously, chart by chart",
+      "cadence": "monthly-or-faster",
+      "covers": "Global, by country and over long periods",
+      "formats": "CSV; JSON metadata; PNG and SVG charts",
+      "licence": "CC BY, unless stated otherwise; third-party data keeps its provider's licence",
+      "terms": "open",
+      "status": null,
+      "note": "Most data comes from outside providers such as the WHO, UN and World Bank. The APIs are under active development and being consolidated."
+    },
+    {
+      "id": "data-commons",
+      "name": "Data Commons",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://docs.datacommons.org/api/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "schema.org",
+        "MCP"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Public data from many sources joined into one graph on the schema.org model, queryable by REST, Python, Google Sheets, web components, natural language and an MCP server for AI agents.",
+      "group": "industry",
+      "holds": [
+        "indicators",
+        "facts"
+      ],
+      "companions": [
+        "octonomous"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "Statistics from public sources worldwide",
+      "formats": "JSON; Pandas data frames",
+      "licence": "Google terms and conditions; data keeps its source's licence",
+      "terms": "free",
+      "status": null,
+      "note": "A key is needed for the REST, Python and MCP interfaces, not yet for Sheets or web components."
+    },
+    {
+      "id": "undp-hdr-data",
+      "name": "Human Development Data Center",
+      "custodian": "United Nations Development Programme",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://hdr.undp.org/data-center",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The Human Development Index and its companion indices on inequality, gender, multidimensional poverty and planetary pressures, for 193 countries and territories.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "With each Human Development Report; the latest is the 2025 report and the 2026 Global MPI",
+      "cadence": "annual",
+      "covers": "193 countries and territories",
+      "formats": "Web; downloads with technical notes",
+      "licence": "UNDP terms of use (linked, not quoted)",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "v-dem",
+      "name": "V-Dem dataset",
+      "custodian": "V-Dem Institute, University of Gothenburg",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://v-dem.net/data/the-v-dem-dataset/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Version 16 (March 2026): 531 indicators and 251 indices of democracy, coded by country experts, plus 62 indicators from other sources.",
+      "group": "research",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "Annual, each March",
+      "cadence": "annual",
+      "covers": "Countries of the world over time",
+      "formats": "CSV, Stata, R, SPSS",
+      "licence": "CC BY-SA 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Index scores are not comparable across versions; past ratings can be revised. An R package, vdemdata, is available."
+    },
+    {
+      "id": "worldwide-governance-indicators",
+      "name": "Worldwide Governance Indicators",
+      "custodian": "World Bank",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Six composite indicators of governance (voice and accountability, political stability, government effectiveness, regulatory quality, rule of law, control of corruption) for more than 200 economies from 1996 to 2025.",
+      "group": "intl",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "legal"
+      ],
+      "updates": "Annual; the 2026 edition is published",
+      "cadence": "annual",
+      "covers": "More than 200 economies, 1996 to 2025",
+      "formats": "Excel, Stata",
+      "licence": "No licence stated; a usage advisory limits the data to research and policy analysis",
+      "terms": "free",
+      "status": null,
+      "note": "Built from perception data in 35 sources. History is recalculated back to 1996 with each release."
+    },
+    {
+      "id": "penn-world-table",
+      "name": "Penn World Table 11.0",
+      "custodian": "Groningen Growth and Development Centre, University of Groningen",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.rug.nl/ggdc/productivity/pwt/",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [
+        "DOI"
+      ],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Relative levels of income, output, inputs and productivity for 185 countries from 1950 to 2023.",
+      "group": "research",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "financial"
+      ],
+      "updates": "Released 7 October 2025",
+      "cadence": "irregular",
+      "covers": "185 countries, 1950 to 2023",
+      "formats": "Excel, Stata; online tool",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Hosted on DataverseNL. Real GDP variables are in millions of US dollars, not per head."
+    },
+    {
+      "id": "abs-data-api",
+      "name": "ABS Data API",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Detailed Australian economic, social and Census statistics with their metadata, by machine-to-machine query.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government",
+        "housing"
+      ],
+      "updates": "With each ABS release",
+      "cadence": "monthly-or-faster",
+      "covers": "Australia",
+      "formats": "SDMX-ML, JSON, CSV",
+      "licence": "Creative Commons and copyright pages linked; no licence quoted on the page",
+      "terms": "free",
+      "status": null,
+      "note": "A beta whose availability is not guaranteed. The base address changed on 29 November 2024."
+    },
+    {
+      "id": "ons-api",
+      "name": "ONS API",
+      "custodian": "Office for National Statistics",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://developer.ons.gov.uk/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-12-01",
+      "description": "Datasets from the UK's national statistics office, filterable to the observations needed.",
+      "group": "gov",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "With each ONS release",
+      "cadence": "monthly-or-faster",
+      "covers": "United Kingdom",
+      "formats": "JSON; CSV and XLSX for filtered outputs",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Beta and still in development; breaking changes may occur."
+    },
+    {
+      "id": "census-data-api",
+      "name": "Census Data API",
+      "custodian": "US Census Bureau",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://www.census.gov/data/developers.html",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-12-01",
+      "description": "Census Bureau datasets by API: the American Community Survey, the decennial census, the Economic Census, government finances, the Planning Database and microdata.",
+      "group": "gov",
+      "holds": [
+        "indicators",
+        "microdata"
+      ],
+      "companions": [
+        "government",
+        "housing"
+      ],
+      "updates": "As datasets are released",
+      "cadence": "monthly-or-faster",
+      "covers": "United States",
+      "formats": "JSON",
+      "licence": "Terms of service linked; a US government work",
+      "terms": "open",
+      "status": null,
+      "note": "A free key is requested through an online form. The page was last revised 29 September 2026."
+    },
+    {
+      "id": "odin",
+      "name": "Open Data Inventory (ODIN)",
+      "custodian": "Open Data Watch",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://odin.opendatawatch.com/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "Scores for how open and complete the official statistics of about 180 countries are, category by category, to show where national data falls short.",
+      "group": "civil",
+      "holds": [
+        "indicators"
+      ],
+      "companions": [
+        "government"
+      ],
+      "updates": "Not stated",
+      "cadence": "unstated",
+      "covers": "About 180 national statistical systems",
+      "formats": "Web",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Part of the description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "world-happiness-report",
+      "name": "World Happiness Report data",
+      "custodian": "Wellbeing Research Centre, University of Oxford",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "numbers",
+      "url": "https://worldhappiness.report/data-sharing/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-12-01",
+      "description": "The data behind each year's rankings: three-year averages of life evaluations with confidence intervals and six explanatory factors, for every edition from 2012 to 2026.",
+      "group": "research",
+      "holds": [
+        "indicators",
+        "surveys"
+      ],
+      "companions": [],
+      "updates": "Annual; latest edition 2026",
+      "cadence": "annual",
+      "covers": "Countries in the Gallup World Poll, 2012 to 2026",
+      "formats": "XLSX, XLS; PDF appendices",
+      "licence": "No licence stated",
+      "terms": "free",
+      "status": null,
+      "note": "The Gallup World Poll microdata underneath is available only by request or subscription."
+    }
+  ]
+}
